@@ -2,16 +2,19 @@
 /**
  * Imports a demo in small steps and can undo it.
  *
- * A demo is a folder with:
+ * A demo is a folder on the demo server with:
  * - demo.json      name, plugins (true when the demo cannot do without it), pages, menu, theme settings and images;
- * - pages/*.json   one file for each page, in the format of Elementor's own template export;
+ * - pages/*.json   one file for each page: the file that Elementor saves with "Export template";
  * - sections.json  sections for the Elementor template library (optional);
  * - images/        pictures;
  * - preview.webp   picture for the demo list.
  *
- * Text values in these files may hold {{page:home}} (address of an imported page).
- * A Shortcode widget with {{form}} becomes a Contact Form 7 form. Without that plugin, the whole section is left out.
- * An image is written as { "url": "{{image:hero.webp}}" } and gets its media library ID by itself.
+ * An exported page works as it is when demo.json has "source": the address of the site where the page was made.
+ * Pictures from that site are copied, links to its pages point to the imported pages, and a Contact Form 7
+ * form becomes a new form. Without that plugin, the section with the form is left out.
+ *
+ * Files written by hand can also use {{page:about}} for a link, {{image:hero.webp}} for a picture from
+ * images/ and {{form}} for the form's shortcode.
  *
  * @package ZopraDemos
  */
@@ -35,18 +38,11 @@ class Importer {
 	const FORM_META  = '_zopra_demos_form';
 
 	/**
-	 * Demo ID, which is also its folder name.
+	 * Demo ID, which is also its folder name on the server.
 	 *
 	 * @var string
 	 */
 	private $id;
-
-	/**
-	 * Folder of the demo.
-	 *
-	 * @var string
-	 */
-	private $dir;
 
 	/**
 	 * Content of demo.json.
@@ -63,23 +59,11 @@ class Importer {
 	private $record;
 
 	/**
-	 * All demos: ID => folder.
+	 * First problem with a picture while a page is prepared.
 	 *
-	 * @return array
+	 * @var WP_Error|null
 	 */
-	public static function folders() {
-		$folders = array();
-		foreach ( (array) glob( ZOPRA_DEMOS_DIR . 'demos/*/demo.json' ) as $file ) {
-			$folders[ basename( dirname( $file ) ) ] = dirname( $file );
-		}
-
-		/**
-		 * Lets another plugin add its own demo folders.
-		 *
-		 * @param array $folders Demo ID => full path of its folder.
-		 */
-		return apply_filters( 'zopra_demos_folders', $folders );
-	}
+	private $problem = null;
 
 	/**
 	 * Load a demo.
@@ -88,20 +72,31 @@ class Importer {
 	 * @return Importer|null Null when there is no such demo.
 	 */
 	public static function load( $id ) {
-		$folders = self::folders();
-		if ( ! isset( $folders[ $id ] ) ) {
+		$demos = demos();
+		if ( is_wp_error( $demos ) || ! isset( $demos[ $id ] ) || is_wp_error( $demos[ $id ] ) ) {
 			return null;
 		}
 
-		$importer       = new self();
-		$importer->id   = $id;
-		$importer->dir  = trailingslashit( $folders[ $id ] );
-		$importer->demo = $importer->read( 'demo.json' );
-		$records        = get_option( self::OPTION, array() );
+		$importer       = self::imported( $id );
+		$importer->demo = $demos[ $id ];
 
+		return $importer;
+	}
+
+	/**
+	 * A demo without its files. It can only be removed, also when the server cannot be reached.
+	 *
+	 * @param string $id Demo ID.
+	 * @return Importer
+	 */
+	public static function imported( $id ) {
+		$records          = get_option( self::OPTION, array() );
+		$importer         = new self();
+		$importer->id     = $id;
+		$importer->demo   = array();
 		$importer->record = isset( $records[ $id ] ) ? $records[ $id ] : array();
 
-		return $importer->demo ? $importer : null;
+		return $importer;
 	}
 
 	/**
@@ -111,15 +106,6 @@ class Importer {
 	 */
 	public function demo() {
 		return $this->demo;
-	}
-
-	/**
-	 * Folder of the demo.
-	 *
-	 * @return string
-	 */
-	public function dir() {
-		return $this->dir;
 	}
 
 	/**
@@ -204,6 +190,14 @@ class Importer {
 	public function undo() {
 		$record = $this->record;
 
+		// Settings first: WordPress resets the home page and the menu's place when their page or menu goes away.
+		foreach ( isset( $record['settings'] ) ? $record['settings'] : array() as $key => $change ) {
+			list( $type, $name ) = explode( ':', $key, 2 );
+			if ( $this->is_same( $this->get_setting( $type, $name ), $change['new'] ) ) {
+				$this->set_setting( $type, $name, $change['old'] );
+			}
+		}
+
 		foreach ( array( 'pages', 'sections', 'forms' ) as $type ) {
 			foreach ( isset( $record[ $type ] ) ? $record[ $type ] : array() as $post_id ) {
 				if ( get_post( $post_id ) && 'trash' !== get_post_status( $post_id ) ) {
@@ -212,14 +206,6 @@ class Importer {
 			}
 		}
 
-		foreach ( isset( $record['settings'] ) ? $record['settings'] : array() as $key => $change ) {
-			list( $type, $name ) = explode( ':', $key, 2 );
-			if ( $this->get_setting( $type, $name ) === $change['new'] ) {
-				$this->set_setting( $type, $name, $change['old'] );
-			}
-		}
-
-		// Last, because WordPress also clears the menu's place in the header.
 		if ( ! empty( $record['menu'] ) ) {
 			wp_delete_nav_menu( $record['menu'] );
 		}
@@ -231,22 +217,10 @@ class Importer {
 	}
 
 	/**
-	 * Read a JSON file of the demo.
-	 *
-	 * @param string $file File name inside the demo folder.
-	 * @return array
-	 */
-	private function read( $file ) {
-		$path = $this->dir . $file;
-		$data = is_readable( $path ) ? json_decode( file_get_contents( $path ), true ) : null; // phpcs:ignore WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents -- A file on this server.
-
-		return is_array( $data ) ? $data : array();
-	}
-
-	/**
 	 * Save the record of this demo.
 	 */
 	private function save_record() {
+		$this->record['name'] = $this->demo['name'];
 		$records              = get_option( self::OPTION, array() );
 		$records[ $this->id ] = $this->record;
 		update_option( self::OPTION, $records, false );
@@ -276,9 +250,9 @@ class Importer {
 	}
 
 	/**
-	 * Copy a picture of the demo to the media library, once.
+	 * Copy a picture from the demo server to the media library, once.
 	 *
-	 * @param string $name File name.
+	 * @param string $name File name in images/, or the full address of a picture on the demo's source site.
 	 * @return int|WP_Error
 	 */
 	private function import_image( $name ) {
@@ -287,23 +261,31 @@ class Importer {
 			return $found;
 		}
 
-		$path = $this->dir . 'images/' . basename( $name );
-		if ( ! is_readable( $path ) ) {
+		$url  = false === strpos( $name, '://' ) ? server_url() . $this->id . '/images/' . $name : $name;
+		$file = sanitize_file_name( basename( (string) wp_parse_url( $url, PHP_URL_PATH ) ) );
+		$body = download( $url, 10 * MB_IN_BYTES );
+		if ( is_wp_error( $body ) ) {
+			return $body;
+		}
+
+		$info = getimagesizefromstring( $body );
+		$type = wp_check_filetype( $file );
+		if ( ! $info || ! $type['type'] || $info['mime'] !== $type['type'] ) {
 			/* translators: %s: file name. */
-			return new WP_Error( 'zopra_image', sprintf( __( 'The picture %s is missing from the plugin.', 'zopra-demos' ), $name ) );
+			return new WP_Error( 'zopra_image', sprintf( __( 'The file %s is not a picture that WordPress can use.', 'zopra-demos' ), $file ) );
 		}
 
 		require_once ABSPATH . 'wp-admin/includes/image.php';
 
-		$upload = wp_upload_bits( 'zopra-' . $this->id . '-' . basename( $name ), null, file_get_contents( $path ) ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents -- A file on this server.
+		$upload = wp_upload_bits( 'zopra-' . $this->id . '-' . $file, null, $body );
 		if ( ! empty( $upload['error'] ) ) {
 			return new WP_Error( 'zopra_image', $upload['error'] );
 		}
 
 		$image_id = wp_insert_attachment(
 			array(
-				'post_title'     => ucfirst( str_replace( '-', ' ', pathinfo( $name, PATHINFO_FILENAME ) ) ),
-				'post_mime_type' => $upload['type'],
+				'post_title'     => ucfirst( str_replace( '-', ' ', pathinfo( $file, PATHINFO_FILENAME ) ) ),
+				'post_mime_type' => $type['type'],
 				'post_status'    => 'inherit',
 			),
 			$upload['file'],
@@ -409,10 +391,17 @@ class Importer {
 			return true;
 		}
 
-		$data     = $this->read( 'pages/' . $page . '.json' );
+		$data = server_json( $this->id . '/pages/' . $page . '.json' );
+		if ( is_wp_error( $data ) ) {
+			return $data;
+		}
 		$document = \Elementor\Plugin::$instance->documents->get( $page_id );
-		if ( ! $data || ! $document ) {
+		if ( empty( $data['content'] ) || ! is_array( $data['content'] ) || ! $document ) {
 			return $error;
+		}
+		$elements = $this->prepare( $data['content'] );
+		if ( $this->problem ) {
+			return $this->problem;
 		}
 
 		// Published first, because Elementor keeps the elements of a draft in a separate autosave.
@@ -427,7 +416,7 @@ class Importer {
 			return $published;
 		}
 
-		$page_settings = isset( $data['page_settings'] ) ? $data['page_settings'] : array();
+		$page_settings = isset( $data['page_settings'] ) ? (array) $this->prepare( $data['page_settings'] ) : array();
 		if ( ! function_exists( 'zopra_defaults' ) ) {
 			// Zopra gives Elementor pages the full width by itself. Other themes need Elementor's own template for that.
 			$page_settings['template'] = 'elementor_header_footer';
@@ -436,7 +425,7 @@ class Importer {
 		$document->set_is_built_with_elementor( true );
 		$saved = $document->save(
 			array(
-				'elements' => $this->prepare( $data['content'] ),
+				'elements' => $elements,
 				'settings' => $page_settings,
 			)
 		);
@@ -450,19 +439,31 @@ class Importer {
 	 * @return true|WP_Error
 	 */
 	private function import_sections() {
-		$source = \Elementor\Plugin::$instance->templates_manager->get_source( 'local' );
+		$source   = \Elementor\Plugin::$instance->templates_manager->get_source( 'local' );
+		$sections = server_json( $this->id . '/sections.json' );
+		if ( is_wp_error( $sections ) ) {
+			return $sections;
+		}
 
-		foreach ( $this->read( 'sections.json' ) as $section ) {
-			$name = sanitize_title( $section['title'] );
+		foreach ( $sections as $section ) {
+			if ( empty( $section['title'] ) || empty( $section['content'] ) ) {
+				continue;
+			}
+			$section['title'] = sanitize_text_field( $section['title'] );
+			$name             = sanitize_title( $section['title'] );
 			if ( $this->find( 'elementor_library', self::PAGE_META, $name ) ) {
 				continue;
 			}
 
+			$content = $this->prepare( $section['content'] );
+			if ( $this->problem ) {
+				return $this->problem;
+			}
 			$template_id = $source->save_item(
 				array(
 					'title'   => $this->demo['name'] . ': ' . $section['title'],
 					'type'    => 'container',
-					'content' => $this->prepare( $section['content'] ),
+					'content' => $content,
 				)
 			);
 			if ( is_wp_error( $template_id ) ) {
@@ -488,7 +489,7 @@ class Importer {
 			return $menu_id;
 		}
 
-		$home_id = $this->find( 'page', self::PAGE_META, $this->demo['home'] );
+		$home_id = $this->demo['home'] ? $this->find( 'page', self::PAGE_META, $this->demo['home'] ) : 0;
 		if ( $home_id ) {
 			$this->change( 'option', 'page_on_front', $home_id );
 			$this->change( 'option', 'show_on_front', 'page' );
@@ -502,7 +503,8 @@ class Importer {
 			$known = zopra_defaults();
 			foreach ( $this->demo['theme'] as $name => $value ) {
 				if ( isset( $known[ $name ] ) ) {
-					$this->change( 'mod', 'zopra_' . $name, $this->fill_tokens( $value ) );
+					$value = is_string( $value ) ? sanitize_text_field( $this->fill_tokens( $value ) ) : $value;
+					$this->change( 'mod', 'zopra_' . $name, $value );
 				}
 			}
 			if ( $menu_id ) {
@@ -532,7 +534,7 @@ class Importer {
 		$pages = array();
 		foreach ( $this->demo['menu'] as $page ) {
 			$page_id = $this->find( 'page', self::PAGE_META, $page );
-			if ( $page_id ) {
+			if ( $page_id && isset( $this->demo['pages'][ $page ] ) ) {
 				$pages[ $page ] = $page_id;
 			}
 		}
@@ -583,13 +585,24 @@ class Importer {
 		$this->set_setting( $type, $name, $value );
 
 		// A second import must not remember the first import's value as the old one.
-		if ( isset( $this->record['settings'][ $key ] ) && $this->record['settings'][ $key ]['new'] === $old ) {
+		if ( isset( $this->record['settings'][ $key ] ) && $this->is_same( $this->record['settings'][ $key ]['new'], $old ) ) {
 			$old = $this->record['settings'][ $key ]['old'];
 		}
 		$this->record['settings'][ $key ] = array(
 			'old' => $old,
 			'new' => $this->get_setting( $type, $name ),
 		);
+	}
+
+	/**
+	 * Whether two setting values are the same. The database gives numbers back as text.
+	 *
+	 * @param mixed $first  Value.
+	 * @param mixed $second Value.
+	 * @return bool
+	 */
+	private function is_same( $first, $second ) {
+		return is_scalar( $first ) && is_scalar( $second ) ? (string) $first === (string) $second : $first === $second;
 	}
 
 	/**
@@ -625,39 +638,117 @@ class Importer {
 	}
 
 	/**
-	 * Make demo content ready for this site: new element IDs, real links and real pictures.
+	 * Make demo content ready for this site: new element IDs, real links, real pictures and no scripts.
 	 *
 	 * @param mixed $data Content from a demo file.
 	 * @return mixed
 	 */
 	private function prepare( $data ) {
+		if ( is_string( $data ) ) {
+			return $this->prepare_text( $data );
+		}
 		if ( ! is_array( $data ) ) {
-			return $this->fill_tokens( $data );
-		}
-
-		if ( isset( $data['elType'] ) ) {
-			$data['id'] = \Elementor\Utils::generate_random_string();
-		}
-		if ( isset( $data['url'] ) && is_string( $data['url'] ) && preg_match( '/^{{image:(.+)}}$/', $data['url'], $match ) ) {
-			$data['id'] = $this->find( 'attachment', self::IMAGE_META, $match[1] );
+			return $data;
 		}
 
 		if ( isset( $data[0]['elType'] ) && ! $this->form_shortcode() ) {
-			$data = array_values(
-				array_filter(
-					$data,
-					function ( $element ) {
-						return false === strpos( (string) wp_json_encode( $element ), '{{form}}' );
-					}
-				)
-			);
+			$data = array_values( array_filter( $data, array( $this, 'has_no_form' ) ) );
+		}
+		if ( isset( $data['elType'] ) ) {
+			$data['id'] = \Elementor\Utils::generate_random_string();
+		}
+		if ( isset( $data['url'] ) && is_string( $data['url'] ) ) {
+			$picture = $this->picture( $data['url'] );
+			if ( $picture ) {
+				$data['id']  = $picture;
+				$data['url'] = (string) wp_get_attachment_url( $picture );
+			} else {
+				$data['url'] = $this->prepare_link( $data['url'] );
+			}
 		}
 
 		return array_map( array( $this, 'prepare' ), $data );
 	}
 
 	/**
-	 * Replace {{page:…}} and {{image:…}} in a text.
+	 * Whether an element holds no contact form.
+	 *
+	 * @param array $element Elementor element.
+	 * @return bool
+	 */
+	private function has_no_form( $element ) {
+		$json = (string) wp_json_encode( $element );
+
+		return false === strpos( $json, '{{form}}' ) && false === strpos( $json, '[contact-form-7 ' );
+	}
+
+	/**
+	 * Media library ID of the picture that an address in a demo file stands for.
+	 *
+	 * @param string $url Address or {{image:…}}.
+	 * @return int 0 when it is not a picture of this demo.
+	 */
+	private function picture( $url ) {
+		if ( preg_match( '/^{{image:(.+)}}$/', $url, $found ) && in_array( $found[1], $this->demo['images'], true ) ) {
+			$name = $found[1];
+		} elseif ( $this->is_source( $url ) && preg_match( '/\.(webp|jpe?g|png|gif)$/i', (string) wp_parse_url( $url, PHP_URL_PATH ) ) ) {
+			$name = $url;
+		} else {
+			return 0;
+		}
+
+		$image_id = $this->import_image( $name );
+		if ( is_wp_error( $image_id ) ) {
+			$this->problem = $image_id;
+			return 0;
+		}
+
+		return $image_id;
+	}
+
+	/**
+	 * Whether an address belongs to the site where the demo was made.
+	 *
+	 * @param string $url Address.
+	 * @return bool
+	 */
+	private function is_source( $url ) {
+		return $this->demo['source'] && 0 === strpos( $url . '/', $this->demo['source'] . '/' );
+	}
+
+	/**
+	 * Make a link ready: links to pages of the demo go to the imported pages.
+	 *
+	 * @param string $url Address from a demo file.
+	 * @return string
+	 */
+	private function prepare_link( $url ) {
+		if ( $this->is_source( $url ) ) {
+			$path = trim( (string) wp_parse_url( substr( $url, strlen( $this->demo['source'] ) ), PHP_URL_PATH ), '/' );
+			$page = '' === $path && ! wp_parse_url( $url, PHP_URL_QUERY ) ? $this->demo['home'] : basename( $path );
+			$url  = isset( $this->demo['pages'][ $page ] ) ? '{{page:' . $page . '}}' : '#';
+		}
+
+		return esc_url_raw( $this->fill_tokens( $url ) );
+	}
+
+	/**
+	 * Make a text ready: the form, links in {{ }}, and no scripts.
+	 *
+	 * @param string $text Text from a demo file.
+	 * @return string
+	 */
+	private function prepare_text( $text ) {
+		if ( '{{form}}' === $text || 0 === strpos( $text, '[contact-form-7 ' ) ) {
+			return $this->form_shortcode();
+		}
+		$text = $this->fill_tokens( $text );
+
+		return false === strpos( $text, '<' ) ? $text : wp_kses_post( $text );
+	}
+
+	/**
+	 * Replace {{page:…}} in a text.
 	 *
 	 * @param mixed $value Value.
 	 * @return mixed
@@ -667,15 +758,10 @@ class Importer {
 			return $value;
 		}
 
-		$value = str_replace( '{{form}}', $this->form_shortcode(), $value );
-
 		return preg_replace_callback(
-			'/{{(page|image):([^}]+)}}/',
+			'/{{page:([^}]+)}}/',
 			function ( $found ) {
-				if ( 'image' === $found[1] ) {
-					return (string) wp_get_attachment_url( $this->find( 'attachment', self::IMAGE_META, $found[2] ) );
-				}
-				$page_id = $this->find( 'page', self::PAGE_META, $found[2] );
+				$page_id = $this->find( 'page', self::PAGE_META, $found[1] );
 
 				// A page that was not chosen gets an empty link target instead of a broken one.
 				return $page_id ? $this->address( $page_id ) : '#';

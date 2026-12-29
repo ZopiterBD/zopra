@@ -4,7 +4,7 @@ Tags: demo import, one click demo, templates, elementor, agency
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.1.0
+Stable tag: 0.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -45,15 +45,27 @@ Open a page in Elementor, click the folder icon and choose the tab with your sav
 
 Its pages, sections and contact form go to the trash and its menu is deleted. Its pictures stay in your media library, because other pages may use them.
 
-== Privacy ==
+== External services ==
 
-Zopra Demos does not collect or send any data. The demos and their pictures are inside the plugin, so an import does not contact another server. If you use the contact form, Contact Form 7 emails each message to the site's administrator.
+This plugin loads its demos from a server of Zopiter, the makers of this plugin: https://zopiter.com/zopra-demos/
+
+* When you open Appearance > Zopra demos, it loads the list of demos and their preview pictures. The list is kept for one hour.
+* When you press Import, it downloads the pages and pictures of the demo you chose.
+
+The server receives the IP address of your website and of your browser, and the version of this plugin. The plugin does not send your site's address, content or user data. It contacts the server only in these two cases, and never for visitors of your site. Demo files hold text, settings and pictures, and scripts in them are removed.
+
+Privacy policy: https://zopiter.com/privacy-and-policy/
+
+If you use the contact form of a demo, Contact Form 7 emails each message to the site's administrator.
 
 == Changelog ==
+
+= 0.2.0 =
+* Demos come from the Zopiter demo server, so new demos appear without a plugin update.
 
 = 0.1.0 =
 * First version.
 
 == Resources ==
 
-The pictures in the demos, Copyright 2026 Zopiter. License: GPLv2 or later.
+The pictures in the Agency Starter demo, Copyright 2026 Zopiter. License: GPLv2 or later.

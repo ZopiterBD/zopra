@@ -89,17 +89,68 @@ function admin_page() {
 			<?php
 		endif;
 
-		foreach ( array_keys( Importer::folders() ) as $id ) {
-			$importer = Importer::load( $id );
-			if ( $importer ) {
-				demo_card( $id, $importer );
+		$demos = demos();
+		if ( is_wp_error( $demos ) ) {
+			problem( __( 'The demos cannot be loaded now. Please try again later.', 'zopra-demos' ) . ' ' . $demos->get_error_message() );
+			$demos = array();
+		}
+		foreach ( $demos as $id => $demo ) {
+			if ( is_wp_error( $demo ) ) {
+				problem( $demo->get_error_message() );
+			} else {
+				demo_card( $id, Importer::load( $id ) );
+			}
+		}
+
+		// Imported demos that are not on the server now can still be removed.
+		foreach ( get_option( Importer::OPTION, array() ) as $id => $record ) {
+			if ( ! isset( $demos[ $id ] ) || is_wp_error( $demos[ $id ] ) ) {
+				?>
+				<form class="zopra-demo" data-demo="<?php echo esc_attr( $id ); ?>">
+					<div>
+						<h2><?php echo esc_html( $record['name'] ); ?></h2>
+						<p><button type="button" class="button button-hero" data-remove><?php esc_html_e( 'Remove this demo', 'zopra-demos' ); ?></button></p>
+						<p class="zopra-demo__status" role="status"></p>
+					</div>
+				</form>
+				<?php
 			}
 		}
 		?>
+		<p>
+			<a class="button" href="<?php echo esc_url( wp_nonce_url( admin_url( 'themes.php?page=' . PAGE . '&zopra-refresh=1' ), 'zopra_refresh' ) ); ?>"><?php esc_html_e( 'Look for new demos', 'zopra-demos' ); ?></a>
+		</p>
+		<p class="description">
+			<?php
+			/* translators: %s: address of the demo server. */
+			echo esc_html( sprintf( __( 'The demos and their pictures come from %s, the site of the makers of Zopra. Nothing about your site is sent there except its IP address and yours.', 'zopra-demos' ), wp_parse_url( server_url(), PHP_URL_HOST ) ) );
+			?>
+		</p>
 		<noscript><p><?php esc_html_e( 'Please turn on JavaScript in your browser to import a demo.', 'zopra-demos' ); ?></p></noscript>
 	</div>
 	<?php
 }
+
+/**
+ * Print a warning.
+ *
+ * @param string $text Text.
+ */
+function problem( $text ) {
+	echo '<div class="notice notice-warning inline"><p>' . esc_html( $text ) . '</p></div>';
+}
+
+/**
+ * Forget the saved list, so that new demos show up at once.
+ */
+function refresh() {
+	if ( isset( $_GET['zopra-refresh'] ) && check_admin_referer( 'zopra_refresh' ) ) {
+		delete_transient( 'zopra_demos_list' );
+		wp_safe_redirect( admin_url( 'themes.php?page=' . PAGE ) );
+		exit;
+	}
+}
+add_action( 'admin_init', __NAMESPACE__ . '\refresh' );
 
 /**
  * Print one demo.
@@ -109,13 +160,10 @@ function admin_page() {
  */
 function demo_card( $id, $importer ) {
 	$demo    = $importer->demo();
-	$preview = $importer->dir() . 'preview.webp';
 	$missing = missing_plugins( $demo );
 	?>
 	<form class="zopra-demo" data-demo="<?php echo esc_attr( $id ); ?>">
-		<?php if ( is_readable( $preview ) ) : ?>
-			<img src="<?php echo esc_url( plugins_url( 'preview.webp', $preview ) ); ?>" alt="" width="640" height="480">
-		<?php endif; ?>
+		<img src="<?php echo esc_url( server_url() . $id . '/preview.webp' ); ?>" alt="" width="640" height="480">
 
 		<div>
 			<h2><?php echo esc_html( $demo['name'] ); ?></h2>
@@ -195,19 +243,21 @@ function ajax() {
 		wp_send_json_error( __( 'You are not allowed to import demos.', 'zopra-demos' ), 403 );
 	}
 
-	$importer = Importer::load( isset( $_POST['demo'] ) ? sanitize_key( $_POST['demo'] ) : '' );
-	$task     = isset( $_POST['task'] ) ? sanitize_key( $_POST['task'] ) : '';
-	if ( ! $importer || ( 'remove' !== $task && missing_plugins( $importer->demo() ) ) ) {
+	$demo = isset( $_POST['demo'] ) ? sanitize_key( $_POST['demo'] ) : '';
+	$task = isset( $_POST['task'] ) ? sanitize_key( $_POST['task'] ) : '';
+	if ( 'remove' === $task ) {
+		Importer::imported( $demo )->undo();
+		wp_send_json_success();
+	}
+
+	$importer = Importer::load( $demo );
+	if ( ! $importer || missing_plugins( $importer->demo() ) ) {
 		wp_send_json_error( __( 'This demo cannot be imported now.', 'zopra-demos' ), 400 );
 	}
 
 	if ( 'steps' === $task ) {
 		$pages = isset( $_POST['pages'] ) ? array_map( 'sanitize_key', (array) $_POST['pages'] ) : array();
 		wp_send_json_success( $importer->steps( $pages, ! empty( $_POST['sections'] ), ! empty( $_POST['settings'] ) ) );
-	}
-	if ( 'remove' === $task ) {
-		$importer->undo();
-		wp_send_json_success();
 	}
 
 	$result = $importer->run( isset( $_POST['step'] ) ? sanitize_text_field( wp_unslash( $_POST['step'] ) ) : '' );

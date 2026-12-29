@@ -1,6 +1,7 @@
 {
 	"name": "Agency Starter",
 	"description": "A dark first screen with typing words, services, projects, a before and after picture, packages and questions. For agencies, studios and freelancers.",
+	"source": "",
 	"plugins": {
 		"elementor": true,
 		"zopra-widgets": true,

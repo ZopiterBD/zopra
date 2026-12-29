@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-29T21:50:39+00:00\n"
-"Project-Id-Version: Zopra Demos 0.1.0\n"
+"POT-Creation-Date: 2026-12-29T21:55:31+00:00\n"
+"Project-Id-Version: Zopra Demos 0.2.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/zopra-demos\n"
 "X-Domain: zopra-demos\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -76,96 +76,111 @@ msgstr ""
 msgid "The Zopra theme is not active. The pages will work, but the demo cannot set the menu, header and colors."
 msgstr ""
 
-#: inc/admin-page.php:99
-msgid "Please turn on JavaScript in your browser to import a demo."
+#: inc/admin-page.php:94
+msgid "The demos cannot be loaded now. Please try again later."
 msgstr ""
 
-#: inc/admin-page.php:124
-msgid "Plugins"
-msgstr ""
-
-#: inc/admin-page.php:128
-msgid "Pages"
-msgstr ""
-
-#: inc/admin-page.php:135
-msgid "More"
-msgstr ""
-
-#: inc/admin-page.php:136
-msgid "Sections for your own pages. You find them in Elementor under Templates."
-msgstr ""
-
-#: inc/admin-page.php:137
-msgid "Menu, home page, header and colors. This replaces your current ones."
-msgstr ""
-
-#: inc/admin-page.php:141
-msgid "Import"
-msgstr ""
-
-#: inc/admin-page.php:143
+#: inc/admin-page.php:112
+#: inc/admin-page.php:191
 msgid "Remove this demo"
 msgstr ""
 
+#: inc/admin-page.php:121
+msgid "Look for new demos"
+msgstr ""
+
+#. translators: %s: address of the demo server.
+#: inc/admin-page.php:126
+#, php-format
+msgid "The demos and their pictures come from %s, the site of the makers of Zopra. Nothing about your site is sent there except its IP address and yours."
+msgstr ""
+
+#: inc/admin-page.php:129
+msgid "Please turn on JavaScript in your browser to import a demo."
+msgstr ""
+
+#: inc/admin-page.php:172
+msgid "Plugins"
+msgstr ""
+
+#: inc/admin-page.php:176
+msgid "Pages"
+msgstr ""
+
+#: inc/admin-page.php:183
+msgid "More"
+msgstr ""
+
+#: inc/admin-page.php:184
+msgid "Sections for your own pages. You find them in Elementor under Templates."
+msgstr ""
+
+#: inc/admin-page.php:185
+msgid "Menu, home page, header and colors. This replaces your current ones."
+msgstr ""
+
+#: inc/admin-page.php:189
+msgid "Import"
+msgstr ""
+
 #. translators: %s: plugin names.
-#: inc/admin-page.php:150
+#: inc/admin-page.php:198
 #, php-format
 msgid "Activate these plugins first: %s."
 msgstr ""
 
-#: inc/admin-page.php:152
+#: inc/admin-page.php:200
 msgid "This demo is on your site. Importing again only adds what is missing and does not change pages you already have."
 msgstr ""
 
-#: inc/admin-page.php:154
+#: inc/admin-page.php:202
 msgid "Your own pages stay as they are. You can remove the demo later and get your old settings back."
 msgstr ""
 
-#: inc/admin-page.php:159
+#: inc/admin-page.php:207
 msgid "Import progress"
 msgstr ""
 
-#: inc/admin-page.php:178
+#: inc/admin-page.php:226
 msgid "The demo is ready."
 msgstr ""
 
-#: inc/admin-page.php:179
+#: inc/admin-page.php:227
 msgid "View your site"
 msgstr ""
 
-#: inc/admin-page.php:180
+#: inc/admin-page.php:228
 msgid "Edit the pages"
 msgstr ""
 
-#: inc/admin-page.php:182
+#: inc/admin-page.php:230
 msgid "The demo was removed. Its pages are in the trash, and its pictures are still in your media library."
 msgstr ""
 
-#: inc/admin-page.php:195
+#: inc/admin-page.php:243
 msgid "You are not allowed to import demos."
 msgstr ""
 
-#: inc/admin-page.php:201
+#: inc/admin-page.php:255
 msgid "This demo cannot be imported now."
 msgstr ""
 
-#: inc/class-importer.php:192
+#: inc/class-importer.php:178
 msgid "This step does not exist."
 msgstr ""
 
 #. translators: %s: file name.
-#: inc/class-importer.php:293
+#: inc/class-importer.php:275
 #, php-format
-msgid "The picture %s is missing from the plugin."
+msgid "The file %s is not a picture that WordPress can use."
 msgstr ""
 
-#: inc/class-importer.php:337
+#: inc/class-importer.php:319
 msgid "The contact form could not be created."
 msgstr ""
 
 #. translators: %s: page name.
-#: inc/class-importer.php:403
+#: inc/class-importer.php:385
 #, php-format
 msgid "The page \"%s\" could not be saved."
 msgstr ""
@@ -192,4 +207,20 @@ msgstr ""
 
 #: inc/plugins.php:90
 msgid "Upload its zip file"
+msgstr ""
+
+#. translators: %s: address of a file.
+#: inc/server.php:56
+#, php-format
+msgid "This file could not be downloaded: %s."
+msgstr ""
+
+#. translators: %s: file name.
+#: inc/server.php:78
+#, php-format
+msgid "The file %s on the demo server has a mistake in it."
+msgstr ""
+
+#: inc/server.php:127
+msgid "Demo"
 msgstr ""

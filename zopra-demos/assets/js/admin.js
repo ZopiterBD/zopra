@@ -30,7 +30,8 @@
 		}
 
 		// The Import button is off while a needed plugin is missing. Then only Remove can run.
-		var blocked = form.querySelector( '[type=submit]' ).disabled;
+		var start = form.querySelector( '[type=submit]' );
+		var blocked = ! start || start.disabled;
 
 		function busy( on ) {
 			form.querySelectorAll( 'button, input' ).forEach( function ( field ) {
