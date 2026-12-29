@@ -1,0 +1,341 @@
+{
+	"content": [
+		{
+			"id": "",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"boxed_width": {
+					"unit": "px",
+					"size": 1200,
+					"sizes": []
+				},
+				"flex_gap": {
+					"unit": "px",
+					"size": 44,
+					"column": "44",
+					"row": "44",
+					"isLinked": true
+				},
+				"padding": {
+					"unit": "px",
+					"top": "88",
+					"right": "20",
+					"bottom": "88",
+					"left": "20",
+					"isLinked": false
+				},
+				"padding_mobile": {
+					"unit": "px",
+					"top": "56",
+					"right": "20",
+					"bottom": "56",
+					"left": "20",
+					"isLinked": false
+				},
+				"background_background": "classic",
+				"background_color": "#020a2e"
+			},
+			"elements": [
+				{
+					"id": "",
+					"elType": "widget",
+					"widgetType": "zopra-heading",
+					"isInner": false,
+					"settings": {
+						"label": "About us",
+						"title": "People first,",
+						"highlight": "then pixels",
+						"tag": "h1",
+						"text": "Say in one sentence what makes your agency different.",
+						"align": "start",
+						"tone": "dark"
+					},
+					"elements": []
+				}
+			]
+		},
+		{
+			"id": "",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"boxed_width": {
+					"unit": "px",
+					"size": 1200,
+					"sizes": []
+				},
+				"flex_gap": {
+					"unit": "px",
+					"size": 44,
+					"column": "44",
+					"row": "44",
+					"isLinked": true
+				},
+				"padding": {
+					"unit": "px",
+					"top": "96",
+					"right": "20",
+					"bottom": "96",
+					"left": "20",
+					"isLinked": false
+				},
+				"padding_mobile": {
+					"unit": "px",
+					"top": "64",
+					"right": "20",
+					"bottom": "64",
+					"left": "20",
+					"isLinked": false
+				},
+				"flex_direction": "row",
+				"flex_direction_tablet": "column",
+				"flex_align_items": "center"
+			},
+			"elements": [
+				{
+					"id": "",
+					"elType": "container",
+					"isInner": true,
+					"settings": {
+						"content_width": "full",
+						"padding": {
+							"unit": "px",
+							"top": "0",
+							"right": "0",
+							"bottom": "0",
+							"left": "0",
+							"isLinked": false
+						},
+						"width": {
+							"unit": "%",
+							"size": 50
+						},
+						"width_tablet": {
+							"unit": "%",
+							"size": 100
+						}
+					},
+					"elements": [
+						{
+							"id": "",
+							"elType": "widget",
+							"widgetType": "zopra-heading",
+							"isInner": false,
+							"settings": {
+								"label": "Our story",
+								"title": "A small team that",
+								"highlight": "cares about results",
+								"tag": "h2",
+								"text": "Write here when and why you started, who works with you, and what clients can expect. Two or three honest sentences are enough.",
+								"align": "start"
+							},
+							"elements": []
+						}
+					]
+				},
+				{
+					"id": "",
+					"elType": "container",
+					"isInner": true,
+					"settings": {
+						"content_width": "full",
+						"padding": {
+							"unit": "px",
+							"top": "0",
+							"right": "0",
+							"bottom": "0",
+							"left": "0",
+							"isLinked": false
+						},
+						"width": {
+							"unit": "%",
+							"size": 50
+						},
+						"width_tablet": {
+							"unit": "%",
+							"size": 100
+						}
+					},
+					"elements": [
+						{
+							"id": "",
+							"elType": "widget",
+							"widgetType": "image",
+							"isInner": false,
+							"settings": {
+								"image": {
+									"url": "{{image:work-3.webp}}",
+									"id": ""
+								},
+								"image_size": "large",
+								"image_border_radius": {
+									"unit": "px",
+									"top": "20",
+									"right": "20",
+									"bottom": "20",
+									"left": "20",
+									"isLinked": true
+								}
+							},
+							"elements": []
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"boxed_width": {
+					"unit": "px",
+					"size": 1200,
+					"sizes": []
+				},
+				"flex_gap": {
+					"unit": "px",
+					"size": 44,
+					"column": "44",
+					"row": "44",
+					"isLinked": true
+				},
+				"padding": {
+					"unit": "px",
+					"top": "96",
+					"right": "20",
+					"bottom": "96",
+					"left": "20",
+					"isLinked": false
+				},
+				"padding_mobile": {
+					"unit": "px",
+					"top": "64",
+					"right": "20",
+					"bottom": "64",
+					"left": "20",
+					"isLinked": false
+				},
+				"background_background": "classic",
+				"background_color": "#f7f3ff"
+			},
+			"elements": [
+				{
+					"id": "",
+					"elType": "widget",
+					"widgetType": "zopra-heading",
+					"isInner": false,
+					"settings": {
+						"label": "What you can count on",
+						"title": "How we treat",
+						"highlight": "your project",
+						"tag": "h2",
+						"align": "start"
+					},
+					"elements": []
+				},
+				{
+					"id": "",
+					"elType": "widget",
+					"widgetType": "zopra-cards",
+					"isInner": false,
+					"settings": {
+						"more": "",
+						"columns": "3",
+						"columns_tablet": "2",
+						"columns_mobile": "1",
+						"items": [
+							{
+								"title": "Clear prices",
+								"icon": {
+									"value": "fas fa-receipt",
+									"library": "fa-solid"
+								},
+								"text": "You know the cost before we start.",
+								"_id": "i000001"
+							},
+							{
+								"title": "One contact person",
+								"icon": {
+									"value": "fas fa-user",
+									"library": "fa-solid"
+								},
+								"text": "You always talk to someone who knows your project.",
+								"_id": "i000002"
+							},
+							{
+								"title": "Your site is yours",
+								"icon": {
+									"value": "fas fa-key",
+									"library": "fa-solid"
+								},
+								"text": "You get every login when the work is finished.",
+								"_id": "i000003"
+							}
+						]
+					},
+					"elements": []
+				}
+			]
+		},
+		{
+			"id": "",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"boxed_width": {
+					"unit": "px",
+					"size": 1200,
+					"sizes": []
+				},
+				"flex_gap": {
+					"unit": "px",
+					"size": 44,
+					"column": "44",
+					"row": "44",
+					"isLinked": true
+				},
+				"padding": {
+					"unit": "px",
+					"top": "80",
+					"right": "20",
+					"bottom": "80",
+					"left": "20",
+					"isLinked": false
+				},
+				"padding_mobile": {
+					"unit": "px",
+					"top": "48",
+					"right": "20",
+					"bottom": "48",
+					"left": "20",
+					"isLinked": false
+				}
+			},
+			"elements": [
+				{
+					"id": "",
+					"elType": "widget",
+					"widgetType": "zopra-banner",
+					"isInner": false,
+					"settings": {
+						"title": "Have a project in mind?",
+						"tag": "h2",
+						"text": "Tell us what you need. We will answer with a free quote.",
+						"first_text": "Get a free quote",
+						"first_link": {
+							"url": "{{page:contact}}",
+							"is_external": "",
+							"nofollow": "",
+							"custom_attributes": ""
+						},
+						"second_text": ""
+					},
+					"elements": []
+				}
+			]
+		}
+	],
+	"page_settings": []
+}

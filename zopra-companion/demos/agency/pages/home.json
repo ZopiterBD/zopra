@@ -1,0 +1,706 @@
+{
+	"content": [
+		{
+			"id": "",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"boxed_width": {
+					"unit": "px",
+					"size": 1200,
+					"sizes": []
+				},
+				"flex_gap": {
+					"unit": "px",
+					"size": 44,
+					"column": "44",
+					"row": "44",
+					"isLinked": true
+				},
+				"padding": {
+					"unit": "px",
+					"top": "100",
+					"right": "20",
+					"bottom": "100",
+					"left": "20",
+					"isLinked": false
+				},
+				"padding_mobile": {
+					"unit": "px",
+					"top": "56",
+					"right": "20",
+					"bottom": "56",
+					"left": "20",
+					"isLinked": false
+				},
+				"flex_direction": "row",
+				"flex_direction_tablet": "column",
+				"flex_align_items": "center",
+				"background_background": "classic",
+				"background_color": "#020a2e"
+			},
+			"elements": [
+				{
+					"id": "",
+					"elType": "container",
+					"isInner": true,
+					"settings": {
+						"content_width": "full",
+						"padding": {
+							"unit": "px",
+							"top": "0",
+							"right": "0",
+							"bottom": "0",
+							"left": "0",
+							"isLinked": false
+						},
+						"width": {
+							"unit": "%",
+							"size": 54
+						},
+						"width_tablet": {
+							"unit": "%",
+							"size": 100
+						}
+					},
+					"elements": [
+						{
+							"id": "",
+							"elType": "widget",
+							"widgetType": "zopra-hero",
+							"isInner": false,
+							"settings": {
+								"label": "Digital agency",
+								"before": "We build",
+								"words": "websites\nonline stores\nbrands",
+								"after": "that bring customers",
+								"tag": "h1",
+								"text": "Write here in one or two sentences what your agency does and who you do it for.",
+								"first_text": "Get a free quote",
+								"first_link": {
+									"url": "{{page:contact}}",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								},
+								"second_text": "See our work",
+								"second_link": {
+									"url": "{{page:projects}}",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								},
+								"align": "start",
+								"tone": "dark"
+							},
+							"elements": []
+						}
+					]
+				},
+				{
+					"id": "",
+					"elType": "container",
+					"isInner": true,
+					"settings": {
+						"content_width": "full",
+						"padding": {
+							"unit": "px",
+							"top": "0",
+							"right": "0",
+							"bottom": "0",
+							"left": "0",
+							"isLinked": false
+						},
+						"width": {
+							"unit": "%",
+							"size": 46
+						},
+						"width_tablet": {
+							"unit": "%",
+							"size": 100
+						}
+					},
+					"elements": [
+						{
+							"id": "",
+							"elType": "widget",
+							"widgetType": "image",
+							"isInner": false,
+							"settings": {
+								"image": {
+									"url": "{{image:hero.webp}}",
+									"id": ""
+								},
+								"image_size": "large"
+							},
+							"elements": []
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"boxed_width": {
+					"unit": "px",
+					"size": 1200,
+					"sizes": []
+				},
+				"flex_gap": {
+					"unit": "px",
+					"size": 44,
+					"column": "44",
+					"row": "44",
+					"isLinked": true
+				},
+				"padding": {
+					"unit": "px",
+					"top": "96",
+					"right": "20",
+					"bottom": "96",
+					"left": "20",
+					"isLinked": false
+				},
+				"padding_mobile": {
+					"unit": "px",
+					"top": "64",
+					"right": "20",
+					"bottom": "64",
+					"left": "20",
+					"isLinked": false
+				}
+			},
+			"elements": [
+				{
+					"id": "",
+					"elType": "widget",
+					"widgetType": "zopra-heading",
+					"isInner": false,
+					"settings": {
+						"label": "Services",
+						"title": "Everything you need",
+						"highlight": "to grow online",
+						"tag": "h2",
+						"text": "Start with one service and add others when you need them.",
+						"align": "start"
+					},
+					"elements": []
+				},
+				{
+					"id": "",
+					"elType": "widget",
+					"widgetType": "zopra-cards",
+					"isInner": false,
+					"settings": {
+						"items": [
+							{
+								"title": "Website design",
+								"icon": {
+									"value": "fas fa-desktop",
+									"library": "fa-solid"
+								},
+								"text": "A site that explains your business and works on every phone.",
+								"link": {
+									"url": "{{page:contact}}",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								},
+								"_id": "i000001"
+							},
+							{
+								"title": "Online store",
+								"icon": {
+									"value": "fas fa-shopping-bag",
+									"library": "fa-solid"
+								},
+								"text": "Products, payment and delivery, ready to take orders.",
+								"link": {
+									"url": "{{page:contact}}",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								},
+								"_id": "i000002"
+							},
+							{
+								"title": "Search engine optimization",
+								"icon": {
+									"value": "fas fa-search",
+									"library": "fa-solid"
+								},
+								"text": "Help people find you when they search for what you sell.",
+								"link": {
+									"url": "{{page:contact}}",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								},
+								"_id": "i000003"
+							},
+							{
+								"title": "Ads management",
+								"icon": {
+									"value": "fas fa-bullhorn",
+									"library": "fa-solid"
+								},
+								"text": "Ads on Facebook and Google with a clear report every month.",
+								"link": {
+									"url": "{{page:contact}}",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								},
+								"_id": "i000004"
+							},
+							{
+								"title": "Brand design",
+								"icon": {
+									"value": "fas fa-palette",
+									"library": "fa-solid"
+								},
+								"text": "Logo, colors and rules that keep your brand the same everywhere.",
+								"link": {
+									"url": "{{page:contact}}",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								},
+								"_id": "i000005"
+							},
+							{
+								"title": "Website care",
+								"icon": {
+									"value": "fas fa-shield-alt",
+									"library": "fa-solid"
+								},
+								"text": "Updates, backups and small changes, so you can do your work.",
+								"link": {
+									"url": "{{page:contact}}",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								},
+								"_id": "i000006"
+							}
+						],
+						"more": "Ask about this",
+						"columns": "3",
+						"columns_tablet": "2",
+						"columns_mobile": "1"
+					},
+					"elements": []
+				}
+			]
+		},
+		{
+			"id": "",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"boxed_width": {
+					"unit": "px",
+					"size": 1200,
+					"sizes": []
+				},
+				"flex_gap": {
+					"unit": "px",
+					"size": 44,
+					"column": "44",
+					"row": "44",
+					"isLinked": true
+				},
+				"padding": {
+					"unit": "px",
+					"top": "96",
+					"right": "20",
+					"bottom": "96",
+					"left": "20",
+					"isLinked": false
+				},
+				"padding_mobile": {
+					"unit": "px",
+					"top": "64",
+					"right": "20",
+					"bottom": "64",
+					"left": "20",
+					"isLinked": false
+				},
+				"background_background": "classic",
+				"background_color": "#f7f3ff"
+			},
+			"elements": [
+				{
+					"id": "",
+					"elType": "widget",
+					"widgetType": "zopra-heading",
+					"isInner": false,
+					"settings": {
+						"label": "How we work",
+						"title": "Four steps",
+						"highlight": "from idea to launch",
+						"tag": "h2",
+						"align": "start"
+					},
+					"elements": []
+				},
+				{
+					"id": "",
+					"elType": "widget",
+					"widgetType": "zopra-steps",
+					"isInner": false,
+					"settings": {
+						"items": [
+							{
+								"title": "Talk",
+								"text": "You tell us about your business and what you want to reach.",
+								"_id": "i000001"
+							},
+							{
+								"title": "Design",
+								"text": "You see the design first and ask for changes.",
+								"_id": "i000002"
+							},
+							{
+								"title": "Build",
+								"text": "We build it and test it on phones and computers.",
+								"_id": "i000003"
+							},
+							{
+								"title": "Launch",
+								"text": "We put it online and show you how to use it.",
+								"_id": "i000004"
+							}
+						],
+						"columns": "4",
+						"columns_tablet": "2",
+						"columns_mobile": "1"
+					},
+					"elements": []
+				}
+			]
+		},
+		{
+			"id": "",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"boxed_width": {
+					"unit": "px",
+					"size": 1200,
+					"sizes": []
+				},
+				"flex_gap": {
+					"unit": "px",
+					"size": 44,
+					"column": "44",
+					"row": "44",
+					"isLinked": true
+				},
+				"padding": {
+					"unit": "px",
+					"top": "96",
+					"right": "20",
+					"bottom": "96",
+					"left": "20",
+					"isLinked": false
+				},
+				"padding_mobile": {
+					"unit": "px",
+					"top": "64",
+					"right": "20",
+					"bottom": "64",
+					"left": "20",
+					"isLinked": false
+				}
+			},
+			"elements": [
+				{
+					"id": "",
+					"elType": "widget",
+					"widgetType": "zopra-heading",
+					"isInner": false,
+					"settings": {
+						"label": "Projects",
+						"title": "Some of our",
+						"highlight": "recent work",
+						"tag": "h2",
+						"text": "Replace these pictures with your own projects.",
+						"align": "start"
+					},
+					"elements": []
+				},
+				{
+					"id": "",
+					"elType": "widget",
+					"widgetType": "zopra-portfolio",
+					"isInner": false,
+					"settings": {
+						"items": [
+							{
+								"title": "Project name 1",
+								"group": "Website",
+								"image": {
+									"url": "{{image:work-1.webp}}",
+									"id": ""
+								},
+								"_id": "i000001"
+							},
+							{
+								"title": "Project name 2",
+								"group": "Online store",
+								"image": {
+									"url": "{{image:work-2.webp}}",
+									"id": ""
+								},
+								"_id": "i000002"
+							},
+							{
+								"title": "Project name 3",
+								"group": "Brand",
+								"image": {
+									"url": "{{image:work-3.webp}}",
+									"id": ""
+								},
+								"_id": "i000003"
+							},
+							{
+								"title": "Project name 4",
+								"group": "Website",
+								"image": {
+									"url": "{{image:work-4.webp}}",
+									"id": ""
+								},
+								"_id": "i000004"
+							}
+						],
+						"all": "All",
+						"columns": "2",
+						"columns_tablet": "2",
+						"columns_mobile": "1"
+					},
+					"elements": []
+				}
+			]
+		},
+		{
+			"id": "",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"boxed_width": {
+					"unit": "px",
+					"size": 1200,
+					"sizes": []
+				},
+				"flex_gap": {
+					"unit": "px",
+					"size": 44,
+					"column": "44",
+					"row": "44",
+					"isLinked": true
+				},
+				"padding": {
+					"unit": "px",
+					"top": "96",
+					"right": "20",
+					"bottom": "96",
+					"left": "20",
+					"isLinked": false
+				},
+				"padding_mobile": {
+					"unit": "px",
+					"top": "64",
+					"right": "20",
+					"bottom": "64",
+					"left": "20",
+					"isLinked": false
+				},
+				"background_background": "classic",
+				"background_color": "#020a2e"
+			},
+			"elements": [
+				{
+					"id": "",
+					"elType": "widget",
+					"widgetType": "zopra-heading",
+					"isInner": false,
+					"settings": {
+						"label": "Redesign",
+						"title": "See the difference",
+						"highlight": "before and after",
+						"tag": "h2",
+						"text": "Move the handle to compare the old site with the new one.",
+						"align": "center",
+						"tone": "dark"
+					},
+					"elements": []
+				},
+				{
+					"id": "",
+					"elType": "widget",
+					"widgetType": "zopra-before-after",
+					"isInner": false,
+					"settings": {
+						"before": {
+							"url": "{{image:before.webp}}",
+							"id": ""
+						},
+						"before_label": "Before",
+						"after": {
+							"url": "{{image:after.webp}}",
+							"id": ""
+						},
+						"after_label": "After",
+						"start": 50
+					},
+					"elements": []
+				}
+			]
+		},
+		{
+			"id": "",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"boxed_width": {
+					"unit": "px",
+					"size": 860,
+					"sizes": []
+				},
+				"flex_gap": {
+					"unit": "px",
+					"size": 44,
+					"column": "44",
+					"row": "44",
+					"isLinked": true
+				},
+				"padding": {
+					"unit": "px",
+					"top": "96",
+					"right": "20",
+					"bottom": "96",
+					"left": "20",
+					"isLinked": false
+				},
+				"padding_mobile": {
+					"unit": "px",
+					"top": "64",
+					"right": "20",
+					"bottom": "64",
+					"left": "20",
+					"isLinked": false
+				}
+			},
+			"elements": [
+				{
+					"id": "",
+					"elType": "widget",
+					"widgetType": "zopra-heading",
+					"isInner": false,
+					"settings": {
+						"label": "Questions",
+						"title": "Good to know",
+						"highlight": "before we start",
+						"tag": "h2",
+						"align": "center"
+					},
+					"elements": []
+				},
+				{
+					"id": "",
+					"elType": "widget",
+					"widgetType": "zopra-faq",
+					"isInner": false,
+					"settings": {
+						"first_open": "yes",
+						"items": [
+							{
+								"title": "How do we start?",
+								"text": "Send us a short message about your project. Write here what happens next.",
+								"_id": "i000001"
+							},
+							{
+								"title": "How long does it take?",
+								"text": "Write here how long your usual projects take.",
+								"_id": "i000002"
+							},
+							{
+								"title": "What do you need from me?",
+								"text": "Write here what a client should prepare, such as a logo, text and pictures.",
+								"_id": "i000003"
+							},
+							{
+								"title": "What happens after the launch?",
+								"text": "Write here how you help clients later.",
+								"_id": "i000004"
+							}
+						]
+					},
+					"elements": []
+				}
+			]
+		},
+		{
+			"id": "",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"boxed_width": {
+					"unit": "px",
+					"size": 1200,
+					"sizes": []
+				},
+				"flex_gap": {
+					"unit": "px",
+					"size": 44,
+					"column": "44",
+					"row": "44",
+					"isLinked": true
+				},
+				"padding": {
+					"unit": "px",
+					"top": "80",
+					"right": "20",
+					"bottom": "80",
+					"left": "20",
+					"isLinked": false
+				},
+				"padding_mobile": {
+					"unit": "px",
+					"top": "48",
+					"right": "20",
+					"bottom": "48",
+					"left": "20",
+					"isLinked": false
+				}
+			},
+			"elements": [
+				{
+					"id": "",
+					"elType": "widget",
+					"widgetType": "zopra-banner",
+					"isInner": false,
+					"settings": {
+						"title": "Have a project in mind?",
+						"tag": "h2",
+						"text": "Tell us what you need. We will answer with a free quote.",
+						"first_text": "Get a free quote",
+						"first_link": {
+							"url": "{{page:contact}}",
+							"is_external": "",
+							"nofollow": "",
+							"custom_attributes": ""
+						},
+						"second_text": ""
+					},
+					"elements": []
+				}
+			]
+		}
+	],
+	"page_settings": []
+}
