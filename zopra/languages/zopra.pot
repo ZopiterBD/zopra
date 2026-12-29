@@ -1,0 +1,999 @@
+# Copyright (C) 2026 Zopiter
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-29T14:12:33+00:00\n"
+"Project-Id-Version: Zopra 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/zopra\n"
+"X-Domain: zopra\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Theme Name of the theme
+#: style.css:2
+msgid "Zopra"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css:3
+msgid "https://github.com/ZopiterBD/zopra"
+msgstr ""
+
+#. Description of the theme
+#: style.css:6
+msgid "Zopra is a fast, lightweight theme for agencies, businesses and blogs. Change your logo, colors, fonts, header, footer and layout in the Customizer with a live preview and clear instructions. It works with the block editor and with Elementor, loads no jQuery, and is ready for translation, right-to-left languages and keyboard users."
+msgstr ""
+
+#. Author of the theme
+#: style.css:4
+msgid "Zopiter"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css:5
+msgid "https://zopiter.com/"
+msgstr ""
+
+#: 404.php:14
+msgid "This page could not be found"
+msgstr ""
+
+#: 404.php:16
+msgid "The address may be wrong, or the page may have moved. Try a search, or go back to the home page."
+msgstr ""
+
+#: 404.php:18
+msgid "Go to the home page"
+msgstr ""
+
+#: comments.php:28
+msgid "Comments are closed."
+msgstr ""
+
+#: footer.php:16
+msgid "Back to top"
+msgstr ""
+
+#: header.php:18
+msgid "Skip to content"
+msgstr ""
+
+#: inc/admin-page.php:16
+#: inc/admin-page.php:46
+msgid "Zopra guide"
+msgstr ""
+
+#: inc/admin-page.php:36
+msgid "Add your logo and site icon"
+msgstr ""
+
+#: inc/admin-page.php:36
+msgid "Upload your logo and set its size. The site icon (favicon) is the small picture in the browser tab. Use a square picture of at least 512 by 512 pixels."
+msgstr ""
+
+#: inc/admin-page.php:36
+msgid "Open Site Identity"
+msgstr ""
+
+#: inc/admin-page.php:37
+msgid "Choose your colors"
+msgstr ""
+
+#: inc/admin-page.php:37
+msgid "Click a ready color set, or pick each color yourself."
+msgstr ""
+
+#: inc/admin-page.php:37
+msgid "Open Colors"
+msgstr ""
+
+#: inc/admin-page.php:38
+msgid "Choose your fonts"
+msgstr ""
+
+#: inc/admin-page.php:38
+msgid "Choose fonts for text and headings and set their size. Bangla fonts are in the list too."
+msgstr ""
+
+#: inc/admin-page.php:38
+msgid "Open Fonts"
+msgstr ""
+
+#: inc/admin-page.php:39
+msgid "Make your menu"
+msgstr ""
+
+#: inc/admin-page.php:39
+msgid "Create a menu, add your pages, then tick \"Header menu\" under Menu Locations."
+msgstr ""
+
+#: inc/admin-page.php:39
+msgid "Open Menus"
+msgstr ""
+
+#: inc/admin-page.php:40
+msgid "Set up the header"
+msgstr ""
+
+#: inc/admin-page.php:40
+msgid "Choose a header style, add a button, and decide if the header stays on screen."
+msgstr ""
+
+#: inc/admin-page.php:40
+msgid "Open Header"
+msgstr ""
+
+#: inc/admin-page.php:41
+msgid "Set up the footer"
+msgstr ""
+
+#: inc/admin-page.php:41
+msgid "Choose the number of columns and write your copyright text. Fill the columns in Widgets."
+msgstr ""
+
+#: inc/admin-page.php:41
+msgid "Open Footer"
+msgstr ""
+
+#: inc/admin-page.php:42
+msgid "Choose your home page"
+msgstr ""
+
+#: inc/admin-page.php:42
+msgid "Select \"A static page\" and pick the page visitors should see first."
+msgstr ""
+
+#: inc/admin-page.php:42
+msgid "Open Homepage Settings"
+msgstr ""
+
+#: inc/admin-page.php:47
+msgid "Follow these steps to set up your site. Each button opens the right setting with a live preview. Press Publish there to save."
+msgstr ""
+
+#: inc/admin-page.php:58
+msgid "Build pages with Elementor (optional)"
+msgstr ""
+
+#: inc/admin-page.php:60
+msgid "Elementor is active. Pages you make with it use the full screen width by themselves."
+msgstr ""
+
+#: inc/admin-page.php:61
+msgid "To use your Zopra colors and fonts in Elementor, open Elementor > Settings and tick \"Disable Default Colors\" and \"Disable Default Fonts\"."
+msgstr ""
+
+#: inc/admin-page.php:63
+msgid "Zopra works well without Elementor. If you like to build pages by drag and drop, you can install the free Elementor plugin from WordPress.org."
+msgstr ""
+
+#: inc/admin-page.php:65
+msgid "Find Elementor"
+msgstr ""
+
+#: inc/admin-page.php:71
+msgid "Change one page only"
+msgstr ""
+
+#: inc/admin-page.php:72
+msgid "Edit the page and find the \"Zopra page options\" box in the settings sidebar. There you can hide the title, header or footer, change the width and choose a sidebar."
+msgstr ""
+
+#: inc/admin-page.php:91
+msgid "Thank you for choosing Zopra."
+msgstr ""
+
+#: inc/admin-page.php:92
+msgid "Open the setup guide"
+msgstr ""
+
+#. translators: %s: option name.
+#: inc/class-zopra-range-control.php:51
+#, php-format
+msgid "Reset %s"
+msgstr ""
+
+#: inc/customizer.php:20
+msgid "Violet"
+msgstr ""
+
+#: inc/customizer.php:21
+msgid "Ocean"
+msgstr ""
+
+#: inc/customizer.php:22
+msgid "Forest"
+msgstr ""
+
+#: inc/customizer.php:23
+msgid "Sunset"
+msgstr ""
+
+#: inc/customizer.php:24
+msgid "Black and white"
+msgstr ""
+
+#: inc/customizer.php:60
+msgid "Colors"
+msgstr ""
+
+#: inc/customizer.php:60
+msgid "Pick a ready color set first. Then change any single color below if you want to."
+msgstr ""
+
+#: inc/customizer.php:61
+msgid "Fonts"
+msgstr ""
+
+#: inc/customizer.php:61
+msgid "Choose one font for text and one for headings. Fonts marked \"Fast\" load from your own site, so pages open faster."
+msgstr ""
+
+#: inc/customizer.php:62
+msgid "Layout"
+msgstr ""
+
+#: inc/customizer.php:62
+msgid "Set how wide the content is and where the sidebar goes. You can change this for one page in the \"Zopra page options\" box when you edit that page."
+msgstr ""
+
+#: inc/customizer.php:63
+msgid "Buttons"
+msgstr ""
+
+#: inc/customizer.php:63
+msgid "These settings change every button of the theme and the block editor. Elementor buttons follow them too when you turn off the default colors and fonts in Elementor > Settings."
+msgstr ""
+
+#: inc/customizer.php:64
+#: inc/page-options.php:75
+msgid "Header"
+msgstr ""
+
+#: inc/customizer.php:64
+msgid "The header is the top part with your logo and menu. To choose the menu links, go back and open Menus."
+msgstr ""
+
+#: inc/customizer.php:65
+msgid "Top bar"
+msgstr ""
+
+#: inc/customizer.php:65
+msgid "A thin line above the header for a short message, phone number and email."
+msgstr ""
+
+#: inc/customizer.php:66
+msgid "Footer"
+msgstr ""
+
+#: inc/customizer.php:66
+msgid "The footer is the bottom part of every page. To fill the columns, go back, open Widgets and add blocks to \"Footer column 1\" to \"Footer column 4\"."
+msgstr ""
+
+#: inc/customizer.php:67
+msgid "Blog"
+msgstr ""
+
+#: inc/customizer.php:67
+msgid "Choose how the list of posts and single posts look. Open your blog page in the preview to see the changes."
+msgstr ""
+
+#: inc/customizer.php:68
+msgid "Social profiles"
+msgstr ""
+
+#: inc/customizer.php:68
+msgid "Paste the full address of each profile. Leave a box empty to hide its icon. The icons show in the top bar and footer."
+msgstr ""
+
+#: inc/customizer.php:81
+#: inc/page-options.php:27
+msgid "No sidebar"
+msgstr ""
+
+#: inc/customizer.php:82
+#: inc/page-options.php:28
+msgid "Left"
+msgstr ""
+
+#: inc/customizer.php:83
+#: inc/page-options.php:29
+msgid "Right"
+msgstr ""
+
+#: inc/customizer.php:86
+#: inc/page-options.php:21
+msgid "Normal width"
+msgstr ""
+
+#: inc/customizer.php:87
+#: inc/page-options.php:22
+msgid "Narrow, for reading"
+msgstr ""
+
+#: inc/customizer.php:88
+#: inc/page-options.php:23
+msgid "Full width, edge to edge"
+msgstr ""
+
+#: inc/customizer.php:92
+msgid "Fast"
+msgstr ""
+
+#: inc/customizer.php:105
+msgid "Logo width on computers"
+msgstr ""
+
+#: inc/customizer.php:116
+msgid "Logo width on phones"
+msgstr ""
+
+#: inc/customizer.php:124
+msgid "Logo for the transparent header"
+msgstr ""
+
+#: inc/customizer.php:124
+msgid "Optional. A light logo that shows when the header is transparent."
+msgstr ""
+
+#: inc/customizer.php:125
+msgid "Show the site title"
+msgstr ""
+
+#: inc/customizer.php:125
+msgid "Turn this off if your logo already has the name."
+msgstr ""
+
+#: inc/customizer.php:126
+msgid "Show the tagline"
+msgstr ""
+
+#: inc/customizer.php:129
+msgid "Ready color sets"
+msgstr ""
+
+#: inc/customizer.php:129
+msgid "This also changes the button, header and footer colors."
+msgstr ""
+
+#: inc/customizer.php:130
+#: inc/setup.php:37
+msgid "Primary"
+msgstr ""
+
+#: inc/customizer.php:130
+msgid "Your main brand color. Links and buttons follow it until you give them their own color."
+msgstr ""
+
+#: inc/customizer.php:131
+#: inc/setup.php:38
+msgid "Accent"
+msgstr ""
+
+#: inc/customizer.php:131
+msgid "A second brand color for small details."
+msgstr ""
+
+#: inc/customizer.php:132
+#: inc/setup.php:39
+msgid "Headings"
+msgstr ""
+
+#: inc/customizer.php:133
+#: inc/customizer.php:244
+#: inc/customizer.php:350
+#: inc/customizer.php:384
+#: inc/setup.php:40
+msgid "Text"
+msgstr ""
+
+#: inc/customizer.php:133
+msgid "Keep it dark on a light background so it is easy to read."
+msgstr ""
+
+#: inc/customizer.php:134
+msgid "Links"
+msgstr ""
+
+#: inc/customizer.php:135
+msgid "Links under the mouse"
+msgstr ""
+
+#: inc/customizer.php:136
+#: inc/setup.php:42
+msgid "Page background"
+msgstr ""
+
+#: inc/customizer.php:137
+#: inc/setup.php:41
+msgid "Light background"
+msgstr ""
+
+#: inc/customizer.php:137
+msgid "Used behind boxes such as the author box."
+msgstr ""
+
+#: inc/customizer.php:138
+msgid "Lines and borders"
+msgstr ""
+
+#: inc/customizer.php:141
+msgid "Text font"
+msgstr ""
+
+#: inc/customizer.php:141
+msgid "For Bangla text choose Hind Siliguri, Noto Sans Bengali, Noto Serif Bengali or Baloo Da 2. Fonts without \"Fast\" load from Google, which receives your visitors' IP address."
+msgstr ""
+
+#: inc/customizer.php:142
+msgid "Heading font"
+msgstr ""
+
+#: inc/customizer.php:142
+msgid "Using the same font as the text keeps the site fastest."
+msgstr ""
+
+#: inc/customizer.php:146
+msgid "Text size"
+msgstr ""
+
+#: inc/customizer.php:157
+msgid "Space between text lines"
+msgstr ""
+
+#: inc/customizer.php:168
+msgid "Heading thickness"
+msgstr ""
+
+#: inc/customizer.php:172
+#: inc/page-options.php:34
+msgid "Normal"
+msgstr ""
+
+#: inc/customizer.php:173
+msgid "Medium"
+msgstr ""
+
+#: inc/customizer.php:174
+msgid "Semi bold"
+msgstr ""
+
+#: inc/customizer.php:175
+msgid "Bold"
+msgstr ""
+
+#: inc/customizer.php:182
+msgid "Space between heading lines"
+msgstr ""
+
+#: inc/customizer.php:190
+msgid "Heading 1 size"
+msgstr ""
+
+#: inc/customizer.php:190
+msgid "Sizes are for computers. Large headings get smaller on phones by themselves."
+msgstr ""
+
+#: inc/customizer.php:191
+msgid "Heading 2 size"
+msgstr ""
+
+#: inc/customizer.php:192
+msgid "Heading 3 size"
+msgstr ""
+
+#: inc/customizer.php:193
+msgid "Heading 4 size"
+msgstr ""
+
+#: inc/customizer.php:194
+msgid "Heading 5 size"
+msgstr ""
+
+#: inc/customizer.php:195
+msgid "Heading 6 size"
+msgstr ""
+
+#: inc/customizer.php:201
+msgid "Site width"
+msgstr ""
+
+#: inc/customizer.php:202
+msgid "The widest the content can be. 1200 suits most sites."
+msgstr ""
+
+#: inc/customizer.php:213
+msgid "Narrow width"
+msgstr ""
+
+#: inc/customizer.php:214
+msgid "Used by pages and posts with the narrow layout."
+msgstr ""
+
+#: inc/customizer.php:225
+msgid "Space above and below the content"
+msgstr ""
+
+#: inc/customizer.php:233
+msgid "Page width"
+msgstr ""
+
+#: inc/customizer.php:234
+msgid "Post width"
+msgstr ""
+
+#: inc/customizer.php:235
+msgid "Full width for Elementor pages"
+msgstr ""
+
+#: inc/customizer.php:235
+msgid "Pages made with Elementor use the whole screen width and hide the page title by themselves."
+msgstr ""
+
+#: inc/customizer.php:236
+msgid "Sidebar on pages"
+msgstr ""
+
+#: inc/customizer.php:236
+msgid "A sidebar shows only after you add blocks to it: go back, open Widgets, then Sidebar."
+msgstr ""
+
+#: inc/customizer.php:237
+msgid "Sidebar on posts"
+msgstr ""
+
+#: inc/customizer.php:238
+msgid "Sidebar on the blog and archives"
+msgstr ""
+
+#: inc/customizer.php:239
+msgid "Show breadcrumbs"
+msgstr ""
+
+#: inc/customizer.php:239
+msgid "Small links above the title that show where the visitor is, such as Home / Blog."
+msgstr ""
+
+#: inc/customizer.php:240
+msgid "Show the \"Back to top\" button"
+msgstr ""
+
+#: inc/customizer.php:243
+#: inc/customizer.php:308
+#: inc/customizer.php:349
+#: inc/customizer.php:383
+msgid "Background"
+msgstr ""
+
+#: inc/customizer.php:245
+msgid "Background under the mouse"
+msgstr ""
+
+#: inc/customizer.php:246
+msgid "Text under the mouse"
+msgstr ""
+
+#: inc/customizer.php:250
+msgid "Round corners"
+msgstr ""
+
+#: inc/customizer.php:251
+msgid "0 gives square corners, 50 gives a pill shape."
+msgstr ""
+
+#: inc/customizer.php:261
+msgid "Space left and right"
+msgstr ""
+
+#: inc/customizer.php:272
+msgid "Space above and below"
+msgstr ""
+
+#: inc/customizer.php:285
+msgid "Header style"
+msgstr ""
+
+#: inc/customizer.php:289
+msgid "Logo left, menu right"
+msgstr ""
+
+#: inc/customizer.php:290
+msgid "Logo left, menu in the middle"
+msgstr ""
+
+#: inc/customizer.php:291
+msgid "Logo on top, menu below"
+msgstr ""
+
+#: inc/customizer.php:295
+msgid "Keep the header on screen while scrolling"
+msgstr ""
+
+#: inc/customizer.php:296
+msgid "Show a thin line under the header"
+msgstr ""
+
+#: inc/customizer.php:300
+msgid "Header height"
+msgstr ""
+
+#: inc/customizer.php:309
+msgid "Text and menu links"
+msgstr ""
+
+#: inc/customizer.php:310
+msgid "Current link and link under the mouse"
+msgstr ""
+
+#: inc/customizer.php:311
+msgid "Show a search icon"
+msgstr ""
+
+#: inc/customizer.php:312
+msgid "Show a button"
+msgstr ""
+
+#: inc/customizer.php:312
+msgid "For example \"Get a Free Quote\"."
+msgstr ""
+
+#: inc/customizer.php:313
+msgid "Button text"
+msgstr ""
+
+#: inc/customizer.php:314
+msgid "Button link"
+msgstr ""
+
+#: inc/customizer.php:314
+msgid "Paste a full address, such as https://example.com/contact/"
+msgstr ""
+
+#: inc/customizer.php:315
+msgid "Open the button link in a new tab"
+msgstr ""
+
+#: inc/customizer.php:319
+msgid "Use the phone menu below this screen width"
+msgstr ""
+
+#: inc/customizer.php:320
+msgid "Raise this number if your menu has many links and does not fit on one line."
+msgstr ""
+
+#: inc/customizer.php:331
+msgid "Transparent header"
+msgstr ""
+
+#: inc/customizer.php:332
+msgid "The header lies over the first section. Use it when that section has a dark picture or color."
+msgstr ""
+
+#: inc/customizer.php:335
+msgid "Off"
+msgstr ""
+
+#: inc/customizer.php:336
+msgid "Home page only"
+msgstr ""
+
+#: inc/customizer.php:337
+msgid "All pages"
+msgstr ""
+
+#: inc/customizer.php:341
+msgid "Text color of the transparent header"
+msgstr ""
+
+#: inc/customizer.php:344
+msgid "Show the top bar"
+msgstr ""
+
+#: inc/customizer.php:345
+msgid "Message"
+msgstr ""
+
+#: inc/customizer.php:346
+msgid "Phone number"
+msgstr ""
+
+#: inc/customizer.php:347
+msgid "Email"
+msgstr ""
+
+#: inc/customizer.php:348
+#: inc/customizer.php:382
+msgid "Show social icons"
+msgstr ""
+
+#: inc/customizer.php:356
+msgid "Number of columns"
+msgstr ""
+
+#: inc/customizer.php:357
+msgid "Empty columns stay hidden."
+msgstr ""
+
+#: inc/customizer.php:360
+msgid "No columns"
+msgstr ""
+
+#: inc/customizer.php:371
+msgid "Bottom line style"
+msgstr ""
+
+#: inc/customizer.php:375
+msgid "Text left, links right"
+msgstr ""
+
+#: inc/customizer.php:376
+msgid "Everything in the middle"
+msgstr ""
+
+#: inc/customizer.php:380
+msgid "Copyright text"
+msgstr ""
+
+#: inc/customizer.php:380
+msgid "Write {year} for the current year and {site} for your site name."
+msgstr ""
+
+#: inc/customizer.php:381
+msgid "Show the \"Zopra theme\" credit"
+msgstr ""
+
+#: inc/customizer.php:385
+msgid "Titles and links"
+msgstr ""
+
+#: inc/customizer.php:391
+msgid "List style"
+msgstr ""
+
+#: inc/customizer.php:395
+msgid "Grid"
+msgstr ""
+
+#: inc/customizer.php:396
+msgid "List, picture on the side"
+msgstr ""
+
+#: inc/customizer.php:403
+msgid "Grid columns"
+msgstr ""
+
+#: inc/customizer.php:413
+msgid "Show pictures in the list"
+msgstr ""
+
+#: inc/customizer.php:417
+msgid "Words in the short text"
+msgstr ""
+
+#: inc/customizer.php:424
+msgid "Show \"Read more\""
+msgstr ""
+
+#: inc/customizer.php:425
+msgid "Show the date"
+msgstr ""
+
+#: inc/customizer.php:426
+msgid "Show the author"
+msgstr ""
+
+#: inc/customizer.php:427
+msgid "Show the category"
+msgstr ""
+
+#: inc/customizer.php:428
+msgid "Show the number of comments"
+msgstr ""
+
+#: inc/customizer.php:429
+msgid "Single post: show the main picture"
+msgstr ""
+
+#: inc/customizer.php:430
+msgid "Single post: show tags"
+msgstr ""
+
+#: inc/customizer.php:431
+msgid "Single post: show the author box"
+msgstr ""
+
+#: inc/customizer.php:431
+msgid "It shows when the author has a biography in Users > Profile."
+msgstr ""
+
+#: inc/customizer.php:432
+msgid "Single post: show previous and next links"
+msgstr ""
+
+#: inc/customizer.php:436
+msgid "For example https://wa.me/8801XXXXXXXXX"
+msgstr ""
+
+#: inc/customizer.php:499
+msgid "Zopra theme options"
+msgstr ""
+
+#: inc/customizer.php:500
+msgid "Change something and look at the preview. Nothing changes on your site until you press Publish."
+msgstr ""
+
+#: inc/page-options.php:20
+#: inc/page-options.php:26
+#: inc/page-options.php:32
+msgid "Same as Customizer"
+msgstr ""
+
+#: inc/page-options.php:33
+msgid "Transparent"
+msgstr ""
+
+#: inc/page-options.php:60
+msgid "Zopra page options"
+msgstr ""
+
+#: inc/page-options.php:73
+msgid "Content width"
+msgstr ""
+
+#: inc/page-options.php:74
+#: inc/setup.php:84
+#: sidebar.php:12
+msgid "Sidebar"
+msgstr ""
+
+#: inc/page-options.php:78
+msgid "Hide the page title"
+msgstr ""
+
+#: inc/page-options.php:79
+msgid "Hide the header"
+msgstr ""
+
+#: inc/page-options.php:80
+msgid "Hide the footer"
+msgstr ""
+
+#: inc/page-options.php:85
+msgid "These settings change this page only."
+msgstr ""
+
+#: inc/setup.php:56
+#: template-parts/header/site-header.php:32
+msgid "Header menu"
+msgstr ""
+
+#: inc/setup.php:57
+#: template-parts/footer/site-footer.php:45
+msgid "Footer menu"
+msgstr ""
+
+#: inc/setup.php:86
+msgid "Shown beside pages and posts when you turn on a sidebar in Customize > Layout."
+msgstr ""
+
+#. translators: %d: footer column number.
+#: inc/setup.php:94
+#, php-format
+msgid "Footer column %d"
+msgstr ""
+
+#: inc/setup.php:96
+msgid "Shown in the footer. Choose how many columns to use in Customize > Footer."
+msgstr ""
+
+#. translators: %s: menu item name.
+#: inc/template-tags.php:201
+#, php-format
+msgid "Submenu of %s"
+msgstr ""
+
+#. translators: %s: social network name.
+#: inc/template-tags.php:258
+#, php-format
+msgid "%s (opens in a new tab)"
+msgstr ""
+
+#. translators: %s: author name.
+#: inc/template-tags.php:300
+#, php-format
+msgid "By %s"
+msgstr ""
+
+#: inc/template-tags.php:323
+msgid "Home"
+msgstr ""
+
+#: inc/template-tags.php:344
+msgid "Search results"
+msgstr ""
+
+#: inc/template-tags.php:346
+msgid "Page not found"
+msgstr ""
+
+#: inc/template-tags.php:351
+msgid "Breadcrumbs"
+msgstr ""
+
+#. translators: %s: search words.
+#: index.php:19
+#, php-format
+msgid "Search results for: %s"
+msgstr ""
+
+#: index.php:50
+msgid "Previous"
+msgstr ""
+
+#: index.php:51
+msgid "Next"
+msgstr ""
+
+#: singular.php:22
+msgid "Previous post"
+msgstr ""
+
+#: singular.php:23
+msgid "Next post"
+msgstr ""
+
+#: template-parts/content/card.php:22
+msgid "Read more"
+msgstr ""
+
+#: template-parts/content/none.php:11
+msgid "Nothing matched your search. Try other words."
+msgstr ""
+
+#: template-parts/content/none.php:14
+msgid "There are no posts yet. Write your first post."
+msgstr ""
+
+#: template-parts/content/none.php:16
+msgid "There are no posts yet."
+msgstr ""
+
+#: template-parts/content/singular.php:29
+msgid "Pages:"
+msgstr ""
+
+#: template-parts/content/singular.php:37
+msgid "Tags: "
+msgstr ""
+
+#. translators: %s: link to the theme author.
+#: template-parts/footer/site-footer.php:32
+#, php-format
+msgid "| Zopra theme by %s"
+msgstr ""
+
+#: template-parts/header/site-header.php:12
+msgid "Contact details"
+msgstr ""
+
+#: template-parts/header/site-header.php:49
+msgid "Search"
+msgstr ""
+
+#: template-parts/header/site-header.php:56
+msgid "Menu"
+msgstr ""
+
+#: template-parts/header/site-header.php:62
+msgid "Header search"
+msgstr ""
+
+#. Template Name of the theme
+#: templates/full-width.php:3
+msgid "Full width, no title"
+msgstr ""
