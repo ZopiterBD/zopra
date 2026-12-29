@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-29T14:12:33+00:00\n"
-"Project-Id-Version: Zopra 0.1.0\n"
+"POT-Creation-Date: 2026-12-29T21:50:36+00:00\n"
+"Project-Id-Version: Zopra 0.2.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/zopra\n"
 "X-Domain: zopra\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -156,31 +156,31 @@ msgstr ""
 msgid "Follow these steps to set up your site. Each button opens the right setting with a live preview. Press Publish there to save."
 msgstr ""
 
-#: inc/admin-page.php:58
-msgid "Build pages with Elementor (optional)"
+#: inc/admin-page.php:49
+msgid "Recommended plugins"
 msgstr ""
 
-#: inc/admin-page.php:60
-msgid "Elementor is active. Pages you make with it use the full screen width by themselves."
-msgstr ""
-
-#: inc/admin-page.php:61
-msgid "To use your Zopra colors and fonts in Elementor, open Elementor > Settings and tick \"Disable Default Colors\" and \"Disable Default Fonts\"."
+#: inc/admin-page.php:50
+msgid "You can use the theme without them. Install only what you need."
 msgstr ""
 
 #: inc/admin-page.php:63
-msgid "Zopra works well without Elementor. If you like to build pages by drag and drop, you can install the free Elementor plugin from WordPress.org."
+msgid "Build pages with Elementor"
+msgstr ""
+
+#: inc/admin-page.php:64
+msgid "Elementor is active. Pages you make with it use the full screen width by themselves."
 msgstr ""
 
 #: inc/admin-page.php:65
-msgid "Find Elementor"
+msgid "To use your Zopra colors and fonts in Elementor, open Elementor > Settings and tick \"Disable Default Colors\" and \"Disable Default Fonts\"."
 msgstr ""
 
-#: inc/admin-page.php:71
+#: inc/admin-page.php:70
 msgid "Change one page only"
 msgstr ""
 
-#: inc/admin-page.php:72
+#: inc/admin-page.php:71
 msgid "Edit the page and find the \"Zopra page options\" box in the settings sidebar. There you can hide the title, header or footer, change the width and choose a sidebar."
 msgstr ""
 
@@ -189,6 +189,7 @@ msgid "Thank you for choosing Zopra."
 msgstr ""
 
 #: inc/admin-page.php:92
+#: inc/recommended-plugins.php:117
 msgid "Open the setup guide"
 msgstr ""
 
@@ -865,6 +866,52 @@ msgstr ""
 
 #: inc/page-options.php:85
 msgid "These settings change this page only."
+msgstr ""
+
+#: inc/recommended-plugins.php:27
+msgid "Build pages by drag and drop."
+msgstr ""
+
+#: inc/recommended-plugins.php:33
+msgid "Extra Elementor widgets that match this theme."
+msgstr ""
+
+#: inc/recommended-plugins.php:39
+msgid "Contact forms for your pages."
+msgstr ""
+
+#: inc/recommended-plugins.php:45
+msgid "Ready demo pages in one click."
+msgstr ""
+
+#: inc/recommended-plugins.php:78
+msgid "Active"
+msgstr ""
+
+#: inc/recommended-plugins.php:82
+msgid "Activate"
+msgstr ""
+
+#: inc/recommended-plugins.php:86
+msgid "Install"
+msgstr ""
+
+#: inc/recommended-plugins.php:89
+msgid "Upload its zip file"
+msgstr ""
+
+#. translators: 1: Install, Activate or Upload its zip file, 2: plugin name.
+#: inc/recommended-plugins.php:94
+#, php-format
+msgid "%1$s: %2$s"
+msgstr ""
+
+#: inc/recommended-plugins.php:114
+msgid "Zopra works best with these plugins. All of them are free, and you can also use the theme without them."
+msgstr ""
+
+#: inc/recommended-plugins.php:118
+msgid "Hide this message"
 msgstr ""
 
 #: inc/setup.php:56

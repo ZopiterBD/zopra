@@ -1,0 +1,195 @@
+# Copyright (C) 2026 Zopiter
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-29T21:50:39+00:00\n"
+"Project-Id-Version: Zopra Demos 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/zopra-demos\n"
+"X-Domain: zopra-demos\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: zopra-demos.php:3
+msgid "Zopra Demos"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: zopra-demos.php:4
+msgid "https://github.com/ZopiterBD/zopra"
+msgstr ""
+
+#. Description of the plugin
+#: zopra-demos.php:5
+msgid "Ready demo pages in one click for the Zopra theme."
+msgstr ""
+
+#. Author of the plugin
+#: zopra-demos.php:9
+msgid "Zopiter"
+msgstr ""
+
+#. Author URI of the plugin
+#: zopra-demos.php:10
+msgid "https://zopiter.com/"
+msgstr ""
+
+#: inc/admin-page.php:30
+#: inc/admin-page.php:82
+msgid "Zopra demos"
+msgstr ""
+
+#: inc/admin-page.php:41
+msgid "Demos"
+msgstr ""
+
+#: inc/admin-page.php:66
+msgid "Importing. Please keep this page open."
+msgstr ""
+
+#: inc/admin-page.php:67
+msgid "Removing the demo."
+msgstr ""
+
+#: inc/admin-page.php:68
+msgid "Move the demo pages and sections to the trash, also the ones you edited, and bring back your old settings?"
+msgstr ""
+
+#: inc/admin-page.php:69
+msgid "Choose at least one thing to import."
+msgstr ""
+
+#: inc/admin-page.php:70
+msgid "The import stopped. Press Import to go on from here."
+msgstr ""
+
+#: inc/admin-page.php:83
+msgid "Choose a demo, press Import, and then change the text and pictures with Elementor."
+msgstr ""
+
+#: inc/admin-page.php:88
+msgid "The Zopra theme is not active. The pages will work, but the demo cannot set the menu, header and colors."
+msgstr ""
+
+#: inc/admin-page.php:99
+msgid "Please turn on JavaScript in your browser to import a demo."
+msgstr ""
+
+#: inc/admin-page.php:124
+msgid "Plugins"
+msgstr ""
+
+#: inc/admin-page.php:128
+msgid "Pages"
+msgstr ""
+
+#: inc/admin-page.php:135
+msgid "More"
+msgstr ""
+
+#: inc/admin-page.php:136
+msgid "Sections for your own pages. You find them in Elementor under Templates."
+msgstr ""
+
+#: inc/admin-page.php:137
+msgid "Menu, home page, header and colors. This replaces your current ones."
+msgstr ""
+
+#: inc/admin-page.php:141
+msgid "Import"
+msgstr ""
+
+#: inc/admin-page.php:143
+msgid "Remove this demo"
+msgstr ""
+
+#. translators: %s: plugin names.
+#: inc/admin-page.php:150
+#, php-format
+msgid "Activate these plugins first: %s."
+msgstr ""
+
+#: inc/admin-page.php:152
+msgid "This demo is on your site. Importing again only adds what is missing and does not change pages you already have."
+msgstr ""
+
+#: inc/admin-page.php:154
+msgid "Your own pages stay as they are. You can remove the demo later and get your old settings back."
+msgstr ""
+
+#: inc/admin-page.php:159
+msgid "Import progress"
+msgstr ""
+
+#: inc/admin-page.php:178
+msgid "The demo is ready."
+msgstr ""
+
+#: inc/admin-page.php:179
+msgid "View your site"
+msgstr ""
+
+#: inc/admin-page.php:180
+msgid "Edit the pages"
+msgstr ""
+
+#: inc/admin-page.php:182
+msgid "The demo was removed. Its pages are in the trash, and its pictures are still in your media library."
+msgstr ""
+
+#: inc/admin-page.php:195
+msgid "You are not allowed to import demos."
+msgstr ""
+
+#: inc/admin-page.php:201
+msgid "This demo cannot be imported now."
+msgstr ""
+
+#: inc/class-importer.php:192
+msgid "This step does not exist."
+msgstr ""
+
+#. translators: %s: file name.
+#: inc/class-importer.php:293
+#, php-format
+msgid "The picture %s is missing from the plugin."
+msgstr ""
+
+#: inc/class-importer.php:337
+msgid "The contact form could not be created."
+msgstr ""
+
+#. translators: %s: page name.
+#: inc/class-importer.php:403
+#, php-format
+msgid "The page \"%s\" could not be saved."
+msgstr ""
+
+#: inc/plugins.php:79
+msgid "needed"
+msgstr ""
+
+#: inc/plugins.php:79
+msgid "optional"
+msgstr ""
+
+#: inc/plugins.php:82
+msgid "Active"
+msgstr ""
+
+#: inc/plugins.php:85
+msgid "Activate"
+msgstr ""
+
+#: inc/plugins.php:88
+msgid "Install"
+msgstr ""
+
+#: inc/plugins.php:90
+msgid "Upload its zip file"
+msgstr ""

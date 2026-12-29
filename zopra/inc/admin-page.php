@@ -46,6 +46,10 @@ function zopra_admin_page() {
 		<h1><?php esc_html_e( 'Zopra guide', 'zopra' ); ?></h1>
 		<p><?php esc_html_e( 'Follow these steps to set up your site. Each button opens the right setting with a live preview. Press Publish there to save.', 'zopra' ); ?></p>
 
+		<h2><?php esc_html_e( 'Recommended plugins', 'zopra' ); ?></h2>
+		<p><?php esc_html_e( 'You can use the theme without them. Install only what you need.', 'zopra' ); ?></p>
+		<?php zopra_plugin_list(); ?>
+
 		<?php foreach ( $steps as $number => $step ) : ?>
 			<div class="card">
 				<h2><?php echo esc_html( ( $number + 1 ) . '. ' . $step[0] ); ?></h2>
@@ -54,18 +58,13 @@ function zopra_admin_page() {
 			</div>
 		<?php endforeach; ?>
 
-		<div class="card">
-			<h2><?php esc_html_e( 'Build pages with Elementor (optional)', 'zopra' ); ?></h2>
-			<?php if ( did_action( 'elementor/loaded' ) ) : ?>
+		<?php if ( did_action( 'elementor/loaded' ) ) : ?>
+			<div class="card">
+				<h2><?php esc_html_e( 'Build pages with Elementor', 'zopra' ); ?></h2>
 				<p><?php esc_html_e( 'Elementor is active. Pages you make with it use the full screen width by themselves.', 'zopra' ); ?></p>
 				<p><?php esc_html_e( 'To use your Zopra colors and fonts in Elementor, open Elementor > Settings and tick "Disable Default Colors" and "Disable Default Fonts".', 'zopra' ); ?></p>
-			<?php else : ?>
-				<p><?php esc_html_e( 'Zopra works well without Elementor. If you like to build pages by drag and drop, you can install the free Elementor plugin from WordPress.org.', 'zopra' ); ?></p>
-				<?php if ( current_user_can( 'install_plugins' ) ) : ?>
-					<p><a class="button" href="<?php echo esc_url( admin_url( 'plugin-install.php?tab=search&type=term&s=elementor' ) ); ?>"><?php esc_html_e( 'Find Elementor', 'zopra' ); ?></a></p>
-				<?php endif; ?>
-			<?php endif; ?>
-		</div>
+			</div>
+		<?php endif; ?>
 
 		<div class="card">
 			<h2><?php esc_html_e( 'Change one page only', 'zopra' ); ?></h2>
@@ -81,12 +80,13 @@ function zopra_admin_page() {
 function zopra_welcome_notice() {
 	global $pagenow;
 
+	// The plugin notice links to the guide too, so one of the two is enough.
 	// WordPress adds "activated" to the address; it is only read here.
-	if ( 'themes.php' !== $pagenow || ! isset( $_GET['activated'] ) || ! current_user_can( 'edit_theme_options' ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+	if ( 'themes.php' !== $pagenow || zopra_plugins_missing() || ! isset( $_GET['activated'] ) || ! current_user_can( 'edit_theme_options' ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended
 		return;
 	}
 	?>
-	<div class="notice notice-info is-dismissible">
+	<div class="notice notice-success is-dismissible">
 		<p>
 			<?php esc_html_e( 'Thank you for choosing Zopra.', 'zopra' ); ?>
 			<a href="<?php echo esc_url( admin_url( 'themes.php?page=zopra-guide' ) ); ?>"><?php esc_html_e( 'Open the setup guide', 'zopra' ); ?></a>

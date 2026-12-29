@@ -1,0 +1,40 @@
+{
+	"name": "Agency Starter",
+	"description": "A dark first screen with typing words, services, projects, a before and after picture, packages and questions. For agencies, studios and freelancers.",
+	"plugins": {
+		"elementor": true,
+		"zopra-widgets": true,
+		"contact-form-7": false
+	},
+	"pages": {
+		"home": "Home",
+		"about": "About",
+		"services": "Services",
+		"projects": "Projects",
+		"contact": "Contact"
+	},
+	"home": "home",
+	"menu": [
+		"home",
+		"about",
+		"services",
+		"projects",
+		"contact"
+	],
+	"images": [
+		"hero.webp",
+		"work-1.webp",
+		"work-2.webp",
+		"work-3.webp",
+		"work-4.webp",
+		"before.webp",
+		"after.webp"
+	],
+	"theme": {
+		"header_btn": true,
+		"header_btn_text": "Get a free quote",
+		"header_btn_url": "{{page:contact}}",
+		"header_layout": "left",
+		"header_sticky": true
+	}
+}

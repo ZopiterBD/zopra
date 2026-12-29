@@ -3,7 +3,7 @@ Contributors: zopiter
 Requires at least: 6.3
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.1.0
+Stable tag: 0.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -34,6 +34,10 @@ Zopra gives you simple settings with clear instructions. Everything is in Appear
 
 No. Zopra works with the block editor. If you use Elementor, pages you build with it fill the full screen width by themselves.
 
+= Which plugins does Zopra recommend? =
+
+Elementor, Zopra Widgets, Contact Form 7 and Zopra Demos. None of them is required, and nothing is installed until you press its button.
+
 = Can I change one page only? =
 
 Yes. Edit the page and use the "Zopra page options" box.
@@ -47,6 +51,9 @@ Go to Appearance > Customize > Zopra theme options > Footer and turn off the cre
 Zopra does not collect or send any data. The System, Georgia, Source Sans 3, Inter and Open Sans fonts load from your own site or your visitor's device. If you choose any other font, your visitors' browsers load it from Google Fonts, and Google receives their IP address. See https://policies.google.com/privacy
 
 == Changelog ==
+
+= 0.2.0 =
+* A list of recommended plugins after you activate the theme and in the Zopra guide.
 
 = 0.1.0 =
 * First version.

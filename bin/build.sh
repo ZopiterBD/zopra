@@ -1,8 +1,10 @@
 #!/bin/sh
-# Makes dist/zopra.zip, ready for Appearance > Themes > Upload Theme.
+# Makes the zip files in dist/: the theme and its two plugins, ready to upload in WordPress.
 set -e
 cd "$(dirname "$0")/.."
 mkdir -p dist
-rm -f dist/zopra.zip
-zip -rqX dist/zopra.zip zopra -x '*/.*'
-echo "dist/zopra.zip"
+for name in zopra zopra-widgets zopra-demos; do
+	rm -f "dist/$name.zip"
+	zip -rqX "dist/$name.zip" "$name" -x '*/.*'
+	echo "dist/$name.zip"
+done
