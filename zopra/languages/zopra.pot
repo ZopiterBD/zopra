@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-29T13:13:51+00:00\n"
+"POT-Creation-Date: 2026-12-29T14:12:33+00:00\n"
 "Project-Id-Version: Zopra 0.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/zopra\n"
 "X-Domain: zopra\n"
@@ -247,7 +247,7 @@ msgid "Buttons"
 msgstr ""
 
 #: inc/customizer.php:63
-msgid "These settings change every button of the theme and the block editor. Elementor buttons have their own settings in Elementor."
+msgid "These settings change every button of the theme and the block editor. Elementor buttons follow them too when you turn off the default colors and fonts in Elementor > Settings."
 msgstr ""
 
 #: inc/customizer.php:64

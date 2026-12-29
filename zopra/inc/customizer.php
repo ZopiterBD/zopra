@@ -60,7 +60,7 @@ function zopra_customizer_sections() {
 		'colors'  => array( __( 'Colors', 'zopra' ), __( 'Pick a ready color set first. Then change any single color below if you want to.', 'zopra' ) ),
 		'fonts'   => array( __( 'Fonts', 'zopra' ), __( 'Choose one font for text and one for headings. Fonts marked "Fast" load from your own site, so pages open faster.', 'zopra' ) ),
 		'layout'  => array( __( 'Layout', 'zopra' ), __( 'Set how wide the content is and where the sidebar goes. You can change this for one page in the "Zopra page options" box when you edit that page.', 'zopra' ) ),
-		'buttons' => array( __( 'Buttons', 'zopra' ), __( 'These settings change every button of the theme and the block editor. Elementor buttons have their own settings in Elementor.', 'zopra' ) ),
+		'buttons' => array( __( 'Buttons', 'zopra' ), __( 'These settings change every button of the theme and the block editor. Elementor buttons follow them too when you turn off the default colors and fonts in Elementor > Settings.', 'zopra' ) ),
 		'header'  => array( __( 'Header', 'zopra' ), __( 'The header is the top part with your logo and menu. To choose the menu links, go back and open Menus.', 'zopra' ) ),
 		'topbar'  => array( __( 'Top bar', 'zopra' ), __( 'A thin line above the header for a short message, phone number and email.', 'zopra' ) ),
 		'footer'  => array( __( 'Footer', 'zopra' ), __( 'The footer is the bottom part of every page. To fill the columns, go back, open Widgets and add blocks to "Footer column 1" to "Footer column 4".', 'zopra' ) ),

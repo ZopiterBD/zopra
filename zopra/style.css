@@ -111,6 +111,10 @@ input:not([type=checkbox], [type=radio], [type=submit], [type=button], [type=res
 .is-style-outline > .wp-block-button__link { color: var(--zopra-link); background: transparent; border: 2px solid currentColor; }
 .is-style-outline > .wp-block-button__link:hover { color: var(--zopra-link-hover); background: transparent; }
 
+/* Elementor buttons follow the theme until Elementor's own colors or a widget setting change them. */
+.elementor-widget-button .elementor-button { padding: var(--zopra-btn-y) var(--zopra-btn-x); color: var(--zopra-btn-text); background-color: var(--zopra-btn-bg); border-radius: var(--zopra-btn-radius); font-size: inherit; font-weight: 600; line-height: 1.3; }
+.elementor-widget-button .elementor-button:is(:hover, :focus) { color: var(--zopra-btn-hover-text); background-color: var(--zopra-btn-hover-bg); }
+
 /* ---------- Helpers ---------- */
 .screen-reader-text {
 	position: absolute !important;
