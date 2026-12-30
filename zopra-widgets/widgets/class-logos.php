@@ -7,6 +7,7 @@
 
 namespace ZopraWidgets\Widgets;
 
+use Elementor\Controls_Manager;
 use Elementor\Repeater;
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -73,6 +74,14 @@ class Logos extends Widget {
 			)
 		);
 		$this->choice(
+			'design',
+			__( 'Design', 'zopra-widgets' ),
+			array(
+				'strip' => __( 'One moving strip', 'zopra-widgets' ),
+				'boxes' => __( 'Boxes in rows', 'zopra-widgets' ),
+			)
+		);
+		$this->choice(
 			'motion',
 			__( 'Movement', 'zopra-widgets' ),
 			array(
@@ -82,9 +91,32 @@ class Logos extends Widget {
 			),
 			array(
 				'default'     => '40',
+				'condition'   => array( 'design' => 'strip' ),
 				'description' => __( 'The strip stops when a visitor points at it, and stays still for visitors who turned off motion on their device.', 'zopra-widgets' ),
 			)
 		);
+		$this->add_responsive_control(
+			'columns',
+			array(
+				'label'          => __( 'Columns', 'zopra-widgets' ),
+				'type'           => Controls_Manager::SELECT,
+				'options'        => array_combine( range( 1, 6 ), range( 1, 6 ) ),
+				'default'        => '4',
+				'tablet_default' => '4',
+				'mobile_default' => '2',
+				'condition'      => array( 'design' => 'boxes' ),
+				'selectors'      => array( '{{WRAPPER}} .zc' => '--zc-cols: {{VALUE}}' ),
+			)
+		);
+		$this->end_controls_section();
+
+		$this->start_look( 'look_box', __( 'Boxes', 'zopra-widgets' ), array( 'condition' => array( 'design' => 'boxes' ) ) );
+		$this->color( 'box_color', __( 'Background', 'zopra-widgets' ), '.zc-logos__item', 'background-color' );
+		$this->color( 'box_line', __( 'Border color', 'zopra-widgets' ), '.zc-logos__item', 'border-color' );
+		$this->size( 'box_radius', __( 'Rounded corners', 'zopra-widgets' ), '.zc-logos__item', 'border-radius', 60 );
+		$this->size( 'box_height', __( 'Box height', 'zopra-widgets' ), '.zc-logos__item', 'height', 300 );
+		$this->size( 'logo_height', __( 'Logo height', 'zopra-widgets' ), '.zc-logos__item img', 'max-height', 200 );
+		$this->size( 'box_gap', __( 'Space between boxes', 'zopra-widgets' ), '.zc-logos ul', 'gap', 60 );
 		$this->end_controls_section();
 
 		$this->style( array( __( 'Name font', 'zopra-widgets' ) => '.zc-logos__item' ) );
@@ -96,9 +128,10 @@ class Logos extends Widget {
 	protected function render() {
 		$settings = $this->get_settings_for_display();
 
-		$moving = (int) $settings['motion'];
+		$boxes  = 'boxes' === $settings['design'];
+		$moving = $boxes ? 0 : (int) $settings['motion'];
 
-		$this->open( $settings, 'zc-logos' . ( $moving ? ' zc-logos--moving' : '' ) );
+		$this->open( $settings, 'zc-logos' . ( $moving ? ' zc-logos--moving' : '' ) . ( $boxes ? ' zc-logos--boxes' : '' ) );
 		echo '<div class="zc-logos__track" style="--zc-time:' . esc_attr( $moving ) . 's">';
 
 		// The moving strip needs the list twice to have no gap. Screen readers and the keyboard skip the copy.

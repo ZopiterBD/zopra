@@ -71,13 +71,26 @@ class Faq extends Widget {
 				array( 'title' => __( 'What do you need from me?', 'zopra-widgets' ) ),
 			)
 		);
-		$this->add_control(
-			'first_open',
+		$this->toggle( 'first_open', __( 'Open the first one', 'zopra-widgets' ) );
+		$this->choice(
+			'design',
+			__( 'Design', 'zopra-widgets' ),
 			array(
-				'label'        => __( 'Open the first one', 'zopra-widgets' ),
-				'type'         => Controls_Manager::SWITCHER,
-				'return_value' => 'yes',
-				'default'      => 'yes',
+				'boxes' => __( 'Boxes', 'zopra-widgets' ),
+				'lines' => __( 'Lines with a plus sign', 'zopra-widgets' ),
+			)
+		);
+		$this->add_responsive_control(
+			'columns',
+			array(
+				'label'     => __( 'Columns', 'zopra-widgets' ),
+				'type'      => Controls_Manager::SELECT,
+				'options'   => array(
+					'1' => '1',
+					'2' => '2',
+				),
+				'default'   => '1',
+				'selectors' => array( '{{WRAPPER}} .zc-faq' => 'columns: {{VALUE}}' ),
 			)
 		);
 		$this->end_controls_section();
@@ -88,6 +101,11 @@ class Faq extends Widget {
 				__( 'Answer font', 'zopra-widgets' )   => '.zc-faq__text',
 			)
 		);
+
+		$this->start_look( 'look_line', __( 'Lines and sign', 'zopra-widgets' ) );
+		$this->color( 'line_color', __( 'Line color', 'zopra-widgets' ), '.zc-faq', '--zc-line' );
+		$this->color( 'sign_color', __( 'Sign color', 'zopra-widgets' ), '.zc-faq', '--zc-mark' );
+		$this->end_controls_section();
 	}
 
 	/**
@@ -96,7 +114,7 @@ class Faq extends Widget {
 	protected function render() {
 		$settings = $this->get_settings_for_display();
 
-		$this->open( $settings, 'zc-faq' );
+		$this->open( $settings, 'zc-faq' . ( 'lines' === $settings['design'] ? ' zc-faq--lines' : '' ) );
 		foreach ( $settings['items'] as $index => $item ) {
 			echo '<details' . ( 0 === $index && 'yes' === $settings['first_open'] ? ' open' : '' ) . '>';
 			echo '<summary>' . esc_html( $item['title'] ) . '</summary>';

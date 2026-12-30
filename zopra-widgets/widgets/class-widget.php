@@ -310,6 +310,211 @@ abstract class Widget extends Widget_Base {
 	}
 
 	/**
+	 * Open a section in the Style tab.
+	 *
+	 * @param string $id    Section ID.
+	 * @param string $label Section name.
+	 * @param array  $extra More section settings.
+	 */
+	protected function start_look( $id, $label, $extra = array() ) {
+		$this->start_controls_section(
+			$id,
+			$extra + array(
+				'label' => $label,
+				'tab'   => Controls_Manager::TAB_STYLE,
+			)
+		);
+	}
+
+	/**
+	 * Add a color field.
+	 *
+	 * @param string $id       Control ID.
+	 * @param string $label    Label.
+	 * @param string $selector CSS selector inside the widget.
+	 * @param string $property CSS property.
+	 * @param array  $extra    More control settings.
+	 */
+	protected function color( $id, $label, $selector, $property = 'color', $extra = array() ) {
+		$this->add_control(
+			$id,
+			$extra + array(
+				'label'     => $label,
+				'type'      => Controls_Manager::COLOR,
+				'selectors' => array( '{{WRAPPER}} ' . $selector => $property . ': {{VALUE}}' ),
+			)
+		);
+	}
+
+	/**
+	 * Add a font field.
+	 *
+	 * @param string $id       Control ID.
+	 * @param string $label    Label.
+	 * @param string $selector CSS selector inside the widget.
+	 */
+	protected function font( $id, $label, $selector ) {
+		$this->add_group_control(
+			Group_Control_Typography::get_type(),
+			array(
+				'name'     => $id,
+				'label'    => $label,
+				'selector' => '{{WRAPPER}} ' . $selector,
+			)
+		);
+	}
+
+	/**
+	 * Add a size field for each screen size.
+	 *
+	 * @param string $id       Control ID.
+	 * @param string $label    Label.
+	 * @param string $selector CSS selector inside the widget.
+	 * @param string $property CSS property.
+	 * @param int    $max      Largest size in pixels.
+	 * @param array  $extra    More control settings.
+	 */
+	protected function size( $id, $label, $selector, $property, $max = 100, $extra = array() ) {
+		$this->add_responsive_control(
+			$id,
+			$extra + array(
+				'label'      => $label,
+				'type'       => Controls_Manager::SLIDER,
+				'size_units' => array( 'px', 'em', 'custom' ),
+				'range'      => array( 'px' => array( 'max' => $max ) ),
+				'selectors'  => array( '{{WRAPPER}} ' . $selector => $property . ': {{SIZE}}{{UNIT}}' ),
+			)
+		);
+	}
+
+	/**
+	 * Add an on and off field.
+	 *
+	 * @param string $id      Control ID.
+	 * @param string $label   Label.
+	 * @param string $initial yes or empty.
+	 * @param array  $extra   More control settings.
+	 */
+	protected function toggle( $id, $label, $initial = 'yes', $extra = array() ) {
+		$this->add_control(
+			$id,
+			$extra + array(
+				'label'        => $label,
+				'type'         => Controls_Manager::SWITCHER,
+				'return_value' => 'yes',
+				'default'      => $initial,
+			)
+		);
+	}
+
+	/**
+	 * Add an icon field that opens the Zopra line icons first.
+	 *
+	 * @param Widget_Base|Repeater $target Where to add it.
+	 */
+	protected function icon( $target ) {
+		$target->add_control(
+			'icon',
+			array(
+				'label'   => __( 'Icon', 'zopra-widgets' ),
+				'type'    => Controls_Manager::ICONS,
+				'default' => array(
+					'value'   => 'zi zi-check',
+					'library' => 'zopra-icons',
+				),
+			)
+		);
+	}
+
+	/**
+	 * Add the fields for a picture: one of the plugin's drawings or an own image.
+	 *
+	 * @param Repeater $target Where to add them.
+	 */
+	protected function picture( $target ) {
+		$target->add_control(
+			'drawing',
+			array(
+				'label'   => __( 'Picture', 'zopra-widgets' ),
+				'type'    => Controls_Manager::SELECT,
+				'options' => $this->drawings() + array( '' => __( 'My own image', 'zopra-widgets' ) ),
+				'default' => 'website',
+			)
+		);
+		$this->image( $target, 'image', __( 'Image', 'zopra-widgets' ), array( 'condition' => array( 'drawing' => '' ) ) );
+	}
+
+	/**
+	 * Print what was chosen in picture().
+	 *
+	 * @param array $item Item with the fields from picture().
+	 */
+	protected function print_picture( $item ) {
+		if ( $item['drawing'] ) {
+			$this->print_drawing( $item['drawing'] );
+		} else {
+			$this->print_image( $item['image'], wp_strip_all_tags( $item['title'] ), 'large' );
+		}
+	}
+
+	/**
+	 * The drawings that come with the plugin: file name => label.
+	 *
+	 * @return array
+	 */
+	protected function drawings() {
+		return array(
+			'website'    => __( 'Website on two screens', 'zopra-widgets' ),
+			'app'        => __( 'Mobile app', 'zopra-widgets' ),
+			'ads'        => __( 'Ad and chart', 'zopra-widgets' ),
+			'speed'      => __( 'Speed meter', 'zopra-widgets' ),
+			'automation' => __( 'Connected steps', 'zopra-widgets' ),
+			'store'      => __( 'Online store', 'zopra-widgets' ),
+			'news'       => __( 'News website', 'zopra-widgets' ),
+			'design'     => __( 'Page design', 'zopra-widgets' ),
+			'pos'        => __( 'Shop counter', 'zopra-widgets' ),
+			'chat'       => __( 'Messages', 'zopra-widgets' ),
+		);
+	}
+
+	/**
+	 * Print one of the plugin's own drawings.
+	 *
+	 * @param string $name File name without its ending.
+	 */
+	protected function print_drawing( $name ) {
+		if ( isset( $this->drawings()[ $name ] ) ) {
+			readfile( ZOPRA_WIDGETS_DIR . 'assets/scenes/' . $name . '.svg' ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_readfile -- A local file of this plugin from a fixed list.
+		}
+	}
+
+	/**
+	 * Print a long screenshot in its full size. WordPress shrinks tall images, which makes them blurred.
+	 *
+	 * @param array  $image Value of an image field.
+	 * @param string $alt   Alt text to use when the image has none.
+	 */
+	protected function print_screenshot( $image, $alt ) {
+		if ( empty( $image['url'] ) ) {
+			return;
+		}
+
+		$url   = $image['url'];
+		$sizes = '';
+		if ( ! empty( $image['id'] ) && wp_attachment_is_image( $image['id'] ) ) {
+			$original = wp_get_original_image_url( $image['id'] );
+			$url      = $original ? $original : $url;
+			$data     = wp_get_attachment_metadata( $image['id'] );
+			$saved    = trim( (string) get_post_meta( $image['id'], '_wp_attachment_image_alt', true ) );
+			$alt      = $saved ? $saved : $alt;
+			if ( ! empty( $data['width'] ) && ! empty( $data['height'] ) ) {
+				$sizes = sprintf( ' width="%d" height="%d"', $data['width'], $data['height'] );
+			}
+		}
+		printf( '<img src="%s" alt="%s"%s loading="lazy" decoding="async">', esc_url( $url ), esc_attr( $alt ), $sizes ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- $sizes holds two whole numbers.
+	}
+
+	/**
 	 * Print the opening tag of the widget.
 	 *
 	 * @param array  $settings Widget settings.

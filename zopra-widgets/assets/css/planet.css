@@ -1,0 +1,43 @@
+/* Planet hero */
+.zc-planet { --zc-time: 60s; position: relative; isolation: isolate; display: flex; flex-direction: column; min-height: max(660px, calc(100svh - 76px)); overflow: hidden; text-align: center; color: #fff; background: radial-gradient(120% 70% at 50% 128%, color-mix(in srgb, var(--zc-light-2) 50%, var(--zc-sky)) 0 58%, var(--zc-light-2) 59%, transparent 78%), var(--zc-sky); }
+.zc-planet canvas { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; opacity: 0; }
+.zc-planet.is-lit canvas { opacity: 1; }
+.zc-planet__in { display: flex; flex-direction: column; align-items: center; width: min(1240px, 100%); margin-inline: auto; padding: clamp(34px, 6.5vh, 76px) clamp(18px, 4vw, 40px) 0; }
+.zc-planet .zc-planet__pill { display: inline-flex; align-items: center; gap: 14px; min-height: 40px; padding: 6px 18px; color: #fff; background: rgb(2 10 46 / .55); border: 1px solid rgb(255 255 255 / .28); border-radius: 99px; font-size: 16px; font-weight: 500; line-height: 1.55; text-decoration: none; }
+.zc-planet__pill b { display: inline-flex; align-items: center; gap: 5px; color: var(--zc-mark); font-weight: 600; }
+.zc-planet__pill .zi { font-size: 15px; }
+.zc-planet a.zc-planet__pill:hover { border-color: var(--zc-mark); }
+.zc-planet .zc-planet__title { margin-top: 22px; color: #fff; font-size: clamp(36px, 6vw, 86px); font-weight: 600; line-height: 1.02; letter-spacing: -.025em; text-wrap: balance; }
+.zc-planet .zc-type { color: inherit; font-weight: inherit; white-space: nowrap; }
+.zc-planet .zc-planet__text { max-width: 46ch; margin-top: 18px; color: #e3e2fb; font-size: clamp(18px, 1.5vw, 21px); }
+.zc-planet .zc-buttons { justify-content: center; margin-top: 28px; }
+.zc-planet .zc-btn { position: relative; min-height: 50px; padding: 10px 26px; border: 1.5px solid transparent; border-radius: 99px; font-size: 17px; line-height: 1.2; transition: background .2s, color .2s, transform .2s; }
+.zc-planet .zc-planet__first { color: #fff; background: var(--zc-primary); box-shadow: 0 0 0 1px rgb(255 255 255 / .25), 0 10px 34px color-mix(in srgb, var(--zc-primary) 60%, transparent); }
+.zc-planet .zc-planet__first:is(:hover, .is-over) { background: color-mix(in srgb, var(--zc-primary) 80%, #000); transform: translateY(-2px); }
+.zc-planet .zc-planet__second { color: var(--zc-second, #fff); background: rgb(2 10 46 / .5); border-color: rgb(255 255 255 / .5); }
+.zc.zc-planet .zc-planet__second:is(:hover, .is-over) { color: #0b1030; background: var(--zc-second, #fff); border-color: var(--zc-second, #fff); transform: translateY(-2px); }
+.zc-planet .zc-btn:is(.is-hit, :active) { transform: scale(.94) !important; }
+.zc-planet__pointer { position: absolute; left: 0; top: 0; z-index: 3; width: 28px; height: 32px; pointer-events: none; opacity: 0; transition: transform 1s cubic-bezier(.45, .05, .25, 1), opacity .25s; filter: drop-shadow(0 4px 8px rgb(0 0 0 / .5)); }
+.zc-planet__pointer.is-on { opacity: 1; }
+.zc-planet__pointer path { transition: scale .12s; transform-origin: 3px 2px; }
+.zc-planet__pointer.is-down path { scale: .82; }
+.zc-planet__ring { position: absolute; z-index: 2; width: 16px; height: 16px; margin: -8px; border: 2.5px solid #fff; border-radius: 50%; pointer-events: none; animation: zc-ring .65s ease-out forwards; }
+@keyframes zc-ring { to { transform: scale(5.5); opacity: 0; } }
+.zc-planet__strip { margin-top: auto; padding: 24px 0; overflow: hidden; -webkit-mask: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent); mask: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent); font-size: 17px; font-weight: 500; }
+.zc-planet__strip > div { display: flex; width: max-content; animation: zc-slide var(--zc-time) linear infinite; }
+.zc-planet__strip > div > span { display: flex; align-items: center; gap: 9px; padding-inline-end: 44px; white-space: nowrap; }
+.zc-planet__strip .zc-line-icon { color: var(--zc-mark); }
+[dir=rtl] .zc-planet__strip > div { animation-direction: reverse; }
+
+/* Computers without a fast graphics chip: a still planet, with light moved by CSS */
+.zc-planet.is-soft { background: var(--zc-sky); }
+.zc-planet__globe { position: absolute; left: 50%; top: var(--t); z-index: -1; width: 0; height: 0; }
+.zc-planet__globe b { position: absolute; left: calc(var(--r) * -1); top: 0; width: calc(var(--r) * 2); height: calc(var(--r) * 2); border-radius: 50%; background: #050a2c url("../globe.webp") top / 100% auto no-repeat; box-shadow: 0 0 0 1.5px color-mix(in srgb, var(--zc-light-2) 50%, #fff), 0 0 60px color-mix(in srgb, var(--zc-light-2) 69%, transparent), 0 0 150px color-mix(in srgb, var(--zc-light-3) 50%, transparent); }
+.zc-planet__globe i { position: absolute; left: 0; top: var(--r); width: 0; height: 0; animation: zc-swing 13s ease-in-out infinite alternate; }
+.zc-planet__globe i + i { animation: zc-swing 17s -6s ease-in-out infinite alternate-reverse; }
+.zc-planet__globe i::before { content: ""; position: absolute; left: calc(var(--r) * -.75); top: calc(var(--r) * -1.75); width: calc(var(--r) * 1.5); height: calc(var(--r) * 1.5); --l: var(--zc-light-1); background: radial-gradient(closest-side, color-mix(in srgb, var(--l) 16%, #fff) 0, color-mix(in srgb, var(--l) 72%, transparent) 5%, color-mix(in srgb, var(--zc-light-2) 44%, transparent) 22%, color-mix(in srgb, var(--zc-light-2) 18%, transparent) 52%, transparent); }
+.zc-planet__globe i + i::before { --l: var(--zc-light-3); background: radial-gradient(closest-side, color-mix(in srgb, var(--l) 25%, #fff) 0, color-mix(in srgb, var(--l) 56%, transparent) 5%, color-mix(in srgb, var(--l) 31%, transparent) 25%, color-mix(in srgb, var(--l) 11%, transparent) 55%, transparent); }
+@keyframes zc-swing { from { rotate: -46deg; } to { rotate: 46deg; } }
+@media (prefers-reduced-motion: reduce) {
+	.zc-planet__strip > div, .zc-planet__globe i { animation: none; }
+}

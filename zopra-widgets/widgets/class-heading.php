@@ -71,6 +71,11 @@ class Heading extends Widget {
 				__( 'Text font', 'zopra-widgets' )  => '.zc-text',
 			)
 		);
+
+		$this->start_look( 'look_highlight', __( 'Highlighted words', 'zopra-widgets' ) );
+		$this->color( 'mark_color', __( 'Color', 'zopra-widgets' ), '.zc-heading__title em' );
+		$this->font( 'mark_font', __( 'Font', 'zopra-widgets' ), '.zc-heading__title em' );
+		$this->end_controls_section();
 	}
 
 	/**

@@ -72,6 +72,14 @@ class Steps extends Widget {
 			)
 		);
 		$this->columns( 4, 2, 1 );
+		$this->choice(
+			'design',
+			__( 'Design', 'zopra-widgets' ),
+			array(
+				'round' => __( 'Number in a circle', 'zopra-widgets' ),
+				'dots'  => __( 'Dot on the line, large pale number', 'zopra-widgets' ),
+			)
+		);
 		$this->end_controls_section();
 
 		$this->style(
@@ -80,6 +88,12 @@ class Steps extends Widget {
 				__( 'Text font', 'zopra-widgets' )  => '.zc-steps__text',
 			)
 		);
+
+		$this->start_look( 'look_line', __( 'Line and number', 'zopra-widgets' ) );
+		$this->color( 'line_color', __( 'Line color', 'zopra-widgets' ), '.zc-steps li', 'border-color' );
+		$this->color( 'dot_color', __( 'Dot or circle color', 'zopra-widgets' ), '.zc-steps li::before', 'background-color' );
+		$this->color( 'number_color', __( 'Number color', 'zopra-widgets' ), '.zc-steps', '--zc-number' );
+		$this->end_controls_section();
 	}
 
 	/**
@@ -89,7 +103,7 @@ class Steps extends Widget {
 		$settings = $this->get_settings_for_display();
 
 		$this->open( $settings, 'zc-steps-wrap' );
-		echo '<ol class="zc-steps zc-grid">';
+		echo '<ol class="zc-steps zc-grid' . ( 'dots' === $settings['design'] ? ' zc-steps--dots' : '' ) . '">';
 		foreach ( $settings['items'] as $item ) {
 			echo '<li>';
 			$this->print_text( $item['title'], 'zc-steps__title', 'h3' );

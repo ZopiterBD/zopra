@@ -1,0 +1,23 @@
+/* Zopra effects: mouse cursors, sticky parts and the quick slide in. */
+.zopra-cursor { --c: var(--zopra-primary, #8000ff); --c2: var(--zopra-accent, #de00ff); position: fixed; left: 0; top: 0; z-index: 9990; pointer-events: none; opacity: 0; transition: opacity .12s; will-change: transform; }
+.zopra-cursor.is-on { opacity: 1; }
+.zopra-cursor-hide .zopra-cursor-arrow, .zopra-cursor-hide .zopra-cursor-arrow :not(.zopra-cursor-off, .zopra-cursor-off *, .zopra-cursor-ring, .zopra-cursor-ring *, .zopra-cursor-label, .zopra-cursor-label *) { cursor: none; }
+.zopra-cursor.is-arrow .turn { position: absolute; left: -46px; top: -46px; width: 124px; height: 124px; max-width: none; animation: zopra-turn 7s linear infinite; transition: scale .16s, opacity .16s; }
+.zopra-cursor.is-arrow text { fill: #fff; font-size: 14.5px; font-weight: 600; letter-spacing: .4px; }
+.zopra-cursor.is-arrow .tip { position: absolute; left: -3px; top: -3px; width: 42px; height: 42px; max-width: none; }
+.zopra-cursor.is-arrow .tip path { fill: var(--c2); stroke: #fff; stroke-width: 2.4; stroke-linejoin: round; }
+.zopra-cursor.is-arrow.is-link .turn { scale: .4; opacity: 0; }
+.zopra-cursor.is-ring i { position: absolute; left: -21px; top: -21px; width: 42px; height: 42px; box-sizing: border-box; border: 2.5px solid var(--c); border-radius: 50%; box-shadow: 0 0 0 1.5px #fff, inset 0 0 0 1.5px #fff; transition: scale .16s, background .16s; }
+.zopra-cursor.is-ring.is-link i { scale: 1.5; background: rgb(222 0 255 / .2); }
+.zopra-cursor.is-label { display: flex; align-items: center; gap: 8px; margin: 14px 0 0 16px; padding: 12px 17px; color: #fff; background: var(--c); border-radius: 14px; font-size: 16px; font-weight: 600; white-space: nowrap; }
+.zopra-cursor .go { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+@keyframes zopra-turn { to { transform: rotate(360deg); } }
+@media (hover: hover) { [data-zopra-link] { cursor: pointer; } }
+
+@media (min-width: 1025px) and (min-height: 700px) {
+	.elementor-element.zopra-sticky-yes { position: sticky; top: var(--zopra-top, 96px); }
+}
+
+.is-waiting { opacity: 0; translate: 0 22px; }
+.is-waiting.is-in { opacity: 1; translate: 0 0; transition: opacity .35s ease-out, translate .35s ease-out; }
+@media (prefers-reduced-motion: reduce) { .zopra-cursor.is-arrow .turn { animation: none; } }

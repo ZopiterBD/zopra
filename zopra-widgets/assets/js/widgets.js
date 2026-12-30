@@ -1,4 +1,4 @@
-/* Zopra widgets: typing words, card glow, project filter, before/after, numbers and reviews. */
+/* Zopra widgets: typing words, card glow, project filter, before/after, numbers, reviews and tabs. */
 ( function () {
 	'use strict';
 
@@ -135,13 +135,44 @@
 		new ResizeObserver( check ).observe( list );
 	}
 
+	function tabs( list ) {
+		var buttons = Array.prototype.slice.call( list.querySelectorAll( '[role=tab]' ) );
+		var panes = list.parentNode.querySelectorAll( '[role=tabpanel]' );
+
+		function pick( chosen ) {
+			buttons.forEach( function ( button, index ) {
+				var on = button === chosen;
+				button.setAttribute( 'aria-selected', String( on ) );
+				button.tabIndex = on ? 0 : -1;
+				panes[ index ].hidden = ! on;
+			} );
+		}
+		list.addEventListener( 'click', function ( event ) {
+			var button = event.target.closest( '[role=tab]' );
+			if ( button ) {
+				pick( button );
+			}
+		} );
+		list.addEventListener( 'keydown', function ( event ) {
+			var step = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[ event.key ];
+			var next;
+			if ( step ) {
+				event.preventDefault();
+				next = buttons[ ( buttons.indexOf( document.activeElement ) + step + buttons.length ) % buttons.length ];
+				pick( next );
+				next.focus();
+			}
+		} );
+	}
+
 	var parts = {
 		'.zc-type': typing,
 		'.zc-glow': glow,
 		'.zc-filter': filter,
 		'.zc-compare input': compare,
 		'[data-count]': count,
-		'.zc-reviews': reviews
+		'.zc-reviews': reviews,
+		'.zc-tabs__list': tabs
 	};
 
 	function start( root ) {

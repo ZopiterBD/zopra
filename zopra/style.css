@@ -52,6 +52,7 @@ h1, h2, h3, h4, h5, h6 {
 /* Sizes are plain numbers in px. The large ones shrink on small screens and still follow the reader's font size. */
 h1 { font-size: clamp(var(--zopra-h1) * .0388rem, var(--zopra-h1) * (.0313rem + .045vw), var(--zopra-h1) * .0625rem); }
 h2 { font-size: clamp(var(--zopra-h2) * .0425rem, var(--zopra-h2) * (.0313rem + .045vw), var(--zopra-h2) * .0625rem); }
+.elementor-icon-box-title, .elementor-image-box-title { margin-top: 0; }
 h3 { font-size: clamp(var(--zopra-h3) * .05rem, var(--zopra-h3) * (.0313rem + .045vw), var(--zopra-h3) * .0625rem); }
 h4 { font-size: calc(var(--zopra-h4) * .0625rem); }
 h5 { font-size: calc(var(--zopra-h5) * .0625rem); }

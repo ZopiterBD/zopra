@@ -1,0 +1,42 @@
+/* Project gallery with laptop and phone */
+.zc-gallery__filter { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: clamp(32px, 4vw, 52px); }
+.zc .zc-gallery__filter button { flex: none; min-height: 48px; padding: 0 22px; color: var(--zc-f, var(--zc-heading)); background-color: var(--zc-f-back, #fff); border: 1.5px solid var(--zc-f-line, #cfc2e8); border-radius: 99px; font: inherit; font-size: 18px; font-weight: 600; line-height: 1; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
+.zc .zc-gallery__filter button:hover { color: var(--zc-on, var(--zc-primary)); border-color: var(--zc-on, var(--zc-primary)); }
+.zc.zc-gallery .zc-gallery__filter button[aria-pressed=true] { color: #fff; background: var(--zc-on, var(--zc-primary)); border-color: var(--zc-on, var(--zc-primary)); }
+.zc-gallery__list { display: grid; grid-template-columns: repeat(var(--zc-cols), minmax(0, 1fr)); gap: clamp(48px, 5.5vw, 80px) clamp(28px, 4.5vw, 64px); }
+.zc-gallery__list > [hidden] { display: none; }
+.zc-gallery__list > .is-new { animation: zc-come .38s cubic-bezier(.2, .8, .3, 1) both; animation-delay: calc(var(--n) * 45ms); }
+@keyframes zc-come { from { opacity: 0; transform: translateY(20px) scale(.97); } }
+
+.zc-devices { position: relative; padding: 0 9% 5% 3%; direction: ltr; }
+.zc-laptop { position: relative; }
+.zc-laptop__lid { position: relative; padding: 2.2% 2% 2.6%; background: #10131f; border-radius: 18px 18px 0 0; box-shadow: inset 0 0 0 1.5px #474c63; }
+.zc-laptop__lid::before { content: ""; position: absolute; left: 50%; top: 0; z-index: 1; width: 15%; height: 3%; translate: -50% 0; background: #10131f; border-radius: 0 0 8px 8px; }
+.zc-laptop__foot { height: clamp(9px, 1.5vw, 18px); margin: 0 -5.5%; background: linear-gradient(#e6e8f1, #9da2b8 70%, #6d728a); border-radius: 2px 2px 14px 14px / 2px 2px 100% 100%; box-shadow: 0 26px 40px -14px rgb(2 10 46 / .4); }
+.zc-laptop__foot::before { content: ""; display: block; width: 15%; height: 45%; margin: auto; background: #b9bdce; border-radius: 0 0 8px 8px; }
+.zc-phone { position: absolute; right: 0; bottom: 0; width: 25%; padding: 1.1%; background: #10131f; border-radius: clamp(16px, 2.4vw, 34px); box-shadow: inset 0 0 0 1.5px #565c78, 0 24px 44px rgb(2 10 46 / .4); }
+.zc-phone:first-child { position: relative; margin-inline: auto; }
+.zc-phone::before { content: ""; position: absolute; left: 50%; top: 3.2%; z-index: 1; width: 28%; height: 2.8%; translate: -50% 0; background: #10131f; border-radius: 20px; }
+.zc-screen { overflow: hidden auto; background: #fff; scrollbar-width: none; }
+.zc-screen::-webkit-scrollbar { display: none; }
+.zc .zc-screen img { width: 100%; height: auto; border-radius: 0; }
+.zc-laptop .zc-screen { aspect-ratio: 16 / 10; border-radius: 4px; }
+.zc-phone .zc-screen { aspect-ratio: 9 / 19; border-radius: clamp(12px, 1.9vw, 27px); }
+
+.zc-gallery__info { display: grid; gap: 6px; justify-items: start; margin-top: 26px; }
+.zc-gallery .zc-tags { gap: 8px; }
+.zc-gallery .zc-tags span { color: var(--zc-heading); background: var(--zc-card); }
+.zc .zc-gallery__title { font-size: clamp(21px, 1.8vw, 26px); font-weight: 600; line-height: 1.2; letter-spacing: -.01em; }
+.zc .zc-gallery__link { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: var(--zc-mark); font-weight: 600; text-decoration: none; }
+.zc-gallery__link .zi { font-size: 16px; }
+.zc .zc-gallery__more { display: flex; width: fit-content; min-height: 50px; margin: clamp(40px, 5vw, 64px) auto 0; padding: 10px 26px; color: var(--zc-m, var(--zc-heading)); background: var(--zc-m-back, transparent); border: 1.5px solid currentColor; border-radius: 99px; font-family: inherit; font-size: 17px; line-height: 1.2; cursor: pointer; }
+.zc .zc-gallery__more:hover { color: #fff; background: var(--zc-m, var(--zc-heading)); border-color: var(--zc-m, var(--zc-heading)); }
+.zc .zc-gallery__more[hidden] { display: none; }
+@media (max-width: 767px) {
+	.zc-gallery__filter { flex-wrap: nowrap; padding: 4px 0; overflow-x: auto; scrollbar-width: none; }
+	.zc-devices { padding: 0 4% 17% 3%; }
+	.zc-phone { width: 33%; padding: 1.3%; border-radius: 20px; }
+	.zc-phone .zc-screen { border-radius: 15px; }
+	.zc-laptop__lid { border-radius: 11px 11px 0 0; }
+}
+@media (prefers-reduced-motion: reduce) { .zc-gallery__list > .is-new { animation: none; } }
