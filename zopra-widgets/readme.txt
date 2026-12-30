@@ -4,7 +4,7 @@ Tags: elementor, elementor widgets, before after, portfolio, agency
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.2.0
+Stable tag: 0.3.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -32,7 +32,7 @@ Zopra Widgets adds a "Zopra" group with 17 widgets to the Elementor panel:
 * Moving drawing
 * Blog posts (the latest posts or your own list)
 
-It also adds a "Zopra effects" section to the Advanced tab of every element: a mouse cursor with text, a link for the whole box, sticky boxes and a slide-in. A set of 27 line icons is added to the icon library of Elementor.
+It also adds a "Zopra effects" section to the Advanced tab of every element: a mouse cursor (with the Zopra theme), a link for the whole box, sticky boxes and a slide-in. A set of 27 line icons is added to the icon library of Elementor.
 
 The widgets use the colors, fonts and buttons of the Zopra theme. They also work with other themes. They need no jQuery, and their style and script load only on pages that use them.
 
@@ -53,6 +53,9 @@ No. With another theme the widgets use their own colors, and you can change them
 Zopra Widgets does not collect or send any data.
 
 == Changelog ==
+
+= 0.3.0 =
+* The mouse cursors moved to the Zopra theme (0.3.0 or newer), where each one has its own class name and CSS file. Update the theme too.
 
 = 0.2.0 =
 * New widgets: planet hero, project gallery, tabs with pictures, moving drawing and blog posts.

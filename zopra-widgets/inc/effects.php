@@ -21,7 +21,7 @@ if ( ! defined( 'ABSPATH' ) ) {
  */
 function effect_controls( $element ) {
 	$controls = $element->get_controls();
-	if ( isset( $controls['zopra_cursor'] ) ) {
+	if ( isset( $controls['zopra_effects'] ) ) {
 		return;
 	}
 
@@ -33,32 +33,35 @@ function effect_controls( $element ) {
 		)
 	);
 
-	$element->add_control(
-		'zopra_cursor',
-		array(
-			'label'        => __( 'Mouse cursor', 'zopra-widgets' ),
-			'type'         => Controls_Manager::SELECT,
-			'options'      => array(
-				''      => __( 'Normal', 'zopra-widgets' ),
-				'arrow' => __( 'Arrow with turning text', 'zopra-widgets' ),
-				'ring'  => __( 'Ring', 'zopra-widgets' ),
-				'label' => __( 'Label beside the mouse', 'zopra-widgets' ),
-				'off'   => __( 'Normal, inside a part with another cursor', 'zopra-widgets' ),
-			),
-			'default'      => '',
-			'prefix_class' => 'zopra-cursor-',
-			'assets'       => effect_assets( 'zopra_cursor', '!==', '' ),
-		)
-	);
-	$element->add_control(
-		'zopra_cursor_text',
-		array(
-			'label'     => __( 'Text of the cursor', 'zopra-widgets' ),
-			'type'      => Controls_Manager::TEXT,
-			'default'   => __( 'Explore More', 'zopra-widgets' ),
-			'condition' => array( 'zopra_cursor' => array( 'arrow', 'label' ) ),
-		)
-	);
+	// The cursors are part of the Zopra theme.
+	if ( current_theme_supports( 'zopra-cursors' ) ) {
+		$element->add_control(
+			'zopra_cursor',
+			array(
+				'label'        => __( 'Mouse cursor', 'zopra-widgets' ),
+				'type'         => Controls_Manager::SELECT,
+				'options'      => array(
+					''      => __( 'Normal', 'zopra-widgets' ),
+					'arrow' => __( 'Arrow with turning text', 'zopra-widgets' ),
+					'ring'  => __( 'Ring', 'zopra-widgets' ),
+					'label' => __( 'Label beside the mouse', 'zopra-widgets' ),
+					'off'   => __( 'Normal, inside a part with another cursor', 'zopra-widgets' ),
+				),
+				'default'      => '',
+				'prefix_class' => 'zopra-cursor-',
+				'description'  => __( 'Appearance > Zopra guide shows how to change the design. Typing the class name in CSS Classes does the same, for example zopra-cursor-ring.', 'zopra-widgets' ),
+			)
+		);
+		$element->add_control(
+			'zopra_cursor_text',
+			array(
+				'label'       => __( 'Text of the cursor', 'zopra-widgets' ),
+				'type'        => Controls_Manager::TEXT,
+				'placeholder' => __( 'Explore More', 'zopra-widgets' ),
+				'condition'   => array( 'zopra_cursor' => array( 'arrow', 'label' ) ),
+			)
+		);
+	}
 	$element->add_control(
 		'zopra_link',
 		array(
@@ -148,7 +151,7 @@ function effect_assets( $name, $operator, $value ) {
 function effect_attributes( $element ) {
 	$settings = $element->get_settings_for_display();
 
-	if ( ! empty( $settings['zopra_cursor'] ) && in_array( $settings['zopra_cursor'], array( 'arrow', 'label' ), true ) ) {
+	if ( ! empty( $settings['zopra_cursor'] ) && ! empty( $settings['zopra_cursor_text'] ) && in_array( $settings['zopra_cursor'], array( 'arrow', 'label' ), true ) ) {
 		$element->add_render_attribute( '_wrapper', 'data-zopra-text', $settings['zopra_cursor_text'] );
 	}
 	if ( ! empty( $settings['zopra_link']['url'] ) ) {

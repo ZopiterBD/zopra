@@ -3,7 +3,7 @@
  * Plugin Name:       Zopra Widgets
  * Plugin URI:        https://github.com/ZopiterBD/zopra
  * Description:       17 extra Elementor widgets for agencies and businesses, made for the Zopra theme.
- * Version:           0.2.0
+ * Version:           0.3.0
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Requires Plugins:  elementor
@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'ZOPRA_WIDGETS_VERSION', '0.2.0' );
+define( 'ZOPRA_WIDGETS_VERSION', '0.3.0' );
 define( 'ZOPRA_WIDGETS_DIR', plugin_dir_path( __FILE__ ) );
 define( 'ZOPRA_WIDGETS_URL', plugin_dir_url( __FILE__ ) );
 

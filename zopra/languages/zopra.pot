@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-29T21:55:31+00:00\n"
-"Project-Id-Version: Zopra 0.2.0\n"
+"POT-Creation-Date: 2026-12-30T09:08:21+00:00\n"
+"Project-Id-Version: Zopra 0.3.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/zopra\n"
 "X-Domain: zopra\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -184,11 +184,11 @@ msgstr ""
 msgid "Edit the page and find the \"Zopra page options\" box in the settings sidebar. There you can hide the title, header or footer, change the width and choose a sidebar."
 msgstr ""
 
-#: inc/admin-page.php:91
+#: inc/admin-page.php:93
 msgid "Thank you for choosing Zopra."
 msgstr ""
 
-#: inc/admin-page.php:92
+#: inc/admin-page.php:94
 #: inc/recommended-plugins.php:117
 msgid "Open the setup guide"
 msgstr ""
@@ -197,6 +197,152 @@ msgstr ""
 #: inc/class-zopra-range-control.php:51
 #, php-format
 msgid "Reset %s"
+msgstr ""
+
+#: inc/cursors.php:63
+msgid "Arrow with turning text"
+msgstr ""
+
+#: inc/cursors.php:66
+#: inc/cursors.php:94
+msgid "text, in quotes"
+msgstr ""
+
+#: inc/cursors.php:67
+msgid "arrow"
+msgstr ""
+
+#: inc/cursors.php:68
+msgid "line around the arrow"
+msgstr ""
+
+#: inc/cursors.php:69
+msgid "circle behind the text"
+msgstr ""
+
+#: inc/cursors.php:70
+#: inc/cursors.php:96
+msgid "text color"
+msgstr ""
+
+#: inc/cursors.php:71
+msgid "width of the circle"
+msgstr ""
+
+#: inc/cursors.php:72
+msgid "time for one turn"
+msgstr ""
+
+#: inc/cursors.php:78
+msgid "Ring"
+msgstr ""
+
+#: inc/cursors.php:81
+msgid "ring"
+msgstr ""
+
+#: inc/cursors.php:82
+msgid "thin line inside and outside the ring"
+msgstr ""
+
+#: inc/cursors.php:83
+msgid "inside the ring over a link"
+msgstr ""
+
+#: inc/cursors.php:84
+msgid "width of the ring"
+msgstr ""
+
+#: inc/cursors.php:85
+msgid "thickness of the ring"
+msgstr ""
+
+#: inc/cursors.php:91
+msgid "Label beside the mouse"
+msgstr ""
+
+#: inc/cursors.php:95
+msgid "background"
+msgstr ""
+
+#: inc/cursors.php:97
+msgid "text size"
+msgstr ""
+
+#: inc/cursors.php:98
+msgid "round corners"
+msgstr ""
+
+#: inc/cursors.php:104
+msgid "Mouse cursor effects"
+msgstr ""
+
+#: inc/cursors.php:105
+msgid "There are three cursors. Each one has its own class name and its own CSS file. They show on computers with a mouse, not on phones."
+msgstr ""
+
+#: inc/cursors.php:107
+msgid "In Elementor, click a section, column or widget and open Advanced > CSS Classes. In the block editor, open Advanced > Additional CSS class(es)."
+msgstr ""
+
+#: inc/cursors.php:108
+msgid "Type one class name from the table, without a dot. The cursor shows only over that part."
+msgstr ""
+
+#: inc/cursors.php:109
+msgid "To change the design, copy the example CSS to Appearance > Customize > Additional CSS and change the values. Keep only the lines you need."
+msgstr ""
+
+#: inc/cursors.php:114
+msgid "Class name"
+msgstr ""
+
+#: inc/cursors.php:115
+msgid "What you can change"
+msgstr ""
+
+#: inc/cursors.php:116
+msgid "Example CSS"
+msgstr ""
+
+#: inc/cursors.php:125
+msgid "File:"
+msgstr ""
+
+#: inc/cursors.php:126
+msgid "Move the mouse here"
+msgstr ""
+
+#: inc/cursors.php:137
+msgid "Normal mouse"
+msgstr ""
+
+#: inc/cursors.php:138
+msgid "For a part inside a section that has one of the cursors above."
+msgstr ""
+
+#: inc/cursors.php:142
+msgid "A different design for one section only:"
+msgstr ""
+
+#: inc/cursors.php:142
+msgid "give the section a second class of your own, for example \"zopra-cursor-ring my-cursor\", and write the CSS for that class:"
+msgstr ""
+
+#: inc/cursors.php:143
+msgid "With Elementor Pro:"
+msgstr ""
+
+#: inc/cursors.php:143
+msgid "you can also write it in Advanced > Custom CSS of the section:"
+msgstr ""
+
+#: inc/cursors.php:144
+msgid "To change everything:"
+msgstr ""
+
+#: inc/cursors.php:144
+msgid "copy a CSS file to the same folder of a child theme and edit it there. Changes in the theme itself are lost when the theme is updated."
 msgstr ""
 
 #: inc/customizer.php:20

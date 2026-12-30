@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-30T07:18:22+00:00\n"
-"Project-Id-Version: Zopra Widgets 0.2.0\n"
+"POT-Creation-Date: 2026-12-30T09:08:21+00:00\n"
+"Project-Id-Version: Zopra Widgets 0.3.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/zopra-widgets\n"
 "X-Domain: zopra-widgets\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -43,59 +43,63 @@ msgstr ""
 msgid "Zopra effects"
 msgstr ""
 
-#: inc/effects.php:39
+#: inc/effects.php:41
 msgid "Mouse cursor"
 msgstr ""
 
-#: inc/effects.php:42
+#: inc/effects.php:44
 msgid "Normal"
 msgstr ""
 
-#: inc/effects.php:43
+#: inc/effects.php:45
 msgid "Arrow with turning text"
 msgstr ""
 
-#: inc/effects.php:44
+#: inc/effects.php:46
 msgid "Ring"
 msgstr ""
 
-#: inc/effects.php:45
+#: inc/effects.php:47
 msgid "Label beside the mouse"
 msgstr ""
 
-#: inc/effects.php:46
+#: inc/effects.php:48
 msgid "Normal, inside a part with another cursor"
 msgstr ""
 
-#: inc/effects.php:56
-msgid "Text of the cursor"
+#: inc/effects.php:52
+msgid "Appearance > Zopra guide shows how to change the design. Typing the class name in CSS Classes does the same, for example zopra-cursor-ring."
 msgstr ""
 
 #: inc/effects.php:58
+msgid "Text of the cursor"
+msgstr ""
+
+#: inc/effects.php:60
 msgid "Explore More"
 msgstr ""
 
-#: inc/effects.php:65
+#: inc/effects.php:68
 msgid "A click anywhere opens"
 msgstr ""
 
-#: inc/effects.php:69
+#: inc/effects.php:72
 msgid "For the mouse only. Keep a normal button or link inside for visitors who use a keyboard."
 msgstr ""
 
-#: inc/effects.php:76
+#: inc/effects.php:79
 msgid "Stick to the top while scrolling"
 msgstr ""
 
-#: inc/effects.php:80
+#: inc/effects.php:83
 msgid "On computers only. Turn it on for several parts below each other and they slide over one another."
 msgstr ""
 
-#: inc/effects.php:88
+#: inc/effects.php:91
 msgid "Space above it"
 msgstr ""
 
-#: inc/effects.php:99
+#: inc/effects.php:102
 msgid "Slide in quickly when it comes into view"
 msgstr ""
 

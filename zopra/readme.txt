@@ -3,7 +3,7 @@ Contributors: zopiter
 Requires at least: 6.3
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.2.0
+Stable tag: 0.3.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -42,6 +42,10 @@ Elementor, Zopra Widgets, Contact Form 7 and Zopra Demos. None of them is requir
 
 Yes. Edit the page and use the "Zopra page options" box.
 
+= How do I use the mouse cursor effects? =
+
+Add one class name to a section, column or widget: zopra-cursor-arrow (arrow with turning text), zopra-cursor-ring (ring) or zopra-cursor-label (label beside the mouse). Appearance > Zopra guide lists what each one can change and has example CSS.
+
 = How do I remove the credit in the footer? =
 
 Go to Appearance > Customize > Zopra theme options > Footer and turn off the credit.
@@ -51,6 +55,9 @@ Go to Appearance > Customize > Zopra theme options > Footer and turn off the cre
 Zopra does not collect or send any data. The System, Georgia, Source Sans 3, Inter and Open Sans fonts load from your own site or your visitor's device. If you choose any other font, your visitors' browsers load it from Google Fonts, and Google receives their IP address. See https://policies.google.com/privacy
 
 == Changelog ==
+
+= 0.3.0 =
+* Three mouse cursors that you turn on with a class name, each with its own CSS file. The Zopra guide explains how to use and change them.
 
 = 0.2.0 =
 * A list of recommended plugins after you activate the theme and in the Zopra guide.

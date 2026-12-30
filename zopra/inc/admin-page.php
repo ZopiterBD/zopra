@@ -70,6 +70,8 @@ function zopra_admin_page() {
 			<h2><?php esc_html_e( 'Change one page only', 'zopra' ); ?></h2>
 			<p><?php esc_html_e( 'Edit the page and find the "Zopra page options" box in the settings sidebar. There you can hide the title, header or footer, change the width and choose a sidebar.', 'zopra' ); ?></p>
 		</div>
+
+		<?php zopra_cursor_guide(); ?>
 	</div>
 	<?php
 }

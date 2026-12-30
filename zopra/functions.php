@@ -9,11 +9,12 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'ZOPRA_VERSION', '0.2.0' );
+define( 'ZOPRA_VERSION', '0.3.0' );
 
 require get_template_directory() . '/inc/options.php';
 require get_template_directory() . '/inc/fonts.php';
 require get_template_directory() . '/inc/setup.php';
+require get_template_directory() . '/inc/cursors.php';
 require get_template_directory() . '/inc/dynamic-css.php';
 require get_template_directory() . '/inc/template-tags.php';
 require get_template_directory() . '/inc/page-options.php';
