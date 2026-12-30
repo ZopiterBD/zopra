@@ -1,0 +1,459 @@
+{
+	"content": [
+		{
+			"id": "",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"boxed_width": {
+					"unit": "px",
+					"size": 1200,
+					"sizes": []
+				},
+				"flex_gap": {
+					"unit": "px",
+					"size": 44,
+					"column": "44",
+					"row": "44",
+					"isLinked": true
+				},
+				"padding": {
+					"unit": "px",
+					"top": "88",
+					"right": "20",
+					"bottom": "88",
+					"left": "20",
+					"isLinked": false
+				},
+				"padding_mobile": {
+					"unit": "px",
+					"top": "56",
+					"right": "20",
+					"bottom": "56",
+					"left": "20",
+					"isLinked": false
+				},
+				"background_background": "classic",
+				"background_color": "#020a2e"
+			},
+			"elements": [
+				{
+					"id": "",
+					"elType": "widget",
+					"widgetType": "zopra-heading",
+					"isInner": false,
+					"settings": {
+						"label": "Services",
+						"title": "What we can",
+						"highlight": "do for you",
+						"tag": "h1",
+						"text": "Choose a service below or ask us for advice.",
+						"align": "start",
+						"tone": "dark"
+					},
+					"elements": []
+				}
+			]
+		},
+		{
+			"id": "",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"boxed_width": {
+					"unit": "px",
+					"size": 1200,
+					"sizes": []
+				},
+				"flex_gap": {
+					"unit": "px",
+					"size": 44,
+					"column": "44",
+					"row": "44",
+					"isLinked": true
+				},
+				"padding": {
+					"unit": "px",
+					"top": "96",
+					"right": "20",
+					"bottom": "96",
+					"left": "20",
+					"isLinked": false
+				},
+				"padding_mobile": {
+					"unit": "px",
+					"top": "64",
+					"right": "20",
+					"bottom": "64",
+					"left": "20",
+					"isLinked": false
+				}
+			},
+			"elements": [
+				{
+					"id": "",
+					"elType": "widget",
+					"widgetType": "zopra-cards",
+					"isInner": false,
+					"settings": {
+						"items": [
+							{
+								"title": "Website design",
+								"icon": {
+									"value": "fas fa-desktop",
+									"library": "fa-solid"
+								},
+								"text": "A site that explains your business and works on every phone.",
+								"link": {
+									"url": "{{page:contact}}",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								},
+								"_id": "i000001"
+							},
+							{
+								"title": "Online store",
+								"icon": {
+									"value": "fas fa-shopping-bag",
+									"library": "fa-solid"
+								},
+								"text": "Products, payment and delivery, ready to take orders.",
+								"link": {
+									"url": "{{page:contact}}",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								},
+								"_id": "i000002"
+							},
+							{
+								"title": "Search engine optimization",
+								"icon": {
+									"value": "fas fa-search",
+									"library": "fa-solid"
+								},
+								"text": "Help people find you when they search for what you sell.",
+								"link": {
+									"url": "{{page:contact}}",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								},
+								"_id": "i000003"
+							},
+							{
+								"title": "Ads management",
+								"icon": {
+									"value": "fas fa-bullhorn",
+									"library": "fa-solid"
+								},
+								"text": "Ads on Facebook and Google with a clear report every month.",
+								"link": {
+									"url": "{{page:contact}}",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								},
+								"_id": "i000004"
+							},
+							{
+								"title": "Brand design",
+								"icon": {
+									"value": "fas fa-palette",
+									"library": "fa-solid"
+								},
+								"text": "Logo, colors and rules that keep your brand the same everywhere.",
+								"link": {
+									"url": "{{page:contact}}",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								},
+								"_id": "i000005"
+							},
+							{
+								"title": "Website care",
+								"icon": {
+									"value": "fas fa-shield-alt",
+									"library": "fa-solid"
+								},
+								"text": "Updates, backups and small changes, so you can do your work.",
+								"link": {
+									"url": "{{page:contact}}",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								},
+								"_id": "i000006"
+							}
+						],
+						"more": "Ask about this",
+						"columns": "3",
+						"columns_tablet": "2",
+						"columns_mobile": "1"
+					},
+					"elements": []
+				}
+			]
+		},
+		{
+			"id": "",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"boxed_width": {
+					"unit": "px",
+					"size": 1200,
+					"sizes": []
+				},
+				"flex_gap": {
+					"unit": "px",
+					"size": 44,
+					"column": "44",
+					"row": "44",
+					"isLinked": true
+				},
+				"padding": {
+					"unit": "px",
+					"top": "96",
+					"right": "20",
+					"bottom": "96",
+					"left": "20",
+					"isLinked": false
+				},
+				"padding_mobile": {
+					"unit": "px",
+					"top": "64",
+					"right": "20",
+					"bottom": "64",
+					"left": "20",
+					"isLinked": false
+				},
+				"background_background": "classic",
+				"background_color": "#f7f3ff"
+			},
+			"elements": [
+				{
+					"id": "",
+					"elType": "widget",
+					"widgetType": "zopra-heading",
+					"isInner": false,
+					"settings": {
+						"label": "Packages",
+						"title": "Choose what fits",
+						"highlight": "your business",
+						"tag": "h2",
+						"text": "No package fits? Ask for a quote for exactly what you need.",
+						"align": "center"
+					},
+					"elements": []
+				},
+				{
+					"id": "",
+					"elType": "widget",
+					"widgetType": "zopra-packages",
+					"isInner": false,
+					"settings": {
+						"columns": "3",
+						"columns_tablet": "1",
+						"columns_mobile": "1",
+						"items": [
+							{
+								"title": "Starter",
+								"text": "For a new business.",
+								"price": "",
+								"features": "Up to 5 pages\nWorks on phones\nContact details and map",
+								"button_text": "Get a free quote",
+								"button_link": {
+									"url": "{{page:contact}}",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								},
+								"badge": "",
+								"_id": "i000001"
+							},
+							{
+								"title": "Business",
+								"text": "For a growing company.",
+								"price": "",
+								"features": "Up to 15 pages\nBlog\nBasic search engine setup\nTraining for your team",
+								"button_text": "Get a free quote",
+								"button_link": {
+									"url": "{{page:contact}}",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								},
+								"badge": "Popular",
+								"_id": "i000002"
+							},
+							{
+								"title": "Online store",
+								"text": "For selling online.",
+								"price": "",
+								"features": "Products and categories\nOnline payment\nOrder emails\nTraining for your team",
+								"button_text": "Get a free quote",
+								"button_link": {
+									"url": "{{page:contact}}",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								},
+								"badge": "",
+								"_id": "i000003"
+							}
+						]
+					},
+					"elements": []
+				}
+			]
+		},
+		{
+			"id": "",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"boxed_width": {
+					"unit": "px",
+					"size": 1200,
+					"sizes": []
+				},
+				"flex_gap": {
+					"unit": "px",
+					"size": 44,
+					"column": "44",
+					"row": "44",
+					"isLinked": true
+				},
+				"padding": {
+					"unit": "px",
+					"top": "96",
+					"right": "20",
+					"bottom": "96",
+					"left": "20",
+					"isLinked": false
+				},
+				"padding_mobile": {
+					"unit": "px",
+					"top": "64",
+					"right": "20",
+					"bottom": "64",
+					"left": "20",
+					"isLinked": false
+				},
+				"background_background": "classic",
+				"background_color": "#ffffff"
+			},
+			"elements": [
+				{
+					"id": "",
+					"elType": "widget",
+					"widgetType": "zopra-heading",
+					"isInner": false,
+					"settings": {
+						"label": "How we work",
+						"title": "Four steps",
+						"highlight": "from idea to launch",
+						"tag": "h2",
+						"align": "start"
+					},
+					"elements": []
+				},
+				{
+					"id": "",
+					"elType": "widget",
+					"widgetType": "zopra-steps",
+					"isInner": false,
+					"settings": {
+						"items": [
+							{
+								"title": "Talk",
+								"text": "You tell us about your business and what you want to reach.",
+								"_id": "i000001"
+							},
+							{
+								"title": "Design",
+								"text": "You see the design first and ask for changes.",
+								"_id": "i000002"
+							},
+							{
+								"title": "Build",
+								"text": "We build it and test it on phones and computers.",
+								"_id": "i000003"
+							},
+							{
+								"title": "Launch",
+								"text": "We put it online and show you how to use it.",
+								"_id": "i000004"
+							}
+						],
+						"columns": "4",
+						"columns_tablet": "2",
+						"columns_mobile": "1"
+					},
+					"elements": []
+				}
+			]
+		},
+		{
+			"id": "",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"boxed_width": {
+					"unit": "px",
+					"size": 1200,
+					"sizes": []
+				},
+				"flex_gap": {
+					"unit": "px",
+					"size": 44,
+					"column": "44",
+					"row": "44",
+					"isLinked": true
+				},
+				"padding": {
+					"unit": "px",
+					"top": "80",
+					"right": "20",
+					"bottom": "80",
+					"left": "20",
+					"isLinked": false
+				},
+				"padding_mobile": {
+					"unit": "px",
+					"top": "48",
+					"right": "20",
+					"bottom": "48",
+					"left": "20",
+					"isLinked": false
+				}
+			},
+			"elements": [
+				{
+					"id": "",
+					"elType": "widget",
+					"widgetType": "zopra-banner",
+					"isInner": false,
+					"settings": {
+						"title": "Have a project in mind?",
+						"tag": "h2",
+						"text": "Tell us what you need. We will answer with a free quote.",
+						"first_text": "Get a free quote",
+						"first_link": {
+							"url": "{{page:contact}}",
+							"is_external": "",
+							"nofollow": "",
+							"custom_attributes": ""
+						},
+						"second_text": ""
+					},
+					"elements": []
+				}
+			]
+		}
+	],
+	"page_settings": []
+}

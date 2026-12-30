@@ -1,0 +1,1410 @@
+# Copyright (C) 2026 Zopiter
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-30T09:08:21+00:00\n"
+"Project-Id-Version: Zopra Widgets 0.3.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/zopra-widgets\n"
+"X-Domain: zopra-widgets\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: zopra-widgets.php:3
+msgid "Zopra Widgets"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: zopra-widgets.php:4
+msgid "https://github.com/ZopiterBD/zopra"
+msgstr ""
+
+#. Description of the plugin
+#: zopra-widgets.php:5
+msgid "17 extra Elementor widgets for agencies and businesses, made for the Zopra theme."
+msgstr ""
+
+#. Author of the plugin
+#: zopra-widgets.php:10
+msgid "Zopiter"
+msgstr ""
+
+#. Author URI of the plugin
+#: zopra-widgets.php:11
+msgid "https://zopiter.com/"
+msgstr ""
+
+#: inc/effects.php:31
+msgid "Zopra effects"
+msgstr ""
+
+#: inc/effects.php:41
+msgid "Mouse cursor"
+msgstr ""
+
+#: inc/effects.php:44
+msgid "Normal"
+msgstr ""
+
+#: inc/effects.php:45
+msgid "Arrow with turning text"
+msgstr ""
+
+#: inc/effects.php:46
+msgid "Ring"
+msgstr ""
+
+#: inc/effects.php:47
+msgid "Label beside the mouse"
+msgstr ""
+
+#: inc/effects.php:48
+msgid "Normal, inside a part with another cursor"
+msgstr ""
+
+#: inc/effects.php:52
+msgid "Appearance > Zopra guide shows how to change the design. Typing the class name in CSS Classes does the same, for example zopra-cursor-ring."
+msgstr ""
+
+#: inc/effects.php:58
+msgid "Text of the cursor"
+msgstr ""
+
+#: inc/effects.php:60
+msgid "Explore More"
+msgstr ""
+
+#: inc/effects.php:68
+msgid "A click anywhere opens"
+msgstr ""
+
+#: inc/effects.php:72
+msgid "For the mouse only. Keep a normal button or link inside for visitors who use a keyboard."
+msgstr ""
+
+#: inc/effects.php:79
+msgid "Stick to the top while scrolling"
+msgstr ""
+
+#: inc/effects.php:83
+msgid "On computers only. Turn it on for several parts below each other and they slide over one another."
+msgstr ""
+
+#: inc/effects.php:91
+msgid "Space above it"
+msgstr ""
+
+#: inc/effects.php:102
+msgid "Slide in quickly when it comes into view"
+msgstr ""
+
+#: inc/elementor.php:20
+msgid "Zopra"
+msgstr ""
+
+#: inc/elementor.php:105
+msgid "Zopra line icons"
+msgstr ""
+
+#: widgets/class-banner.php:34
+#: widgets/class-banner.php:59
+msgid "Call to action"
+msgstr ""
+
+#: widgets/class-banner.php:60
+#: widgets/class-cards.php:81
+#: widgets/class-heading.php:61
+#: widgets/class-hero.php:70
+#: widgets/class-planet-hero.php:84
+#: widgets/class-posts.php:94
+#: widgets/class-steps.php:63
+msgid "Title"
+msgstr ""
+
+#: widgets/class-banner.php:60
+msgid "Have a project in mind?"
+msgstr ""
+
+#: widgets/class-banner.php:62
+#: widgets/class-cards.php:82
+#: widgets/class-counters.php:83
+#: widgets/class-heading.php:64
+#: widgets/class-hero.php:74
+#: widgets/class-planet-hero.php:80
+#: widgets/class-planet-hero.php:87
+#: widgets/class-planet-hero.php:95
+#: widgets/class-planet-hero.php:129
+#: widgets/class-steps.php:64
+#: widgets/class-tabs.php:84
+msgid "Text"
+msgstr ""
+
+#: widgets/class-banner.php:62
+msgid "Tell us what you need. We will answer with a free quote."
+msgstr ""
+
+#: widgets/class-banner.php:63
+#: widgets/class-packages.php:67
+msgid "Button"
+msgstr ""
+
+#: widgets/class-banner.php:63
+#: widgets/class-hero.php:75
+#: widgets/class-packages.php:67
+msgid "Get a free quote"
+msgstr ""
+
+#: widgets/class-banner.php:64
+#: widgets/class-hero.php:76
+#: widgets/class-planet-hero.php:89
+msgid "Second button"
+msgstr ""
+
+#: widgets/class-banner.php:69
+#: widgets/class-cards.php:116
+#: widgets/class-heading.php:70
+#: widgets/class-hero.php:82
+#: widgets/class-planet-hero.php:131
+#: widgets/class-portfolio.php:97
+#: widgets/class-posts.php:116
+#: widgets/class-steps.php:87
+#: widgets/class-tabs.php:118
+msgid "Title font"
+msgstr ""
+
+#: widgets/class-banner.php:70
+#: widgets/class-cards.php:117
+#: widgets/class-counters.php:107
+#: widgets/class-gallery.php:141
+#: widgets/class-heading.php:71
+#: widgets/class-hero.php:83
+#: widgets/class-packages.php:87
+#: widgets/class-planet-hero.php:135
+#: widgets/class-steps.php:88
+#: widgets/class-tabs.php:120
+msgid "Text font"
+msgstr ""
+
+#: widgets/class-before-after.php:36
+msgid "Before and after"
+msgstr ""
+
+#: widgets/class-before-after.php:70
+msgid "Pictures"
+msgstr ""
+
+#: widgets/class-before-after.php:71
+#: widgets/class-before-after.php:72
+msgid "Before"
+msgstr ""
+
+#: widgets/class-before-after.php:71
+msgid "Use two pictures of the same size."
+msgstr ""
+
+#: widgets/class-before-after.php:72
+#: widgets/class-before-after.php:74
+msgid "Label"
+msgstr ""
+
+#: widgets/class-before-after.php:73
+#: widgets/class-before-after.php:74
+msgid "After"
+msgstr ""
+
+#: widgets/class-before-after.php:78
+msgid "Starting point (%)"
+msgstr ""
+
+#: widgets/class-before-after.php:87
+#: widgets/class-gallery.php:144
+#: widgets/class-tabs.php:122
+msgid "Label font"
+msgstr ""
+
+#: widgets/class-before-after.php:98
+msgid "Choose a \"before\" and an \"after\" picture in the panel."
+msgstr ""
+
+#: widgets/class-before-after.php:112
+msgid "Compare before and after"
+msgstr ""
+
+#: widgets/class-cards.php:37
+msgid "Service cards"
+msgstr ""
+
+#: widgets/class-cards.php:71
+msgid "Cards"
+msgstr ""
+
+#: widgets/class-cards.php:76
+#: widgets/class-widget.php:419
+msgid "Icon"
+msgstr ""
+
+#: widgets/class-cards.php:80
+msgid "Image instead of the icon"
+msgstr ""
+
+#: widgets/class-cards.php:81
+msgid "Service name"
+msgstr ""
+
+#: widgets/class-cards.php:82
+msgid "Say in one sentence what the customer gets."
+msgstr ""
+
+#: widgets/class-cards.php:83
+#: widgets/class-gallery.php:89
+#: widgets/class-logos.php:66
+#: widgets/class-portfolio.php:75
+#: widgets/class-posts.php:96
+msgid "Link"
+msgstr ""
+
+#: widgets/class-cards.php:88
+msgid "Website design"
+msgstr ""
+
+#: widgets/class-cards.php:95
+#: widgets/class-portfolio.php:85
+#: widgets/class-widget.php:472
+msgid "Online store"
+msgstr ""
+
+#: widgets/class-cards.php:102
+msgid "Search engine optimization"
+msgstr ""
+
+#: widgets/class-cards.php:110
+#: widgets/class-gallery.php:90
+msgid "Link text"
+msgstr ""
+
+#: widgets/class-cards.php:110
+msgid "Learn more"
+msgstr ""
+
+#: widgets/class-cards.php:110
+msgid "Shown on cards that have a link."
+msgstr ""
+
+#: widgets/class-counters.php:37
+msgid "Counting numbers"
+msgstr ""
+
+#: widgets/class-counters.php:71
+msgid "Numbers"
+msgstr ""
+
+#: widgets/class-counters.php:76
+msgid "Number"
+msgstr ""
+
+#: widgets/class-counters.php:82
+msgid "Sign after the number"
+msgstr ""
+
+#: widgets/class-counters.php:83
+msgid "What you counted"
+msgstr ""
+
+#: widgets/class-counters.php:89
+msgid "Years of work"
+msgstr ""
+
+#: widgets/class-counters.php:93
+msgid "Finished projects"
+msgstr ""
+
+#: widgets/class-counters.php:97
+msgid "Happy clients"
+msgstr ""
+
+#: widgets/class-counters.php:106
+msgid "Number font"
+msgstr ""
+
+#: widgets/class-drawing.php:34
+msgid "Moving drawing"
+msgstr ""
+
+#: widgets/class-drawing.php:68
+#: widgets/class-drawing.php:69
+msgid "Drawing"
+msgstr ""
+
+#: widgets/class-drawing.php:69
+msgid "To use your own picture, replace this widget with the Image widget."
+msgstr ""
+
+#: widgets/class-drawing.php:70
+msgid "Parts of the drawing move"
+msgstr ""
+
+#: widgets/class-drawing.php:73
+msgid "Colors"
+msgstr ""
+
+#: widgets/class-drawing.php:74
+msgid "First color"
+msgstr ""
+
+#: widgets/class-drawing.php:75
+msgid "Second color"
+msgstr ""
+
+#: widgets/class-drawing.php:76
+msgid "Dark color"
+msgstr ""
+
+#: widgets/class-faq.php:37
+msgid "Questions and answers"
+msgstr ""
+
+#: widgets/class-faq.php:62
+msgid "Questions"
+msgstr ""
+
+#: widgets/class-faq.php:64
+msgid "Question"
+msgstr ""
+
+#: widgets/class-faq.php:64
+msgid "Write a question"
+msgstr ""
+
+#: widgets/class-faq.php:65
+msgid "Answer"
+msgstr ""
+
+#: widgets/class-faq.php:65
+msgid "Write the answer here."
+msgstr ""
+
+#: widgets/class-faq.php:69
+msgid "How do we start?"
+msgstr ""
+
+#: widgets/class-faq.php:70
+msgid "How long does it take?"
+msgstr ""
+
+#: widgets/class-faq.php:71
+msgid "What do you need from me?"
+msgstr ""
+
+#: widgets/class-faq.php:74
+msgid "Open the first one"
+msgstr ""
+
+#: widgets/class-faq.php:77
+#: widgets/class-logos.php:78
+#: widgets/class-steps.php:69
+#: widgets/class-steps.php:77
+msgid "Design"
+msgstr ""
+
+#: widgets/class-faq.php:79
+#: widgets/class-logos.php:113
+msgid "Boxes"
+msgstr ""
+
+#: widgets/class-faq.php:80
+msgid "Lines with a plus sign"
+msgstr ""
+
+#: widgets/class-faq.php:86
+#: widgets/class-logos.php:101
+#: widgets/class-widget.php:216
+msgid "Columns"
+msgstr ""
+
+#: widgets/class-faq.php:100
+msgid "Question font"
+msgstr ""
+
+#: widgets/class-faq.php:101
+msgid "Answer font"
+msgstr ""
+
+#: widgets/class-faq.php:105
+msgid "Lines and sign"
+msgstr ""
+
+#: widgets/class-faq.php:106
+#: widgets/class-steps.php:93
+#: widgets/class-tabs.php:107
+msgid "Line color"
+msgstr ""
+
+#: widgets/class-faq.php:107
+msgid "Sign color"
+msgstr ""
+
+#: widgets/class-gallery.php:38
+msgid "Project gallery (laptop and phone)"
+msgstr ""
+
+#: widgets/class-gallery.php:81
+#: widgets/class-gallery.php:135
+#: widgets/class-portfolio.php:70
+msgid "Projects"
+msgstr ""
+
+#: widgets/class-gallery.php:83
+#: widgets/class-portfolio.php:73
+msgid "Project name"
+msgstr ""
+
+#: widgets/class-gallery.php:84
+msgid "Kind of project"
+msgstr ""
+
+#: widgets/class-gallery.php:84
+#: widgets/class-gallery.php:96
+#: widgets/class-portfolio.php:74
+#: widgets/class-portfolio.php:81
+#: widgets/class-portfolio.php:89
+msgid "Website"
+msgstr ""
+
+#: widgets/class-gallery.php:84
+msgid "Every kind gets its own button above the projects. Write it the same way for projects that belong together."
+msgstr ""
+
+#: widgets/class-gallery.php:85
+msgid "Second label"
+msgstr ""
+
+#: widgets/class-gallery.php:85
+msgid "Optional, for example \"New\"."
+msgstr ""
+
+#: widgets/class-gallery.php:86
+#: widgets/class-packages.php:64
+msgid "Short text"
+msgstr ""
+
+#: widgets/class-gallery.php:87
+msgid "Laptop screen"
+msgstr ""
+
+#: widgets/class-gallery.php:87
+msgid "A screenshot of the whole page, 1440 pixels wide."
+msgstr ""
+
+#: widgets/class-gallery.php:88
+msgid "Phone screen"
+msgstr ""
+
+#: widgets/class-gallery.php:88
+msgid "A screenshot of the whole page on a phone, 780 pixels wide."
+msgstr ""
+
+#: widgets/class-gallery.php:90
+msgid "View Project"
+msgstr ""
+
+#: widgets/class-gallery.php:95
+#: widgets/class-portfolio.php:80
+msgid "First project"
+msgstr ""
+
+#: widgets/class-gallery.php:99
+#: widgets/class-portfolio.php:84
+msgid "Second project"
+msgstr ""
+
+#: widgets/class-gallery.php:100
+msgid "SEO"
+msgstr ""
+
+#: widgets/class-gallery.php:106
+msgid "Buttons and number"
+msgstr ""
+
+#: widgets/class-gallery.php:107
+#: widgets/class-portfolio.php:93
+msgid "Text of the \"All\" button"
+msgstr ""
+
+#: widgets/class-gallery.php:107
+#: widgets/class-portfolio.php:93
+msgid "All"
+msgstr ""
+
+#: widgets/class-gallery.php:107
+#: widgets/class-portfolio.php:93
+msgid "Leave empty to hide the filter buttons."
+msgstr ""
+
+#: widgets/class-gallery.php:108
+msgid "Show only this kind"
+msgstr ""
+
+#: widgets/class-gallery.php:108
+msgid "For example SEO on your SEO page. The filter buttons are then hidden."
+msgstr ""
+
+#: widgets/class-gallery.php:112
+msgid "Projects shown at first"
+msgstr ""
+
+#: widgets/class-gallery.php:116
+msgid "0 shows all of them."
+msgstr ""
+
+#: widgets/class-gallery.php:119
+msgid "Text of the \"more\" button"
+msgstr ""
+
+#: widgets/class-gallery.php:119
+msgid "Show More Projects"
+msgstr ""
+
+#: widgets/class-gallery.php:121
+msgid "Screens scroll by themselves"
+msgstr ""
+
+#: widgets/class-gallery.php:122
+msgid "Arrow with turning text over the devices"
+msgstr ""
+
+#: widgets/class-gallery.php:125
+msgid "Filter buttons"
+msgstr ""
+
+#: widgets/class-gallery.php:126
+#: widgets/class-gallery.php:150
+#: widgets/class-heading.php:77
+#: widgets/class-planet-hero.php:143
+#: widgets/class-planet-hero.php:153
+#: widgets/class-tabs.php:103
+msgid "Font"
+msgstr ""
+
+#: widgets/class-gallery.php:127
+#: widgets/class-gallery.php:140
+#: widgets/class-planet-hero.php:134
+#: widgets/class-planet-hero.php:151
+#: widgets/class-tabs.php:104
+#: widgets/class-tabs.php:119
+#: widgets/class-widget.php:283
+msgid "Text color"
+msgstr ""
+
+#: widgets/class-gallery.php:128
+#: widgets/class-gallery.php:152
+#: widgets/class-logos.php:114
+#: widgets/class-planet-hero.php:123
+#: widgets/class-tabs.php:112
+msgid "Background"
+msgstr ""
+
+#: widgets/class-gallery.php:129
+#: widgets/class-logos.php:115
+#: widgets/class-tabs.php:113
+msgid "Border color"
+msgstr ""
+
+#: widgets/class-gallery.php:130
+msgid "Chosen button: text"
+msgstr ""
+
+#: widgets/class-gallery.php:131
+msgid "Chosen button: background"
+msgstr ""
+
+#: widgets/class-gallery.php:132
+msgid "Space below the buttons"
+msgstr ""
+
+#: widgets/class-gallery.php:136
+msgid "Space between rows"
+msgstr ""
+
+#: widgets/class-gallery.php:137
+msgid "Space between columns"
+msgstr ""
+
+#: widgets/class-gallery.php:138
+msgid "Name color"
+msgstr ""
+
+#: widgets/class-gallery.php:139
+#: widgets/class-logos.php:122
+#: widgets/class-packages.php:86
+#: widgets/class-testimonials.php:83
+msgid "Name font"
+msgstr ""
+
+#: widgets/class-gallery.php:142
+msgid "Label text color"
+msgstr ""
+
+#: widgets/class-gallery.php:143
+msgid "Label background"
+msgstr ""
+
+#: widgets/class-gallery.php:145
+msgid "Link color"
+msgstr ""
+
+#: widgets/class-gallery.php:146
+msgid "Link font"
+msgstr ""
+
+#: widgets/class-gallery.php:149
+msgid "\"More\" button"
+msgstr ""
+
+#: widgets/class-gallery.php:151
+msgid "Text and border color"
+msgstr ""
+
+#: widgets/class-gallery.php:177
+#: widgets/class-portfolio.php:110
+msgid "Filter projects"
+msgstr ""
+
+#. translators: %s: project name.
+#: widgets/class-gallery.php:211
+#, php-format
+msgid "%s on a laptop"
+msgstr ""
+
+#. translators: %s: project name.
+#: widgets/class-gallery.php:218
+#, php-format
+msgid "%s on a phone"
+msgstr ""
+
+#. translators: %s: name of the picture.
+#: widgets/class-gallery.php:246
+#, php-format
+msgid "%s. Scroll to see more."
+msgstr ""
+
+#: widgets/class-heading.php:34
+msgid "Section heading"
+msgstr ""
+
+#: widgets/class-heading.php:59
+msgid "Heading"
+msgstr ""
+
+#: widgets/class-heading.php:60
+#: widgets/class-hero.php:69
+msgid "Small text above"
+msgstr ""
+
+#: widgets/class-heading.php:60
+msgid "What we do"
+msgstr ""
+
+#: widgets/class-heading.php:61
+msgid "Everything your business needs"
+msgstr ""
+
+#: widgets/class-heading.php:62
+msgid "Highlighted end of the title"
+msgstr ""
+
+#: widgets/class-heading.php:62
+msgid "to grow online"
+msgstr ""
+
+#: widgets/class-heading.php:75
+msgid "Highlighted words"
+msgstr ""
+
+#: widgets/class-heading.php:76
+msgid "Color"
+msgstr ""
+
+#: widgets/class-hero.php:34
+msgid "Hero with typing words"
+msgstr ""
+
+#: widgets/class-hero.php:68
+msgid "Hero"
+msgstr ""
+
+#: widgets/class-hero.php:69
+msgid "Your agency"
+msgstr ""
+
+#: widgets/class-hero.php:70
+msgid "We build"
+msgstr ""
+
+#: widgets/class-hero.php:71
+msgid "Words that change"
+msgstr ""
+
+#: widgets/class-hero.php:71
+msgid "Write one on each line. They type themselves one after another. Leave empty for a normal title."
+msgstr ""
+
+#: widgets/class-hero.php:72
+msgid "Title after the words"
+msgstr ""
+
+#: widgets/class-hero.php:74
+msgid "Say in one or two sentences what you do and for whom."
+msgstr ""
+
+#: widgets/class-hero.php:75
+msgid "Main button"
+msgstr ""
+
+#: widgets/class-hero.php:76
+msgid "See our work"
+msgstr ""
+
+#: widgets/class-logos.php:37
+msgid "Logo strip"
+msgstr ""
+
+#: widgets/class-logos.php:62
+msgid "Logos"
+msgstr ""
+
+#: widgets/class-logos.php:64
+msgid "Logo"
+msgstr ""
+
+#: widgets/class-logos.php:65
+msgid "Company name"
+msgstr ""
+
+#: widgets/class-logos.php:65
+#: widgets/class-testimonials.php:74
+msgid "Company"
+msgstr ""
+
+#: widgets/class-logos.php:70
+msgid "Company one"
+msgstr ""
+
+#: widgets/class-logos.php:71
+msgid "Company two"
+msgstr ""
+
+#: widgets/class-logos.php:72
+msgid "Company three"
+msgstr ""
+
+#: widgets/class-logos.php:73
+msgid "Company four"
+msgstr ""
+
+#: widgets/class-logos.php:80
+msgid "One moving strip"
+msgstr ""
+
+#: widgets/class-logos.php:81
+msgid "Boxes in rows"
+msgstr ""
+
+#: widgets/class-logos.php:86
+msgid "Movement"
+msgstr ""
+
+#: widgets/class-logos.php:88
+msgid "Slow"
+msgstr ""
+
+#: widgets/class-logos.php:89
+msgid "Fast"
+msgstr ""
+
+#: widgets/class-logos.php:90
+msgid "Standing still"
+msgstr ""
+
+#: widgets/class-logos.php:95
+msgid "The strip stops when a visitor points at it, and stays still for visitors who turned off motion on their device."
+msgstr ""
+
+#: widgets/class-logos.php:116
+#: widgets/class-tabs.php:115
+msgid "Rounded corners"
+msgstr ""
+
+#: widgets/class-logos.php:117
+msgid "Box height"
+msgstr ""
+
+#: widgets/class-logos.php:118
+msgid "Logo height"
+msgstr ""
+
+#: widgets/class-logos.php:119
+msgid "Space between boxes"
+msgstr ""
+
+#: widgets/class-packages.php:36
+msgid "Service packages"
+msgstr ""
+
+#: widgets/class-packages.php:61
+msgid "Packages"
+msgstr ""
+
+#: widgets/class-packages.php:63
+msgid "Package name"
+msgstr ""
+
+#: widgets/class-packages.php:63
+msgid "Package"
+msgstr ""
+
+#: widgets/class-packages.php:64
+msgid "For whom it is."
+msgstr ""
+
+#: widgets/class-packages.php:65
+msgid "Price"
+msgstr ""
+
+#: widgets/class-packages.php:65
+msgid "Leave empty to show no price."
+msgstr ""
+
+#: widgets/class-packages.php:66
+msgid "What is included"
+msgstr ""
+
+#: widgets/class-packages.php:66
+msgid "Write one on each line."
+msgstr ""
+
+#: widgets/class-packages.php:68
+#: widgets/class-widget.php:236
+msgid "Button link"
+msgstr ""
+
+#: widgets/class-packages.php:69
+msgid "Badge"
+msgstr ""
+
+#: widgets/class-packages.php:69
+msgid "A short text such as \"Popular\". It also makes this package stand out."
+msgstr ""
+
+#: widgets/class-packages.php:73
+msgid "Starter"
+msgstr ""
+
+#: widgets/class-packages.php:75
+msgid "Business"
+msgstr ""
+
+#: widgets/class-packages.php:76
+msgid "Popular"
+msgstr ""
+
+#: widgets/class-packages.php:78
+msgid "Custom"
+msgstr ""
+
+#: widgets/class-planet-hero.php:37
+msgid "Planet hero"
+msgstr ""
+
+#: widgets/class-planet-hero.php:81
+msgid "Small line on top"
+msgstr ""
+
+#: widgets/class-planet-hero.php:81
+msgid "19 services, one team"
+msgstr ""
+
+#: widgets/class-planet-hero.php:82
+msgid "Colored end of the small line"
+msgstr ""
+
+#: widgets/class-planet-hero.php:82
+msgid "Explore"
+msgstr ""
+
+#: widgets/class-planet-hero.php:83
+msgid "Link of the small line"
+msgstr ""
+
+#: widgets/class-planet-hero.php:84
+msgid "Accelerate Your"
+msgstr ""
+
+#: widgets/class-planet-hero.php:85
+msgid "Changing words"
+msgstr ""
+
+#: widgets/class-planet-hero.php:85
+msgid "Revenue Growth Now"
+msgstr ""
+
+#: widgets/class-planet-hero.php:85
+msgid "Online Sales Now"
+msgstr ""
+
+#: widgets/class-planet-hero.php:85
+msgid "One entry on each line. They are typed one after the other."
+msgstr ""
+
+#: widgets/class-planet-hero.php:87
+msgid "Say in one or two sentences what you do and who you do it for."
+msgstr ""
+
+#: widgets/class-planet-hero.php:88
+msgid "First button"
+msgstr ""
+
+#: widgets/class-planet-hero.php:88
+msgid "Get a Free Quote"
+msgstr ""
+
+#: widgets/class-planet-hero.php:89
+msgid "See Our Work"
+msgstr ""
+
+#: widgets/class-planet-hero.php:92
+msgid "Moving list at the bottom"
+msgstr ""
+
+#: widgets/class-planet-hero.php:95
+msgid "Service"
+msgstr ""
+
+#: widgets/class-planet-hero.php:99
+msgid "Seconds for one round"
+msgstr ""
+
+#: widgets/class-planet-hero.php:115
+msgid "Planet and pointer"
+msgstr ""
+
+#: widgets/class-planet-hero.php:116
+msgid "Moving pointer that clicks the buttons"
+msgstr ""
+
+#: widgets/class-planet-hero.php:117
+#: widgets/class-tabs.php:116
+msgid "Smallest height"
+msgstr ""
+
+#: widgets/class-planet-hero.php:118
+msgid "Space above the text"
+msgstr ""
+
+#: widgets/class-planet-hero.php:119
+msgid "Space between the buttons and the planet"
+msgstr ""
+
+#: widgets/class-planet-hero.php:122
+msgid "Background and light"
+msgstr ""
+
+#: widgets/class-planet-hero.php:124
+msgid "First light"
+msgstr ""
+
+#: widgets/class-planet-hero.php:125
+msgid "Glow around the planet"
+msgstr ""
+
+#: widgets/class-planet-hero.php:126
+msgid "Second light"
+msgstr ""
+
+#: widgets/class-planet-hero.php:130
+#: widgets/class-posts.php:114
+#: widgets/class-tabs.php:117
+msgid "Title color"
+msgstr ""
+
+#: widgets/class-planet-hero.php:132
+msgid "Color of the changing words"
+msgstr ""
+
+#: widgets/class-planet-hero.php:133
+msgid "Font of the changing words"
+msgstr ""
+
+#: widgets/class-planet-hero.php:136
+msgid "Text width"
+msgstr ""
+
+#: widgets/class-planet-hero.php:137
+msgid "Color of the small line"
+msgstr ""
+
+#: widgets/class-planet-hero.php:138
+msgid "Color of its end"
+msgstr ""
+
+#: widgets/class-planet-hero.php:139
+msgid "Font of the small line"
+msgstr ""
+
+#: widgets/class-planet-hero.php:142
+msgid "Buttons"
+msgstr ""
+
+#: widgets/class-planet-hero.php:144
+msgid "First button: text"
+msgstr ""
+
+#: widgets/class-planet-hero.php:145
+msgid "First button: background"
+msgstr ""
+
+#: widgets/class-planet-hero.php:146
+msgid "First button: background under the mouse"
+msgstr ""
+
+#: widgets/class-planet-hero.php:147
+msgid "Second button: text"
+msgstr ""
+
+#: widgets/class-planet-hero.php:150
+msgid "Moving list"
+msgstr ""
+
+#: widgets/class-planet-hero.php:152
+#: widgets/class-tabs.php:106
+msgid "Icon color"
+msgstr ""
+
+#: widgets/class-portfolio.php:36
+msgid "Portfolio with filter"
+msgstr ""
+
+#: widgets/class-portfolio.php:72
+#: widgets/class-posts.php:93
+#: widgets/class-widget.php:444
+msgid "Image"
+msgstr ""
+
+#: widgets/class-portfolio.php:74
+msgid "Category"
+msgstr ""
+
+#: widgets/class-portfolio.php:74
+msgid "Projects with the same category share one filter button."
+msgstr ""
+
+#: widgets/class-portfolio.php:88
+msgid "Third project"
+msgstr ""
+
+#: widgets/class-posts.php:38
+msgid "Blog posts"
+msgstr ""
+
+#: widgets/class-posts.php:72
+#: widgets/class-posts.php:111
+msgid "Posts"
+msgstr ""
+
+#: widgets/class-posts.php:75
+msgid "Which posts"
+msgstr ""
+
+#: widgets/class-posts.php:77
+msgid "The newest posts, by themselves"
+msgstr ""
+
+#: widgets/class-posts.php:78
+msgid "My own list"
+msgstr ""
+
+#: widgets/class-posts.php:84
+msgid "Number of posts"
+msgstr ""
+
+#: widgets/class-posts.php:94
+msgid "Post title"
+msgstr ""
+
+#: widgets/class-posts.php:95
+msgid "Date"
+msgstr ""
+
+#: widgets/class-posts.php:100
+#: widgets/class-widget.php:196
+msgid "Items"
+msgstr ""
+
+#: widgets/class-posts.php:112
+msgid "Space between posts"
+msgstr ""
+
+#: widgets/class-posts.php:113
+msgid "Rounded corners of the image"
+msgstr ""
+
+#: widgets/class-posts.php:115
+msgid "Title color under the mouse"
+msgstr ""
+
+#: widgets/class-posts.php:117
+msgid "Date color"
+msgstr ""
+
+#: widgets/class-posts.php:118
+msgid "Date font"
+msgstr ""
+
+#: widgets/class-steps.php:36
+msgid "Process steps"
+msgstr ""
+
+#: widgets/class-steps.php:61
+msgid "Steps"
+msgstr ""
+
+#: widgets/class-steps.php:63
+msgid "Step name"
+msgstr ""
+
+#: widgets/class-steps.php:64
+msgid "Say what happens in this step."
+msgstr ""
+
+#: widgets/class-steps.php:68
+msgid "Talk"
+msgstr ""
+
+#: widgets/class-steps.php:70
+msgid "Build"
+msgstr ""
+
+#: widgets/class-steps.php:71
+msgid "Launch"
+msgstr ""
+
+#: widgets/class-steps.php:79
+msgid "Number in a circle"
+msgstr ""
+
+#: widgets/class-steps.php:80
+msgid "Dot on the line, large pale number"
+msgstr ""
+
+#: widgets/class-steps.php:92
+msgid "Line and number"
+msgstr ""
+
+#: widgets/class-steps.php:94
+msgid "Dot or circle color"
+msgstr ""
+
+#: widgets/class-steps.php:95
+msgid "Number color"
+msgstr ""
+
+#: widgets/class-tabs.php:37
+msgid "Tabs with picture"
+msgstr ""
+
+#: widgets/class-tabs.php:80
+msgid "Tabs"
+msgstr ""
+
+#: widgets/class-tabs.php:83
+msgid "Name"
+msgstr ""
+
+#: widgets/class-tabs.php:83
+msgid "Name of the tab"
+msgstr ""
+
+#: widgets/class-tabs.php:84
+msgid "Write two or three sentences here."
+msgstr ""
+
+#: widgets/class-tabs.php:85
+msgid "Labels"
+msgstr ""
+
+#: widgets/class-tabs.php:85
+msgid "One label on each line."
+msgstr ""
+
+#: widgets/class-tabs.php:91
+msgid "Shops"
+msgstr ""
+
+#: widgets/class-tabs.php:95
+msgid "News"
+msgstr ""
+
+#: widgets/class-tabs.php:102
+msgid "List of tabs"
+msgstr ""
+
+#: widgets/class-tabs.php:105
+msgid "Text color of the open tab"
+msgstr ""
+
+#: widgets/class-tabs.php:108
+msgid "Line color of the open tab"
+msgstr ""
+
+#: widgets/class-tabs.php:111
+msgid "Box"
+msgstr ""
+
+#: widgets/class-tabs.php:114
+msgid "Background of the picture"
+msgstr ""
+
+#: widgets/class-tabs.php:121
+msgid "Label color"
+msgstr ""
+
+#: widgets/class-testimonials.php:36
+#: widgets/class-testimonials.php:95
+msgid "Client reviews"
+msgstr ""
+
+#: widgets/class-testimonials.php:70
+msgid "Reviews"
+msgstr ""
+
+#: widgets/class-testimonials.php:72
+msgid "Review"
+msgstr ""
+
+#: widgets/class-testimonials.php:72
+msgid "Write what your client said here."
+msgstr ""
+
+#: widgets/class-testimonials.php:73
+msgid "Client name"
+msgstr ""
+
+#: widgets/class-testimonials.php:74
+msgid "Job or company"
+msgstr ""
+
+#: widgets/class-testimonials.php:75
+msgid "Photo"
+msgstr ""
+
+#: widgets/class-testimonials.php:82
+msgid "Review font"
+msgstr ""
+
+#: widgets/class-testimonials.php:109
+msgid "Previous reviews"
+msgstr ""
+
+#: widgets/class-testimonials.php:110
+msgid "Next reviews"
+msgstr ""
+
+#: widgets/class-widget.php:171
+msgid "Heading level"
+msgstr ""
+
+#: widgets/class-widget.php:180
+msgid "Use H1 once on a page, for its main title."
+msgstr ""
+
+#: widgets/class-widget.php:247
+msgid "Alignment"
+msgstr ""
+
+#: widgets/class-widget.php:249
+msgid "Start"
+msgstr ""
+
+#: widgets/class-widget.php:250
+msgid "Center"
+msgstr ""
+
+#: widgets/class-widget.php:265
+msgid "Colors and fonts"
+msgstr ""
+
+#: widgets/class-widget.php:272
+msgid "Behind this widget"
+msgstr ""
+
+#: widgets/class-widget.php:274
+msgid "Light background"
+msgstr ""
+
+#: widgets/class-widget.php:275
+msgid "Dark background"
+msgstr ""
+
+#: widgets/class-widget.php:277
+msgid "Choose \"Dark background\" when the section behind it is dark, so that the text stays readable."
+msgstr ""
+
+#: widgets/class-widget.php:281
+msgid "Main color"
+msgstr ""
+
+#: widgets/class-widget.php:282
+msgid "Heading color"
+msgstr ""
+
+#: widgets/class-widget.php:284
+msgid "Card background"
+msgstr ""
+
+#: widgets/class-widget.php:438
+msgid "Picture"
+msgstr ""
+
+#: widgets/class-widget.php:440
+msgid "My own image"
+msgstr ""
+
+#: widgets/class-widget.php:467
+msgid "Website on two screens"
+msgstr ""
+
+#: widgets/class-widget.php:468
+msgid "Mobile app"
+msgstr ""
+
+#: widgets/class-widget.php:469
+msgid "Ad and chart"
+msgstr ""
+
+#: widgets/class-widget.php:470
+msgid "Speed meter"
+msgstr ""
+
+#: widgets/class-widget.php:471
+msgid "Connected steps"
+msgstr ""
+
+#: widgets/class-widget.php:473
+msgid "News website"
+msgstr ""
+
+#: widgets/class-widget.php:474
+msgid "Page design"
+msgstr ""
+
+#: widgets/class-widget.php:475
+msgid "Shop counter"
+msgstr ""
+
+#: widgets/class-widget.php:476
+msgid "Messages"
+msgstr ""

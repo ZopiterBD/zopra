@@ -1,0 +1,15 @@
+/* Block editor: the same look as the site. WordPress limits these rules to the editor. */
+body { background: var(--zopra-bg); color: var(--zopra-text); font-family: var(--zopra-body-font); font-size: var(--zopra-body-size); line-height: var(--zopra-body-line); }
+h1, h2, h3, h4, h5, h6 { color: var(--zopra-heading); font-family: var(--zopra-heading-font); font-weight: var(--zopra-heading-weight); line-height: var(--zopra-heading-line); }
+h1 { font-size: calc(var(--zopra-h1) * .0625rem); }
+h2 { font-size: calc(var(--zopra-h2) * .0625rem); }
+h3 { font-size: calc(var(--zopra-h3) * .0625rem); }
+h4 { font-size: calc(var(--zopra-h4) * .0625rem); }
+h5 { font-size: calc(var(--zopra-h5) * .0625rem); }
+h6 { font-size: calc(var(--zopra-h6) * .0625rem); }
+a { color: var(--zopra-link); }
+.wp-block { max-width: var(--zopra-narrow); }
+.wp-block[data-align="wide"], .wp-block.alignwide { max-width: var(--zopra-container); }
+.wp-block[data-align="full"], .wp-block.alignfull { max-width: none; }
+.wp-element-button, .wp-block-button__link { padding: var(--zopra-btn-y) var(--zopra-btn-x); color: var(--zopra-btn-text); background: var(--zopra-btn-bg); border-radius: var(--zopra-btn-radius); font-weight: 600; line-height: 1.3; }
+blockquote { padding: .2em 0 .2em 1.4em; border-inline-start: 4px solid var(--zopra-primary); color: var(--zopra-heading); }

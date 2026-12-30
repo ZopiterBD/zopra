@@ -1,0 +1,341 @@
+/*
+Theme Name: Zopra
+Theme URI: https://github.com/ZopiterBD/zopra
+Author: Zopiter
+Author URI: https://zopiter.com/
+Description: Zopra is a fast, lightweight theme for agencies, businesses and blogs. Change your logo, colors, fonts, header, footer and layout in the Customizer with a live preview and clear instructions. It works with the block editor and with Elementor, loads no jQuery, and is ready for translation, right-to-left languages and keyboard users.
+Version: 0.3.0
+Requires at least: 6.3
+Tested up to: 7.2
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: zopra
+Tags: blog, portfolio, one-column, two-columns, left-sidebar, right-sidebar, grid-layout, custom-colors, custom-logo, custom-menu, editor-style, featured-images, footer-widgets, full-width-template, rtl-language-support, sticky-post, theme-options, threaded-comments, translation-ready, wide-blocks
+*/
+
+/* The --zopra-* values below are defaults. Customizer choices are printed after this file. */
+:root {
+	--zopra-primary: #8000ff;
+	--zopra-accent: #de00ff;
+	--zopra-heading: #020a2e;
+	--zopra-text: #525a7c;
+	--zopra-bg: #ffffff;
+	--zopra-surface: #f4edff;
+	--zopra-border: #dfe1ee;
+	--zopra-container: 1200px;
+	--zopra-narrow: 760px;
+	--zopra-gap: 64px;
+	--zopra-gutter: clamp(18px, 4vw, 40px);
+}
+
+/* ---------- Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+	margin: 0;
+	background: var(--zopra-bg);
+	color: var(--zopra-text);
+	font-family: var(--zopra-body-font);
+	font-size: var(--zopra-body-size);
+	line-height: var(--zopra-body-line);
+	overflow-wrap: break-word;
+}
+h1, h2, h3, h4, h5, h6 {
+	margin: 1.4em 0 .5em;
+	color: var(--zopra-heading);
+	font-family: var(--zopra-heading-font);
+	font-weight: var(--zopra-heading-weight);
+	line-height: var(--zopra-heading-line);
+	text-wrap: balance;
+}
+/* Sizes are plain numbers in px. The large ones shrink on small screens and still follow the reader's font size. */
+h1 { font-size: clamp(var(--zopra-h1) * .0388rem, var(--zopra-h1) * (.0313rem + .045vw), var(--zopra-h1) * .0625rem); }
+h2 { font-size: clamp(var(--zopra-h2) * .0425rem, var(--zopra-h2) * (.0313rem + .045vw), var(--zopra-h2) * .0625rem); }
+.elementor-icon-box-title, .elementor-image-box-title { margin-top: 0; }
+h3 { font-size: clamp(var(--zopra-h3) * .05rem, var(--zopra-h3) * (.0313rem + .045vw), var(--zopra-h3) * .0625rem); }
+h4 { font-size: calc(var(--zopra-h4) * .0625rem); }
+h5 { font-size: calc(var(--zopra-h5) * .0625rem); }
+h6 { font-size: calc(var(--zopra-h6) * .0625rem); }
+p, ul, ol, dl, table, figure, blockquote, pre, address { margin: 0 0 1.4em; }
+ul, ol { padding-inline-start: 1.4em; }
+li > ul, li > ol { margin-bottom: 0; }
+dt { font-weight: 700; }
+dd { margin: 0 0 1em; }
+img, video { max-width: 100%; height: auto; }
+img { vertical-align: middle; }
+iframe, embed, object { max-width: 100%; }
+hr { border: 0; border-top: 1px solid var(--zopra-border); margin: 2.5em 0; }
+a { color: var(--zopra-link); text-underline-offset: .18em; }
+a:hover { color: var(--zopra-link-hover); }
+:focus-visible { outline: 3px solid var(--zopra-accent); outline-offset: 3px; border-radius: 3px; }
+blockquote { padding: .2em 0 .2em 1.4em; border-inline-start: 4px solid var(--zopra-primary); color: var(--zopra-heading); }
+blockquote > :last-child { margin-bottom: 0; }
+cite { font-size: .9em; }
+pre { padding: 1.2em; overflow: auto; background: var(--zopra-surface); color: var(--zopra-heading); border-radius: 8px; }
+code, kbd, samp { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .9em; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: .7em .8em; border: 1px solid var(--zopra-border); text-align: start; }
+th { color: var(--zopra-heading); }
+
+/* ---------- Forms and buttons ---------- */
+input, textarea, select, button { font: inherit; }
+input:not([type=checkbox], [type=radio], [type=submit], [type=button], [type=reset], [type=range], [type=color], [type=file], [type=image]), textarea, select {
+	width: 100%;
+	max-width: 100%;
+	min-height: 48px;
+	padding: .6em .9em;
+	color: var(--zopra-heading);
+	background: var(--zopra-bg);
+	border: 1px solid #878ca6;
+	border-radius: 8px;
+}
+.zopra-button, .wp-element-button, .wp-block-button__link, .wp-block-search__button, button[type=submit], input[type=submit], input[type=button], input[type=reset] {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding: var(--zopra-btn-y) var(--zopra-btn-x);
+	color: var(--zopra-btn-text);
+	background: var(--zopra-btn-bg);
+	border: 0;
+	border-radius: var(--zopra-btn-radius);
+	font-weight: 600;
+	line-height: 1.3;
+	text-decoration: none;
+	cursor: pointer;
+	transition: background-color .2s, color .2s;
+}
+.zopra-button:hover, .wp-element-button:hover, .wp-block-button__link:hover, .wp-block-search__button:hover, button[type=submit]:hover, input[type=submit]:hover, input[type=button]:hover, input[type=reset]:hover {
+	color: var(--zopra-btn-hover-text);
+	background: var(--zopra-btn-hover-bg);
+}
+.is-style-outline > .wp-block-button__link { color: var(--zopra-link); background: transparent; border: 2px solid currentColor; }
+.is-style-outline > .wp-block-button__link:hover { color: var(--zopra-link-hover); background: transparent; }
+
+/* Elementor buttons follow the theme until Elementor's own colors or a widget setting change them. */
+.elementor-widget-button .elementor-button { padding: var(--zopra-btn-y) var(--zopra-btn-x); color: var(--zopra-btn-text); background-color: var(--zopra-btn-bg); border-radius: var(--zopra-btn-radius); font-size: inherit; font-weight: 600; line-height: 1.3; }
+.elementor-widget-button .elementor-button:is(:hover, :focus) { color: var(--zopra-btn-hover-text); background-color: var(--zopra-btn-hover-bg); }
+
+/* ---------- Helpers ---------- */
+.screen-reader-text {
+	position: absolute !important;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	padding: 0;
+	border: 0;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+}
+.skip-link:focus {
+	z-index: 100000;
+	inset: 8px auto auto 8px;
+	width: auto;
+	height: auto;
+	margin: 0;
+	padding: 14px 22px;
+	overflow: visible;
+	clip-path: none;
+	color: #020a2e;
+	background: #fff;
+	border-radius: 6px;
+	font-weight: 700;
+	position: fixed !important;
+}
+.zopra-wrap { width: 100%; max-width: calc(var(--zopra-container) + 2 * var(--zopra-gutter)); margin-inline: auto; padding-inline: var(--zopra-gutter); }
+.zopra-icon { width: 1.25em; height: 1.25em; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.alignleft { float: left; margin: .4em 1.6em 1em 0; }
+.alignright { float: right; margin: .4em 0 1em 1.6em; }
+.aligncenter { display: block; margin-inline: auto; text-align: center; }
+.wp-caption { max-width: 100%; }
+.wp-caption-text, .gallery-caption, figcaption, .wp-element-caption { margin: .6em 0 0; font-size: .87em; text-align: center; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 16px; }
+.gallery-item { margin: 0; text-align: center; }
+
+/* ---------- Top bar ---------- */
+.zopra-topbar { background: var(--zopra-topbar-bg); color: var(--zopra-topbar-text); font-size: .87rem; }
+.zopra-topbar .zopra-wrap { display: flex; flex-wrap: wrap; gap: 4px 24px; align-items: center; justify-content: space-between; min-height: 42px; padding-block: 5px; }
+.zopra-topbar p { margin: 0; }
+.zopra-topbar a { color: inherit; }
+
+/* ---------- Header ---------- */
+.zopra-header { position: relative; z-index: 100; background: var(--zopra-header-bg); color: var(--zopra-header-text); transition: background-color .2s, color .2s; }
+.zopra-header-line .zopra-header { box-shadow: 0 1px 0 var(--zopra-border); }
+.zopra-header-sticky .zopra-header { position: sticky; top: var(--wp-admin--admin-bar--height, 0px); }
+.zopra-header__bar { display: flex; align-items: center; gap: 12px 28px; min-height: var(--zopra-header-height); padding-block: 10px; }
+.zopra-brand { display: flex; align-items: center; gap: 14px; min-width: 0; }
+.zopra-brand .custom-logo-link { display: block; flex: none; }
+.zopra-brand .custom-logo-link img { display: block; width: var(--zopra-logo-width); height: auto; }
+.zopra-brand__name { margin: 0; font: 700 1.5rem/1.2 var(--zopra-heading-font); }
+.zopra-brand__name a { color: inherit; text-decoration: none; }
+.zopra-brand__line { margin: 2px 0 0; font-size: .87rem; line-height: 1.3; }
+.zopra-logo-alt { display: none !important; }
+.zopra-nav { margin-inline-start: auto; }
+.zopra-nav ul { margin: 0; padding: 0; list-style: none; }
+.zopra-nav a { display: block; color: inherit; text-decoration: none; }
+.zopra-nav a:hover, .zopra-nav .current-menu-item > a, .zopra-nav .current-menu-ancestor > a, .zopra-nav .current_page_item > a { color: var(--zopra-header-hover); }
+.zopra-actions { display: flex; align-items: center; gap: 12px; }
+.zopra-icon-button { display: inline-grid; place-items: center; width: 44px; height: 44px; padding: 0; color: inherit; background: none; border: 0; border-radius: 8px; cursor: pointer; }
+.zopra-icon-button:hover { color: var(--zopra-header-hover); }
+.zopra-sub-toggle { display: inline-grid; place-items: center; width: 24px; height: 44px; padding: 0; color: inherit; background: none; border: 0; cursor: pointer; }
+.zopra-sub-toggle .zopra-icon { width: 14px; height: 14px; transition: transform .2s; }
+.zopra-sub-toggle[aria-expanded=true] .zopra-icon { transform: rotate(180deg); }
+.zopra-menu-toggle { display: none; }
+.zopra-menu-toggle[aria-expanded=true] .zopra-icon--menu, .zopra-menu-toggle[aria-expanded=false] .zopra-icon--close { display: none; }
+.zopra-search-panel { padding-block: 18px; background: var(--zopra-header-bg); border-top: 1px solid var(--zopra-border); }
+.zopra-search-panel[hidden] { display: none; }
+
+/* Menu on wide screens. The matching rules for small screens are printed with the chosen menu width. */
+.zopra-nav__list { display: flex; flex-wrap: wrap; align-items: center; gap: 0 22px; }
+.zopra-nav__list li { position: relative; }
+.zopra-nav__list > li { display: flex; align-items: center; }
+.zopra-nav__list > li > a { padding: 10px 0; font-weight: 500; }
+
+/* Header layouts */
+.zopra-header-layout-center .zopra-header__bar { flex-wrap: wrap; justify-content: center; }
+.zopra-header-layout-center .zopra-brand { flex-basis: 100%; justify-content: center; text-align: center; }
+.zopra-header-layout-center .zopra-nav { margin-inline: 0; }
+.zopra-header-layout-split .zopra-nav { margin-inline: auto; }
+
+/* Transparent header */
+.zopra-header-transparent .zopra-header { position: absolute; inset-inline: 0; }
+.zopra-header-transparent.zopra-header-sticky .zopra-header { position: fixed; top: auto; }
+.zopra-header-transparent.zopra-header-sticky .zopra-header.is-stuck { top: var(--wp-admin--admin-bar--height, 0px); }
+.zopra-header-transparent .zopra-header:not(.is-stuck, .is-open) { color: var(--zopra-header-over-text); background: transparent; box-shadow: none; }
+.zopra-header-transparent .zopra-header:not(.is-stuck, .is-open) .zopra-logo-main.has-alt { display: none; }
+.zopra-header-transparent .zopra-header:not(.is-stuck, .is-open) .zopra-logo-alt { display: block !important; }
+
+.zopra-header-transparent .zopra-header:not(.is-stuck, .is-open) .zopra-nav__list > li > a { color: inherit; }
+.zopra-header-transparent .zopra-header:not(.is-stuck, .is-open) .zopra-nav__list > li:is(:hover, .current-menu-item, .current-menu-ancestor, .current_page_item) > a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .4em; }
+
+/* ---------- Page title ---------- */
+.zopra-crumbs { padding-top: 24px; font-size: .87rem; }
+.zopra-crumbs ol { display: flex; flex-wrap: wrap; gap: 4px 8px; margin: 0; padding: 0; list-style: none; }
+.zopra-crumbs li + li::before { content: "/"; margin-inline-end: 8px; opacity: .6; }
+.entry-header, .page-header { margin-bottom: clamp(22px, 3vw, 36px); }
+.entry-title, .page-title { margin: 0; }
+.entry-title a { color: inherit; text-decoration: none; }
+.entry-title a:hover { color: var(--zopra-link-hover); }
+.archive-description > :last-child { margin-bottom: 0; }
+.archive-description { margin-top: 12px; }
+.entry-meta { display: flex; flex-wrap: wrap; gap: 2px 18px; margin-top: 12px; font-size: .9rem; }
+.entry-meta a { color: inherit; }
+.entry-meta a:hover { color: var(--zopra-link-hover); }
+
+/* ---------- Layout ---------- */
+.site-main { display: block; width: 100%; padding-block: var(--zopra-gap); }
+.site-main:focus { outline: 0; }
+.zopra-columns { display: grid; gap: clamp(32px, 5vw, 64px); }
+.zopra-columns > * { min-width: 0; }
+@media (min-width: 900px) {
+	.zopra-sidebar-right .zopra-columns { grid-template-columns: minmax(0, 1fr) 300px; }
+	.zopra-sidebar-left .zopra-columns { grid-template-columns: 300px minmax(0, 1fr); }
+	.zopra-sidebar-left .zopra-sidebar { order: -1; }
+}
+.zopra-layout-narrow:not(.zopra-has-sidebar) .zopra-content > article > *,
+.zopra-layout-narrow:not(.zopra-has-sidebar) .zopra-content > :not(article) { max-width: var(--zopra-narrow); margin-inline: auto; }
+.zopra-layout-narrow:not(.zopra-has-sidebar) .zopra-content > article > .entry-thumbnail { max-width: none; }
+
+/* Block content can break out of the text column when there is no sidebar. */
+.entry-content::after { content: ""; display: table; clear: both; }
+.entry-content > :first-child { margin-top: 0; }
+body:not(.zopra-has-sidebar) .entry-content > .alignfull { width: 100vw; max-width: none; margin-inline: calc(50% - 50vw); }
+.zopra-layout-narrow:not(.zopra-has-sidebar) .entry-content > .alignwide { width: min(var(--zopra-container), 100vw - 2 * var(--zopra-gutter)); max-width: none; margin-inline: calc(50% - min(var(--zopra-container), 100vw - 2 * var(--zopra-gutter)) / 2); }
+.site { display: flex; flex-direction: column; min-height: 100vh; overflow-x: clip; }
+.site-main { flex: 1 0 auto; }
+.zopra-header-transparent .site { display: block; }
+.alignfull > .wp-block-cover__inner-container, .alignfull > .wp-block-group__inner-container { width: 100%; max-width: calc(var(--zopra-container) + 2 * var(--zopra-gutter)); margin-inline: auto; padding-inline: var(--zopra-gutter); }
+.wp-block-cover.alignfull { padding-inline: 0; }
+.zopra-layout-full .site-main { padding-block: 0; }
+.zopra-layout-full .zopra-main-wrap { max-width: none; padding-inline: 0; }
+.zopra-layout-full .entry-header { padding: var(--zopra-gap) var(--zopra-gutter) 0; }
+.zopra-layout-full .entry-content > .alignfull { width: auto; margin-inline: 0; }
+.entry-thumbnail { display: block; margin: 0 0 clamp(22px, 3vw, 36px); }
+.entry-thumbnail img { width: 100%; border-radius: 14px; }
+.page-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 2em; font-weight: 600; }
+
+/* ---------- Blog list ---------- */
+.zopra-posts { display: grid; gap: clamp(28px, 3.5vw, 44px); }
+.zopra-posts > * { min-width: 0; }
+@media (min-width: 640px) { .zopra-posts--grid:not(.zopra-cols-1) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .zopra-posts--grid.zopra-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.zopra-card .entry-title { font-size: calc(var(--zopra-h4) * .0625rem); }
+.zopra-card .entry-thumbnail { margin-bottom: 18px; }
+.zopra-card .entry-thumbnail img { aspect-ratio: 16 / 10; object-fit: cover; }
+.zopra-card .entry-summary { margin-top: 12px; }
+.zopra-card .entry-summary p { margin-bottom: .8em; }
+.zopra-card.sticky .entry-title::before { content: ""; display: inline-block; width: .55em; height: .55em; margin-inline-end: .45em; border-radius: 50%; background: var(--zopra-accent); }
+.zopra-more { font-weight: 600; }
+@media (min-width: 700px) {
+	.zopra-posts--list .zopra-card.has-post-thumbnail { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 32px; align-items: center; }
+	.zopra-posts--list .entry-thumbnail { display: block; margin: 0; }
+}
+.navigation { margin-top: clamp(36px, 5vw, 60px); }
+.pagination .nav-links { display: flex; flex-wrap: wrap; gap: 8px; }
+.page-numbers { display: inline-grid; place-items: center; min-width: 46px; min-height: 46px; padding: 0 12px; border: 1px solid var(--zopra-border); border-radius: 8px; text-decoration: none; }
+.page-numbers.current { color: var(--zopra-btn-text); background: var(--zopra-btn-bg); border-color: var(--zopra-btn-bg); }
+.post-navigation .nav-links, .comment-navigation .nav-links { display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-between; }
+.post-navigation .nav-next { margin-inline-start: auto; text-align: end; }
+.post-navigation a { display: block; font-weight: 600; text-decoration: none; }
+.post-navigation small { display: block; color: var(--zopra-text); font-weight: 400; }
+.entry-footer { margin-top: 2em; font-size: .9rem; }
+.zopra-author { display: flex; gap: 20px; margin-top: 2.5em; padding: 24px; background: var(--zopra-surface); border-radius: 14px; }
+.zopra-author img { flex: none; border-radius: 50%; }
+.zopra-author h2 { margin: 0 0 .3em; font-size: 1.2rem; }
+.zopra-author p { margin: 0; }
+
+/* ---------- Comments ---------- */
+.comments-area { margin-top: clamp(36px, 5vw, 60px); padding-top: clamp(28px, 4vw, 44px); border-top: 1px solid var(--zopra-border); }
+.comments-title, .comment-reply-title { margin-top: 0; font-size: calc(var(--zopra-h4) * .0625rem); }
+.comment-list, .comment-list .children { padding: 0; list-style: none; }
+.comment-list .children { padding-inline-start: clamp(16px, 4vw, 44px); }
+.comment-body { padding-block: 22px; border-bottom: 1px solid var(--zopra-border); }
+.comment-meta { margin-bottom: 10px; font-size: .9rem; }
+.comment-author { color: var(--zopra-heading); }
+.comment-author .avatar { margin-inline-end: 10px; border-radius: 50%; }
+.bypostauthor > .comment-body .fn::after { content: ""; display: inline-block; width: .5em; height: .5em; margin-inline-start: .4em; border-radius: 50%; background: var(--zopra-accent); }
+.comment-content > :last-child { margin-bottom: .6em; }
+.comment-form label { display: block; margin-bottom: 6px; color: var(--zopra-heading); font-weight: 600; }
+.comment-form-cookies-consent { display: flex; gap: 10px; align-items: baseline; }
+.comment-form-cookies-consent label { margin: 0; font-weight: 400; }
+
+/* ---------- Widgets ---------- */
+.widget { margin-bottom: 36px; }
+.widget:last-child { margin-bottom: 0; }
+.widget-title, .widget .wp-block-heading { margin: 0 0 .7em; font-size: 1.15rem; }
+.widget ul { padding: 0; list-style: none; }
+.widget ul ul { padding-inline-start: 1em; }
+.widget li { padding-block: 5px; }
+.search-form { display: flex; gap: 10px; }
+.search-form label { flex: 1; min-width: 0; }
+
+/* ---------- Footer ---------- */
+.zopra-footer { background: var(--zopra-footer-bg); color: var(--zopra-footer-text); }
+.zopra-footer a { color: var(--zopra-footer-link); text-decoration: none; }
+.zopra-footer :is(p, .textwidget) a { text-decoration: underline; }
+.zopra-footer a:hover { text-decoration: underline; }
+.zopra-footer .widget-title, .zopra-footer .wp-block-heading { color: var(--zopra-footer-link); }
+.zopra-footer__widgets { display: grid; gap: 36px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); padding-block: clamp(40px, 6vw, 72px); }
+.zopra-footer__bar { display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: center; justify-content: space-between; padding-block: 22px; font-size: .93rem; }
+.zopra-footer__widgets + .zopra-footer__bar::before { content: ""; flex-basis: 100%; align-self: stretch; border-top: 1px solid color-mix(in srgb, currentColor 22%, transparent); }
+.zopra-footer__bar p { margin: 0; }
+.zopra-footer-center .zopra-footer__bar { flex-direction: column; text-align: center; }
+.zopra-footer-center .zopra-footer__bar::before { flex-basis: auto; }
+.zopra-footer .zopra-footer__widgets + .zopra-footer__bar { padding-top: 0; }
+.zopra-footer__menu { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 0; padding: 0; list-style: none; }
+.zopra-social { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.zopra-social a { display: grid; place-items: center; width: 40px; height: 40px; color: inherit; border-radius: 8px; }
+.zopra-topbar .zopra-social a { width: 32px; height: 32px; }
+.zopra-social svg { width: 22px; height: 22px; fill: currentColor; }
+.zopra-to-top { position: fixed; inset: auto 22px 22px auto; z-index: 90; display: grid; place-items: center; width: 46px; height: 46px; color: var(--zopra-btn-text); background: var(--zopra-btn-bg); border-radius: 50%; opacity: 0; visibility: hidden; transition: opacity .2s, visibility .2s; }
+.zopra-to-top:hover { color: var(--zopra-btn-hover-text); background: var(--zopra-btn-hover-bg); }
+.zopra-to-top.is-visible, .zopra-to-top:focus { opacity: 1; visibility: visible; }
+
+@media (prefers-reduced-motion: reduce) {
+	html { scroll-behavior: auto; }
+	*, *::before, *::after { transition: none !important; }
+}
+@media print {
+	.zopra-header, .zopra-topbar, .zopra-footer, .zopra-sidebar, .zopra-to-top, .navigation, .comments-area { display: none !important; }
+}
